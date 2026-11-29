@@ -3,12 +3,12 @@
     "source": "youtubefilms-youtube",
     "version": 2,
     "lite": false,
-    "syncedAt": "2026-11-29T07:39:24.079Z",
+    "syncedAt": "2026-11-29T20:39:49.209Z",
     "minDurationSeconds": 3600,
     "counts": {
-      "movies": 1718,
-      "newInThisSync": 0,
-      "scanned": 232,
+      "movies": 1721,
+      "newInThisSync": 3,
+      "scanned": 235,
       "ignoredByDuration": 232,
       "errors": 0
     },
@@ -32,6 +32,66 @@
     "Drama"
   ],
   "series": [
+    {
+      "id": "nino-tribal-salva-un-leopardo-anos-despues-este-lo-saca-de-carcel-en-recompensa",
+      "slug": "nino-tribal-salva-un-leopardo-anos-despues-este-lo-saca-de-carcel-en-recompensa",
+      "title": "Niño tribal salva un Leopardo; años después, este lo saca de cárcel en Recompensa",
+      "image": "https://i.ytimg.com/vi/GVxeBFCg_tE/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "#HuashiTVSeriesChinasEnEspañol #中国电视剧#中国电视剧电影版#Chinese Television Dramas #Full Movie #情感 #出色中國電視劇 #大陸情感劇 #中國電影 #好看中國電影 #出色中國電影 #總裁 #霸道總裁 #chinesedrama #甜寵愛情電影 #青春 #校園電影 #甜寵愛情劇",
+      "year": 2026,
+      "updatedAt": "2026-11-29T15:30:07Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=GVxeBFCg_tE",
+      "channel": "@freshesp",
+      "originalTitle": "[Doblado Esp] Niño tribal salva un Leopardo; años después, este lo saca de cárcel en Recompensa.",
+      "duration": 6680,
+      "genres": [
+        "Acción"
+      ],
+      "source": "youtube_yt"
+    },
+    {
+      "id": "todos-en-la-base-son-rehenes-jefe-debil-obligado-a-jugar-a-muerte-con-terrorista",
+      "slug": "todos-en-la-base-son-rehenes-jefe-debil-obligado-a-jugar-a-muerte-con-terrorista",
+      "title": "Todos en la base son Rehenes: Jefe débil obligado a Jugar a Muerte con terroristas",
+      "image": "https://i.ytimg.com/vi/YevjNg19r1o/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "#HuashiTVSeriesChinasEnEspañol #中国电视剧#中国电视剧电影版#Chinese Television Dramas #Full Movie #情感 #出色中國電視劇 #大陸情感劇 #中國電影 #好看中國電影 #出色中國電影 #總裁 #霸道總裁 #chinesedrama #甜寵愛情電影 #青春 #校園電影 #甜寵愛情劇",
+      "year": 2026,
+      "updatedAt": "2026-11-29T15:00:15Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=YevjNg19r1o",
+      "channel": "@freshesp",
+      "originalTitle": "[Doblado Esp] Todos en la base son Rehenes: Jefe débil obligado a Jugar a Muerte con terroristas.",
+      "duration": 9065,
+      "genres": [
+        "Acción"
+      ],
+      "source": "youtube_yt"
+    },
+    {
+      "id": "audio-latino-terroristas-a-punto-de-dominar-tierra-de-nadie-pero-civiles-contraa",
+      "slug": "audio-latino-terroristas-a-punto-de-dominar-tierra-de-nadie-pero-civiles-contraa",
+      "title": "Audio Latino - Terroristas a punto de dominar tierra de nadie, pero civiles contraatacan",
+      "image": "https://i.ytimg.com/vi/7w8kLq6B968/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "#MMAFighterKungFu #特種兵 Subscribe for more Chinese television dramas 订阅频道: / @body-if7hc1yk8u SYWCWX #特战行动#十月围城#中国电视剧#特種兵#抗戰#功夫#武侠#武术#玄幻#中国电视剧2023#Chinese Television Dramas #ChineseKungfu#kickboxing...",
+      "year": 2026,
+      "updatedAt": "2026-11-29T14:30:06Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=7w8kLq6B968",
+      "channel": "@cine-esp",
+      "originalTitle": "Audio Latino - Terroristas a punto de dominar tierra de nadie, pero civiles contraatacan",
+      "duration": 9786,
+      "genres": [
+        "Acción"
+      ],
+      "source": "youtube_yt"
+    },
     {
       "id": "angeles-de-la-recompensa-pelicula-de-accion-de-kung-fu",
       "slug": "angeles-de-la-recompensa-pelicula-de-accion-de-kung-fu",
@@ -34979,6 +35039,24 @@
   ],
   "seasons": [
     {
+      "id": "nino-tribal-salva-un-leopardo-anos-despues-este-lo-saca-de-carcel-en-recompensa-s1",
+      "seriesId": "nino-tribal-salva-un-leopardo-anos-despues-este-lo-saca-de-carcel-en-recompensa",
+      "number": 1,
+      "title": "Película"
+    },
+    {
+      "id": "todos-en-la-base-son-rehenes-jefe-debil-obligado-a-jugar-a-muerte-con-terrorista-s1",
+      "seriesId": "todos-en-la-base-son-rehenes-jefe-debil-obligado-a-jugar-a-muerte-con-terrorista",
+      "number": 1,
+      "title": "Película"
+    },
+    {
+      "id": "audio-latino-terroristas-a-punto-de-dominar-tierra-de-nadie-pero-civiles-contraa-s1",
+      "seriesId": "audio-latino-terroristas-a-punto-de-dominar-tierra-de-nadie-pero-civiles-contraa",
+      "number": 1,
+      "title": "Película"
+    },
+    {
       "id": "angeles-de-la-recompensa-pelicula-de-accion-de-kung-fu-s1",
       "seriesId": "angeles-de-la-recompensa-pelicula-de-accion-de-kung-fu",
       "number": 1,
@@ -45288,6 +45366,51 @@
     }
   ],
   "episodes": [
+    {
+      "id": "nino-tribal-salva-un-leopardo-anos-despues-este-lo-saca-de-carcel-en-recompensa-ep-1",
+      "slug": "nino-tribal-salva-un-leopardo-anos-despues-este-lo-saca-de-carcel-en-recompensa-ep-1",
+      "seriesId": "nino-tribal-salva-un-leopardo-anos-despues-este-lo-saca-de-carcel-en-recompensa",
+      "seasonId": "nino-tribal-salva-un-leopardo-anos-despues-este-lo-saca-de-carcel-en-recompensa-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/GVxeBFCg_tE"
+        }
+      ],
+      "updatedAt": "2026-11-29T15:30:07Z"
+    },
+    {
+      "id": "todos-en-la-base-son-rehenes-jefe-debil-obligado-a-jugar-a-muerte-con-terrorista-ep-1",
+      "slug": "todos-en-la-base-son-rehenes-jefe-debil-obligado-a-jugar-a-muerte-con-terrorista-ep-1",
+      "seriesId": "todos-en-la-base-son-rehenes-jefe-debil-obligado-a-jugar-a-muerte-con-terrorista",
+      "seasonId": "todos-en-la-base-son-rehenes-jefe-debil-obligado-a-jugar-a-muerte-con-terrorista-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/YevjNg19r1o"
+        }
+      ],
+      "updatedAt": "2026-11-29T15:00:15Z"
+    },
+    {
+      "id": "audio-latino-terroristas-a-punto-de-dominar-tierra-de-nadie-pero-civiles-contraa-ep-1",
+      "slug": "audio-latino-terroristas-a-punto-de-dominar-tierra-de-nadie-pero-civiles-contraa-ep-1",
+      "seriesId": "audio-latino-terroristas-a-punto-de-dominar-tierra-de-nadie-pero-civiles-contraa",
+      "seasonId": "audio-latino-terroristas-a-punto-de-dominar-tierra-de-nadie-pero-civiles-contraa-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/7w8kLq6B968"
+        }
+      ],
+      "updatedAt": "2026-11-29T14:30:06Z"
+    },
     {
       "id": "angeles-de-la-recompensa-pelicula-de-accion-de-kung-fu-ep-1",
       "slug": "angeles-de-la-recompensa-pelicula-de-accion-de-kung-fu-ep-1",
