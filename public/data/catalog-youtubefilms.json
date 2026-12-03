@@ -3,13 +3,13 @@
     "source": "youtubefilms-youtube",
     "version": 2,
     "lite": false,
-    "syncedAt": "2026-12-02T02:54:59.794Z",
+    "syncedAt": "2026-12-03T07:43:11.869Z",
     "minDurationSeconds": 3600,
     "counts": {
-      "movies": 1733,
-      "newInThisSync": 5,
-      "scanned": 274,
-      "ignoredByDuration": 269,
+      "movies": 1743,
+      "newInThisSync": 10,
+      "scanned": 301,
+      "ignoredByDuration": 291,
       "errors": 0
     },
     "incremental": true,
@@ -32,6 +32,208 @@
     "Drama"
   ],
   "series": [
+    {
+      "id": "show-de-truman-version-femenina-pelicula-de-comedia-y-drama",
+      "slug": "show-de-truman-version-femenina-pelicula-de-comedia-y-drama",
+      "title": "Show de Truman: Versión Femenina Película de Comedia y Drama",
+      "image": "https://i.ytimg.com/vi/ReaRFnHdc2M/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "Sinopsis: La película de comedia y drama \"La Academia de las Diosas\" es conocida como la versión femenina de \"The Truman Show\". La película cuenta que Yu Li es un productor de oro en programas de t...",
+      "year": 2026,
+      "updatedAt": "2026-12-02T16:00:14Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=ReaRFnHdc2M",
+      "channel": "@moxispanish",
+      "originalTitle": "Show de Truman: Versión Femenina | Película de Comedia y Drama | Completa en Español HD",
+      "duration": 6295,
+      "genres": [
+        "Comedia",
+        "Romance",
+        "Drama"
+      ],
+      "source": "youtube_yt"
+    },
+    {
+      "id": "hombre-despreciado-por-toda-la-familia-abre-un-negocio-semana-despues-es-millona",
+      "slug": "hombre-despreciado-por-toda-la-familia-abre-un-negocio-semana-despues-es-millona",
+      "title": "Hombre despreciado por toda la familia abre un negocio: ¡semana después es millonario!",
+      "image": "https://i.ytimg.com/vi/tmPWePbdWSU/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "#HuashiTVSeriesChinasEnEspañol #中国电视剧#中国电视剧电影版#Chinese Television Dramas #Full Movie #情感 #出色中國電視劇 #大陸情感劇 #中國電影 #好看中國電影 #出色中國電影 #總裁 #霸道總裁 #chinesedrama #甜寵愛情電影 #青春 #校園電影 #甜寵愛情劇",
+      "year": 2026,
+      "updatedAt": "2026-12-02T15:45:38Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=tmPWePbdWSU",
+      "channel": "@freshesp",
+      "originalTitle": "[Doblado Esp] Hombre despreciado por toda la familia abre un negocio: ¡semana después es millonario!",
+      "duration": 5717,
+      "genres": [
+        "Drama"
+      ],
+      "source": "youtube_yt"
+    },
+    {
+      "id": "asesino-vestido-de-mago-busca-venganza-pero-sin-querer-halla-a-su-hermano",
+      "slug": "asesino-vestido-de-mago-busca-venganza-pero-sin-querer-halla-a-su-hermano",
+      "title": "Asesino vestido de mago busca venganza, pero sin querer halla a su hermano",
+      "image": "https://i.ytimg.com/vi/0ncJB0a5D78/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "#HuashiTVSeriesChinasEnEspañol #中国电视剧#中国电视剧电影版#Chinese Television Dramas #Full Movie #情感 #出色中國電視劇 #大陸情感劇 #中國電影 #好看中國電影 #出色中國電影 #總裁 #霸道總裁 #chinesedrama #甜寵愛情電影 #青春 #校園電影 #甜寵愛情劇",
+      "year": 2026,
+      "updatedAt": "2026-12-02T15:30:04Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=0ncJB0a5D78",
+      "channel": "@freshesp",
+      "originalTitle": "[Doblado Esp] Asesino vestido de mago busca venganza, pero sin querer halla a su hermano",
+      "duration": 7597,
+      "genres": [
+        "Acción"
+      ],
+      "source": "youtube_yt"
+    },
+    {
+      "id": "ceo-inspecciona-hotel-disfrazado-de-huesped-pero-lo-humillan-hasta-descubrir-qui",
+      "slug": "ceo-inspecciona-hotel-disfrazado-de-huesped-pero-lo-humillan-hasta-descubrir-qui",
+      "title": "CEO inspecciona hotel disfrazado de huésped, pero lo humillan hasta descubrir quién es",
+      "image": "https://i.ytimg.com/vi/MoRw20gGTR4/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "#HuashiTVSeriesChinasEnEspañol #中国电视剧#中国电视剧电影版#Chinese Television Dramas #Full Movie #情感 #出色中國電視劇 #大陸情感劇 #中國電影 #好看中國電影 #出色中國電影 #總裁 #霸道總裁 #chinesedrama #甜寵愛情電影 #青春 #校園電影 #甜寵愛情劇",
+      "year": 2026,
+      "updatedAt": "2026-12-02T15:00:30Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=MoRw20gGTR4",
+      "channel": "@freshesp",
+      "originalTitle": "[Doblado Esp] CEO inspecciona hotel disfrazado de huésped, pero lo humillan hasta descubrir quién es",
+      "duration": 5079,
+      "genres": [
+        "Acción"
+      ],
+      "source": "youtube_yt"
+    },
+    {
+      "id": "audio-latino-monjes-esclavizados-desafian-a-los-soldados-solo-el-ultimo-en-pie-p",
+      "slug": "audio-latino-monjes-esclavizados-desafian-a-los-soldados-solo-el-ultimo-en-pie-p",
+      "title": "Audio Latino - Monjes esclavizados desafían a los Soldados; solo el último en pie podrá salir",
+      "image": "https://i.ytimg.com/vi/-bD61BNl6gQ/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "#MMAFighterKungFu #特種兵 Subscribe for more Chinese television dramas 订阅频道: / @body-if7hc1yk8u SYWCWX #特战行动#十月围城#中国电视剧#特種兵#抗戰#功夫#武侠#武术#玄幻#中国电视剧2023#Chinese Television Dramas #ChineseKungfu#kickboxing...",
+      "year": 2026,
+      "updatedAt": "2026-12-02T14:30:11Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=-bD61BNl6gQ",
+      "channel": "@cine-esp",
+      "originalTitle": "Audio Latino - Monjes esclavizados desafían a los Soldados; solo el último en pie podrá salir.",
+      "duration": 4325,
+      "genres": [
+        "Acción"
+      ],
+      "source": "youtube_yt"
+    },
+    {
+      "id": "full-i-walked-away-from-his-fake-thanksgiving-draw",
+      "slug": "full-i-walked-away-from-his-fake-thanksgiving-draw",
+      "title": "【FULL】I Walked Away From His Fake Thanksgiving Draw",
+      "image": "https://i.ytimg.com/vi/7XPuHqnh2yI/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "",
+      "year": 2026,
+      "updatedAt": "2026-12-02T11:15:33Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=7XPuHqnh2yI",
+      "channel": "@anime_multiverso",
+      "originalTitle": "【FULL】I Walked Away From His Fake Thanksgiving Draw",
+      "duration": 3678,
+      "genres": [
+        "Acción"
+      ],
+      "source": "youtube_yt"
+    },
+    {
+      "id": "full-my-pizzeria-my-way",
+      "slug": "full-my-pizzeria-my-way",
+      "title": "【FULL】My Pizzeria. My Way",
+      "image": "https://i.ytimg.com/vi/Kdy-PT_cdk4/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "",
+      "year": 2026,
+      "updatedAt": "2026-12-02T10:30:38Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=Kdy-PT_cdk4",
+      "channel": "@anime_multiverso",
+      "originalTitle": "【FULL】My Pizzeria. My Way",
+      "duration": 3942,
+      "genres": [
+        "Acción"
+      ],
+      "source": "youtube_yt"
+    },
+    {
+      "id": "full-the-queen-in-black-is-back-for-payback",
+      "slug": "full-the-queen-in-black-is-back-for-payback",
+      "title": "【FULL】The Queen in Black Is Back for Payback",
+      "image": "https://i.ytimg.com/vi/DU5RFrhbc_g/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "",
+      "year": 2026,
+      "updatedAt": "2026-12-02T10:15:35Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=DU5RFrhbc_g",
+      "channel": "@anime_multiverso",
+      "originalTitle": "【FULL】The Queen in Black Is Back for Payback",
+      "duration": 3896,
+      "genres": [
+        "Acción"
+      ],
+      "source": "youtube_yt"
+    },
+    {
+      "id": "full-i-quit-and-exposed-the-boss-who-stole-my-millions",
+      "slug": "full-i-quit-and-exposed-the-boss-who-stole-my-millions",
+      "title": "【FULL】I Quit and Exposed the Boss Who Stole My Millions",
+      "image": "https://i.ytimg.com/vi/Q_ZMUZkopAM/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "",
+      "year": 2026,
+      "updatedAt": "2026-12-02T09:15:35Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=Q_ZMUZkopAM",
+      "channel": "@anime_multiverso",
+      "originalTitle": "【FULL】I Quit and Exposed the Boss Who Stole My Millions",
+      "duration": 3967,
+      "genres": [
+        "Acción"
+      ],
+      "source": "youtube_yt"
+    },
+    {
+      "id": "full-reborn-i-turned-cashback-into-billions",
+      "slug": "full-reborn-i-turned-cashback-into-billions",
+      "title": "【FULL】Reborn, I Turned Cashback Into Billions",
+      "image": "https://i.ytimg.com/vi/jp6GYqUoUdM/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "",
+      "year": 2026,
+      "updatedAt": "2026-12-02T05:30:15Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=jp6GYqUoUdM",
+      "channel": "@anime_multiverso",
+      "originalTitle": "【FULL】Reborn, I Turned Cashback Into Billions",
+      "duration": 4055,
+      "genres": [
+        "Acción"
+      ],
+      "source": "youtube_yt"
+    },
     {
       "id": "una-joven-sin-hogar-se-desmaya-sola-en-el-bus-un-guardia-la-salva-y-cambia-sus-v",
       "slug": "una-joven-sin-hogar-se-desmaya-sola-en-el-bus-un-guardia-la-salva-y-cambia-sus-v",
@@ -35279,6 +35481,66 @@
   ],
   "seasons": [
     {
+      "id": "show-de-truman-version-femenina-pelicula-de-comedia-y-drama-s1",
+      "seriesId": "show-de-truman-version-femenina-pelicula-de-comedia-y-drama",
+      "number": 1,
+      "title": "Película"
+    },
+    {
+      "id": "hombre-despreciado-por-toda-la-familia-abre-un-negocio-semana-despues-es-millona-s1",
+      "seriesId": "hombre-despreciado-por-toda-la-familia-abre-un-negocio-semana-despues-es-millona",
+      "number": 1,
+      "title": "Película"
+    },
+    {
+      "id": "asesino-vestido-de-mago-busca-venganza-pero-sin-querer-halla-a-su-hermano-s1",
+      "seriesId": "asesino-vestido-de-mago-busca-venganza-pero-sin-querer-halla-a-su-hermano",
+      "number": 1,
+      "title": "Película"
+    },
+    {
+      "id": "ceo-inspecciona-hotel-disfrazado-de-huesped-pero-lo-humillan-hasta-descubrir-qui-s1",
+      "seriesId": "ceo-inspecciona-hotel-disfrazado-de-huesped-pero-lo-humillan-hasta-descubrir-qui",
+      "number": 1,
+      "title": "Película"
+    },
+    {
+      "id": "audio-latino-monjes-esclavizados-desafian-a-los-soldados-solo-el-ultimo-en-pie-p-s1",
+      "seriesId": "audio-latino-monjes-esclavizados-desafian-a-los-soldados-solo-el-ultimo-en-pie-p",
+      "number": 1,
+      "title": "Película"
+    },
+    {
+      "id": "full-i-walked-away-from-his-fake-thanksgiving-draw-s1",
+      "seriesId": "full-i-walked-away-from-his-fake-thanksgiving-draw",
+      "number": 1,
+      "title": "Película"
+    },
+    {
+      "id": "full-my-pizzeria-my-way-s1",
+      "seriesId": "full-my-pizzeria-my-way",
+      "number": 1,
+      "title": "Película"
+    },
+    {
+      "id": "full-the-queen-in-black-is-back-for-payback-s1",
+      "seriesId": "full-the-queen-in-black-is-back-for-payback",
+      "number": 1,
+      "title": "Película"
+    },
+    {
+      "id": "full-i-quit-and-exposed-the-boss-who-stole-my-millions-s1",
+      "seriesId": "full-i-quit-and-exposed-the-boss-who-stole-my-millions",
+      "number": 1,
+      "title": "Película"
+    },
+    {
+      "id": "full-reborn-i-turned-cashback-into-billions-s1",
+      "seriesId": "full-reborn-i-turned-cashback-into-billions",
+      "number": 1,
+      "title": "Película"
+    },
+    {
       "id": "una-joven-sin-hogar-se-desmaya-sola-en-el-bus-un-guardia-la-salva-y-cambia-sus-v-s1",
       "seriesId": "una-joven-sin-hogar-se-desmaya-sola-en-el-bus-un-guardia-la-salva-y-cambia-sus-v",
       "number": 1,
@@ -45678,6 +45940,156 @@
     }
   ],
   "episodes": [
+    {
+      "id": "show-de-truman-version-femenina-pelicula-de-comedia-y-drama-ep-1",
+      "slug": "show-de-truman-version-femenina-pelicula-de-comedia-y-drama-ep-1",
+      "seriesId": "show-de-truman-version-femenina-pelicula-de-comedia-y-drama",
+      "seasonId": "show-de-truman-version-femenina-pelicula-de-comedia-y-drama-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/ReaRFnHdc2M"
+        }
+      ],
+      "updatedAt": "2026-12-02T16:00:14Z"
+    },
+    {
+      "id": "hombre-despreciado-por-toda-la-familia-abre-un-negocio-semana-despues-es-millona-ep-1",
+      "slug": "hombre-despreciado-por-toda-la-familia-abre-un-negocio-semana-despues-es-millona-ep-1",
+      "seriesId": "hombre-despreciado-por-toda-la-familia-abre-un-negocio-semana-despues-es-millona",
+      "seasonId": "hombre-despreciado-por-toda-la-familia-abre-un-negocio-semana-despues-es-millona-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/tmPWePbdWSU"
+        }
+      ],
+      "updatedAt": "2026-12-02T15:45:38Z"
+    },
+    {
+      "id": "asesino-vestido-de-mago-busca-venganza-pero-sin-querer-halla-a-su-hermano-ep-1",
+      "slug": "asesino-vestido-de-mago-busca-venganza-pero-sin-querer-halla-a-su-hermano-ep-1",
+      "seriesId": "asesino-vestido-de-mago-busca-venganza-pero-sin-querer-halla-a-su-hermano",
+      "seasonId": "asesino-vestido-de-mago-busca-venganza-pero-sin-querer-halla-a-su-hermano-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/0ncJB0a5D78"
+        }
+      ],
+      "updatedAt": "2026-12-02T15:30:04Z"
+    },
+    {
+      "id": "ceo-inspecciona-hotel-disfrazado-de-huesped-pero-lo-humillan-hasta-descubrir-qui-ep-1",
+      "slug": "ceo-inspecciona-hotel-disfrazado-de-huesped-pero-lo-humillan-hasta-descubrir-qui-ep-1",
+      "seriesId": "ceo-inspecciona-hotel-disfrazado-de-huesped-pero-lo-humillan-hasta-descubrir-qui",
+      "seasonId": "ceo-inspecciona-hotel-disfrazado-de-huesped-pero-lo-humillan-hasta-descubrir-qui-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/MoRw20gGTR4"
+        }
+      ],
+      "updatedAt": "2026-12-02T15:00:30Z"
+    },
+    {
+      "id": "audio-latino-monjes-esclavizados-desafian-a-los-soldados-solo-el-ultimo-en-pie-p-ep-1",
+      "slug": "audio-latino-monjes-esclavizados-desafian-a-los-soldados-solo-el-ultimo-en-pie-p-ep-1",
+      "seriesId": "audio-latino-monjes-esclavizados-desafian-a-los-soldados-solo-el-ultimo-en-pie-p",
+      "seasonId": "audio-latino-monjes-esclavizados-desafian-a-los-soldados-solo-el-ultimo-en-pie-p-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/-bD61BNl6gQ"
+        }
+      ],
+      "updatedAt": "2026-12-02T14:30:11Z"
+    },
+    {
+      "id": "full-i-walked-away-from-his-fake-thanksgiving-draw-ep-1",
+      "slug": "full-i-walked-away-from-his-fake-thanksgiving-draw-ep-1",
+      "seriesId": "full-i-walked-away-from-his-fake-thanksgiving-draw",
+      "seasonId": "full-i-walked-away-from-his-fake-thanksgiving-draw-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/7XPuHqnh2yI"
+        }
+      ],
+      "updatedAt": "2026-12-02T11:15:33Z"
+    },
+    {
+      "id": "full-my-pizzeria-my-way-ep-1",
+      "slug": "full-my-pizzeria-my-way-ep-1",
+      "seriesId": "full-my-pizzeria-my-way",
+      "seasonId": "full-my-pizzeria-my-way-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/Kdy-PT_cdk4"
+        }
+      ],
+      "updatedAt": "2026-12-02T10:30:38Z"
+    },
+    {
+      "id": "full-the-queen-in-black-is-back-for-payback-ep-1",
+      "slug": "full-the-queen-in-black-is-back-for-payback-ep-1",
+      "seriesId": "full-the-queen-in-black-is-back-for-payback",
+      "seasonId": "full-the-queen-in-black-is-back-for-payback-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/DU5RFrhbc_g"
+        }
+      ],
+      "updatedAt": "2026-12-02T10:15:35Z"
+    },
+    {
+      "id": "full-i-quit-and-exposed-the-boss-who-stole-my-millions-ep-1",
+      "slug": "full-i-quit-and-exposed-the-boss-who-stole-my-millions-ep-1",
+      "seriesId": "full-i-quit-and-exposed-the-boss-who-stole-my-millions",
+      "seasonId": "full-i-quit-and-exposed-the-boss-who-stole-my-millions-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/Q_ZMUZkopAM"
+        }
+      ],
+      "updatedAt": "2026-12-02T09:15:35Z"
+    },
+    {
+      "id": "full-reborn-i-turned-cashback-into-billions-ep-1",
+      "slug": "full-reborn-i-turned-cashback-into-billions-ep-1",
+      "seriesId": "full-reborn-i-turned-cashback-into-billions",
+      "seasonId": "full-reborn-i-turned-cashback-into-billions-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/jp6GYqUoUdM"
+        }
+      ],
+      "updatedAt": "2026-12-02T05:30:15Z"
+    },
     {
       "id": "una-joven-sin-hogar-se-desmaya-sola-en-el-bus-un-guardia-la-salva-y-cambia-sus-v-ep-1",
       "slug": "una-joven-sin-hogar-se-desmaya-sola-en-el-bus-un-guardia-la-salva-y-cambia-sus-v-ep-1",
