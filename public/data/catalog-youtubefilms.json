@@ -3,12 +3,12 @@
     "source": "youtubefilms-youtube",
     "version": 2,
     "lite": false,
-    "syncedAt": "2026-12-03T07:43:11.869Z",
+    "syncedAt": "2026-12-04T08:00:46.057Z",
     "minDurationSeconds": 3600,
     "counts": {
-      "movies": 1743,
-      "newInThisSync": 10,
-      "scanned": 301,
+      "movies": 1746,
+      "newInThisSync": 3,
+      "scanned": 294,
       "ignoredByDuration": 291,
       "errors": 0
     },
@@ -32,6 +32,66 @@
     "Drama"
   ],
   "series": [
+    {
+      "id": "18-anos-despues-chico-que-aprendio-todas-las-artes-de-matar-se-volvio-vengador-p",
+      "slug": "18-anos-despues-chico-que-aprendio-todas-las-artes-de-matar-se-volvio-vengador-p",
+      "title": "18 años después, Chico que aprendió todas las artes de matar se volvió Vengador Puro",
+      "image": "https://i.ytimg.com/vi/Aw8sNZqrRR4/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "#HuashiTVSeriesChinasEnEspañol #中国电视剧#中国电视剧电影版#Chinese Television Dramas #Full Movie #情感 #出色中國電視劇 #大陸情感劇 #中國電影 #好看中國電影 #出色中國電影 #總裁 #霸道總裁 #chinesedrama #甜寵愛情電影 #青春 #校園電影 #甜寵愛情劇",
+      "year": 2026,
+      "updatedAt": "2026-12-03T15:30:01Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=Aw8sNZqrRR4",
+      "channel": "@freshesp",
+      "originalTitle": "[Doblado Esp] 18 años después, Chico que aprendió todas las artes de matar se volvió Vengador Puro",
+      "duration": 4652,
+      "genres": [
+        "Acción"
+      ],
+      "source": "youtube_yt"
+    },
+    {
+      "id": "chico-debil-es-obligado-a-superar-la-prueba-tribal-pero-una-bestia-divina-lo-rec",
+      "slug": "chico-debil-es-obligado-a-superar-la-prueba-tribal-pero-una-bestia-divina-lo-rec",
+      "title": "Chico débil es obligado a superar la Prueba Tribal, pero una Bestia Divina lo reconoce",
+      "image": "https://i.ytimg.com/vi/OaaQKtzDSE4/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "#HuashiTVSeriesChinasEnEspañol #中国电视剧#中国电视剧电影版#Chinese Television Dramas #Full Movie #情感 #出色中國電視劇 #大陸情感劇 #中國電影 #好看中國電影 #出色中國電影 #總裁 #霸道總裁 #chinesedrama #甜寵愛情電影 #青春 #校園電影 #甜寵愛情劇",
+      "year": 2026,
+      "updatedAt": "2026-12-03T15:00:01Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=OaaQKtzDSE4",
+      "channel": "@freshesp",
+      "originalTitle": "[Doblado Esp] Chico débil es obligado a superar la Prueba Tribal, pero una Bestia Divina lo reconoce",
+      "duration": 4342,
+      "genres": [
+        "Acción"
+      ],
+      "source": "youtube_yt"
+    },
+    {
+      "id": "audio-latino-ejercito-envia-escuadron-suicida-al-rescate-pero-aparece-arma-defin",
+      "slug": "audio-latino-ejercito-envia-escuadron-suicida-al-rescate-pero-aparece-arma-defin",
+      "title": "Audio Latino - Ejército envía Escuadrón Suicida al rescate, pero aparece Arma Definitiva del enemigo",
+      "image": "https://i.ytimg.com/vi/e_4KNQxYA00/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "#MMAFighterKungFu #特種兵 Subscribe for more Chinese television dramas 订阅频道: / @body-if7hc1yk8u SYWCWX #特战行动#十月围城#中国电视剧#特種兵#抗戰#功夫#武侠#武术#玄幻#中国电视剧2023#Chinese Television Dramas #ChineseKungfu#kickboxing...",
+      "year": 2026,
+      "updatedAt": "2026-12-03T14:30:19Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=e_4KNQxYA00",
+      "channel": "@cine-esp",
+      "originalTitle": "Audio Latino - Ejército envía Escuadrón Suicida al rescate, pero aparece Arma Definitiva del enemigo",
+      "duration": 4309,
+      "genres": [
+        "Acción"
+      ],
+      "source": "youtube_yt"
+    },
     {
       "id": "show-de-truman-version-femenina-pelicula-de-comedia-y-drama",
       "slug": "show-de-truman-version-femenina-pelicula-de-comedia-y-drama",
@@ -35481,6 +35541,24 @@
   ],
   "seasons": [
     {
+      "id": "18-anos-despues-chico-que-aprendio-todas-las-artes-de-matar-se-volvio-vengador-p-s1",
+      "seriesId": "18-anos-despues-chico-que-aprendio-todas-las-artes-de-matar-se-volvio-vengador-p",
+      "number": 1,
+      "title": "Película"
+    },
+    {
+      "id": "chico-debil-es-obligado-a-superar-la-prueba-tribal-pero-una-bestia-divina-lo-rec-s1",
+      "seriesId": "chico-debil-es-obligado-a-superar-la-prueba-tribal-pero-una-bestia-divina-lo-rec",
+      "number": 1,
+      "title": "Película"
+    },
+    {
+      "id": "audio-latino-ejercito-envia-escuadron-suicida-al-rescate-pero-aparece-arma-defin-s1",
+      "seriesId": "audio-latino-ejercito-envia-escuadron-suicida-al-rescate-pero-aparece-arma-defin",
+      "number": 1,
+      "title": "Película"
+    },
+    {
       "id": "show-de-truman-version-femenina-pelicula-de-comedia-y-drama-s1",
       "seriesId": "show-de-truman-version-femenina-pelicula-de-comedia-y-drama",
       "number": 1,
@@ -45940,6 +46018,51 @@
     }
   ],
   "episodes": [
+    {
+      "id": "18-anos-despues-chico-que-aprendio-todas-las-artes-de-matar-se-volvio-vengador-p-ep-1",
+      "slug": "18-anos-despues-chico-que-aprendio-todas-las-artes-de-matar-se-volvio-vengador-p-ep-1",
+      "seriesId": "18-anos-despues-chico-que-aprendio-todas-las-artes-de-matar-se-volvio-vengador-p",
+      "seasonId": "18-anos-despues-chico-que-aprendio-todas-las-artes-de-matar-se-volvio-vengador-p-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/Aw8sNZqrRR4"
+        }
+      ],
+      "updatedAt": "2026-12-03T15:30:01Z"
+    },
+    {
+      "id": "chico-debil-es-obligado-a-superar-la-prueba-tribal-pero-una-bestia-divina-lo-rec-ep-1",
+      "slug": "chico-debil-es-obligado-a-superar-la-prueba-tribal-pero-una-bestia-divina-lo-rec-ep-1",
+      "seriesId": "chico-debil-es-obligado-a-superar-la-prueba-tribal-pero-una-bestia-divina-lo-rec",
+      "seasonId": "chico-debil-es-obligado-a-superar-la-prueba-tribal-pero-una-bestia-divina-lo-rec-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/OaaQKtzDSE4"
+        }
+      ],
+      "updatedAt": "2026-12-03T15:00:01Z"
+    },
+    {
+      "id": "audio-latino-ejercito-envia-escuadron-suicida-al-rescate-pero-aparece-arma-defin-ep-1",
+      "slug": "audio-latino-ejercito-envia-escuadron-suicida-al-rescate-pero-aparece-arma-defin-ep-1",
+      "seriesId": "audio-latino-ejercito-envia-escuadron-suicida-al-rescate-pero-aparece-arma-defin",
+      "seasonId": "audio-latino-ejercito-envia-escuadron-suicida-al-rescate-pero-aparece-arma-defin-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/e_4KNQxYA00"
+        }
+      ],
+      "updatedAt": "2026-12-03T14:30:19Z"
+    },
     {
       "id": "show-de-truman-version-femenina-pelicula-de-comedia-y-drama-ep-1",
       "slug": "show-de-truman-version-femenina-pelicula-de-comedia-y-drama-ep-1",
