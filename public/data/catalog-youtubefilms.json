@@ -3,12 +3,12 @@
     "source": "youtubefilms-youtube",
     "version": 2,
     "lite": false,
-    "syncedAt": "2026-12-06T07:45:29.925Z",
+    "syncedAt": "2026-12-06T20:40:40.763Z",
     "minDurationSeconds": 3600,
     "counts": {
-      "movies": 1761,
-      "newInThisSync": 1,
-      "scanned": 301,
+      "movies": 1764,
+      "newInThisSync": 3,
+      "scanned": 303,
       "ignoredByDuration": 300,
       "errors": 0
     },
@@ -32,6 +32,66 @@
     "Drama"
   ],
   "series": [
+    {
+      "id": "boxeador-acepta-a-su-primera-alumna-sin-saber-que-un-mes-despues-eso-lo-salvara",
+      "slug": "boxeador-acepta-a-su-primera-alumna-sin-saber-que-un-mes-despues-eso-lo-salvara",
+      "title": "Boxeador acepta a su primera alumna, sin saber que un mes después eso lo salvará",
+      "image": "https://i.ytimg.com/vi/iaX4u6RSiNA/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "#HuashiTVSeriesChinasEnEspañol #中国电视剧#中国电视剧电影版#Chinese Television Dramas #Full Movie #情感 #出色中國電視劇 #大陸情感劇 #中國電影 #好看中國電影 #出色中國電影 #總裁 #霸道總裁 #chinesedrama #甜寵愛情電影 #青春 #校園電影 #甜寵愛情劇",
+      "year": 2026,
+      "updatedAt": "2026-12-06T15:30:39Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=iaX4u6RSiNA",
+      "channel": "@freshesp",
+      "originalTitle": "[Doblado Esp] Boxeador acepta a su primera alumna, sin saber que un mes después eso lo salvará",
+      "duration": 5618,
+      "genres": [
+        "Acción"
+      ],
+      "source": "youtube_yt"
+    },
+    {
+      "id": "mujer-ignorada-cuidaba-a-tres-solteros-y-una-huerfana-al-irse-todos-se-arrepinti",
+      "slug": "mujer-ignorada-cuidaba-a-tres-solteros-y-una-huerfana-al-irse-todos-se-arrepinti",
+      "title": "Mujer ignorada cuidaba a tres solteros y una huérfana; al Irse, todos se arrepintieron",
+      "image": "https://i.ytimg.com/vi/WUMfvrmPp4M/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "#HuashiTVSeriesChinasEnEspañol #中国电视剧#中国电视剧电影版#Chinese Television Dramas #Full Movie #情感 #出色中國電視劇 #大陸情感劇 #中國電影 #好看中國電影 #出色中國電影 #總裁 #霸道總裁 #chinesedrama #甜寵愛情電影 #青春 #校園電影 #甜寵愛情劇",
+      "year": 2026,
+      "updatedAt": "2026-12-06T15:00:24Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=WUMfvrmPp4M",
+      "channel": "@freshesp",
+      "originalTitle": "[Doblado Esp] Mujer ignorada cuidaba a tres solteros y una huérfana; al Irse, todos se arrepintieron",
+      "duration": 5242,
+      "genres": [
+        "Acción"
+      ],
+      "source": "youtube_yt"
+    },
+    {
+      "id": "audio-latino-huerfana-es-salvada-por-su-enemigo-anos-despues-se-convierte-en-ase",
+      "slug": "audio-latino-huerfana-es-salvada-por-su-enemigo-anos-despues-se-convierte-en-ase",
+      "title": "Audio Latino- Huérfana es salvada por su enemigo; años después se convierte en Asesina para vengarse",
+      "image": "https://i.ytimg.com/vi/ceF_1d1btmg/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "#MMAFighterKungFu #特種兵 Subscribe for more Chinese television dramas 订阅频道: / @body-if7hc1yk8u SYWCWX #特战行动#十月围城#中国电视剧#特種兵#抗戰#功夫#武侠#武术#玄幻#中国电视剧2023#Chinese Television Dramas #ChineseKungfu#kickboxing...",
+      "year": 2026,
+      "updatedAt": "2026-12-06T14:30:32Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=ceF_1d1btmg",
+      "channel": "@cine-esp",
+      "originalTitle": "Audio Latino- Huérfana es salvada por su enemigo; años después se convierte en Asesina para vengarse",
+      "duration": 9836,
+      "genres": [
+        "Acción"
+      ],
+      "source": "youtube_yt"
+    },
     {
       "id": "full-reborn-after-a-shipwreck-a-forgotten-heiress-chooses-a-secret-space-mission",
       "slug": "full-reborn-after-a-shipwreck-a-forgotten-heiress-chooses-a-secret-space-mission",
@@ -35843,6 +35903,24 @@
   ],
   "seasons": [
     {
+      "id": "boxeador-acepta-a-su-primera-alumna-sin-saber-que-un-mes-despues-eso-lo-salvara-s1",
+      "seriesId": "boxeador-acepta-a-su-primera-alumna-sin-saber-que-un-mes-despues-eso-lo-salvara",
+      "number": 1,
+      "title": "Película"
+    },
+    {
+      "id": "mujer-ignorada-cuidaba-a-tres-solteros-y-una-huerfana-al-irse-todos-se-arrepinti-s1",
+      "seriesId": "mujer-ignorada-cuidaba-a-tres-solteros-y-una-huerfana-al-irse-todos-se-arrepinti",
+      "number": 1,
+      "title": "Película"
+    },
+    {
+      "id": "audio-latino-huerfana-es-salvada-por-su-enemigo-anos-despues-se-convierte-en-ase-s1",
+      "seriesId": "audio-latino-huerfana-es-salvada-por-su-enemigo-anos-despues-se-convierte-en-ase",
+      "number": 1,
+      "title": "Película"
+    },
+    {
       "id": "full-reborn-after-a-shipwreck-a-forgotten-heiress-chooses-a-secret-space-mission-s1",
       "seriesId": "full-reborn-after-a-shipwreck-a-forgotten-heiress-chooses-a-secret-space-mission",
       "number": 1,
@@ -46410,6 +46488,51 @@
     }
   ],
   "episodes": [
+    {
+      "id": "boxeador-acepta-a-su-primera-alumna-sin-saber-que-un-mes-despues-eso-lo-salvara-ep-1",
+      "slug": "boxeador-acepta-a-su-primera-alumna-sin-saber-que-un-mes-despues-eso-lo-salvara-ep-1",
+      "seriesId": "boxeador-acepta-a-su-primera-alumna-sin-saber-que-un-mes-despues-eso-lo-salvara",
+      "seasonId": "boxeador-acepta-a-su-primera-alumna-sin-saber-que-un-mes-despues-eso-lo-salvara-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/iaX4u6RSiNA"
+        }
+      ],
+      "updatedAt": "2026-12-06T15:30:39Z"
+    },
+    {
+      "id": "mujer-ignorada-cuidaba-a-tres-solteros-y-una-huerfana-al-irse-todos-se-arrepinti-ep-1",
+      "slug": "mujer-ignorada-cuidaba-a-tres-solteros-y-una-huerfana-al-irse-todos-se-arrepinti-ep-1",
+      "seriesId": "mujer-ignorada-cuidaba-a-tres-solteros-y-una-huerfana-al-irse-todos-se-arrepinti",
+      "seasonId": "mujer-ignorada-cuidaba-a-tres-solteros-y-una-huerfana-al-irse-todos-se-arrepinti-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/WUMfvrmPp4M"
+        }
+      ],
+      "updatedAt": "2026-12-06T15:00:24Z"
+    },
+    {
+      "id": "audio-latino-huerfana-es-salvada-por-su-enemigo-anos-despues-se-convierte-en-ase-ep-1",
+      "slug": "audio-latino-huerfana-es-salvada-por-su-enemigo-anos-despues-se-convierte-en-ase-ep-1",
+      "seriesId": "audio-latino-huerfana-es-salvada-por-su-enemigo-anos-despues-se-convierte-en-ase",
+      "seasonId": "audio-latino-huerfana-es-salvada-por-su-enemigo-anos-despues-se-convierte-en-ase-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/ceF_1d1btmg"
+        }
+      ],
+      "updatedAt": "2026-12-06T14:30:32Z"
+    },
     {
       "id": "full-reborn-after-a-shipwreck-a-forgotten-heiress-chooses-a-secret-space-mission-ep-1",
       "slug": "full-reborn-after-a-shipwreck-a-forgotten-heiress-chooses-a-secret-space-mission-ep-1",
