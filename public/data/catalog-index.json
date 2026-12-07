@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-06T20:40:40.851Z",
+  "generatedAt": "2026-12-07T08:29:22.192Z",
   "imageBase": "https://image.tmdb.org/t/p/w300",
   "catalogs": [
     {
@@ -13,7 +13,7 @@
       "id": "doramas",
       "label": "Doramas",
       "index": "catalog-doramas-index.json",
-      "series": 206
+      "series": 207
     },
     {
       "id": "youtubefilms",
