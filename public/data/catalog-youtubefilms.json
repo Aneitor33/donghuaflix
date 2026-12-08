@@ -3,13 +3,13 @@
     "source": "youtubefilms-youtube",
     "version": 2,
     "lite": false,
-    "syncedAt": "2026-12-07T08:29:22.102Z",
+    "syncedAt": "2026-12-08T02:14:31.136Z",
     "minDurationSeconds": 3600,
     "counts": {
-      "movies": 1764,
-      "newInThisSync": 0,
-      "scanned": 301,
-      "ignoredByDuration": 301,
+      "movies": 1768,
+      "newInThisSync": 4,
+      "scanned": 315,
+      "ignoredByDuration": 311,
       "errors": 0
     },
     "incremental": true,
@@ -32,6 +32,86 @@
     "Drama"
   ],
   "series": [
+    {
+      "id": "full-the-billionaire-plays-dumb-to-expose-his-greedy-family",
+      "slug": "full-the-billionaire-plays-dumb-to-expose-his-greedy-family",
+      "title": "【FULL】The Billionaire Plays Dumb to Expose His Greedy Family",
+      "image": "https://i.ytimg.com/vi/i9irz5rT9Hw/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "The Foolish Billionaire | English Audio. Shared edited compilation.",
+      "year": 2026,
+      "updatedAt": "2026-12-07T17:00:22Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=i9irz5rT9Hw",
+      "channel": "@anime_multiverso",
+      "originalTitle": "【FULL】The Billionaire Plays Dumb to Expose His Greedy Family",
+      "duration": 4157,
+      "genres": [
+        "Acción"
+      ],
+      "source": "youtube_yt"
+    },
+    {
+      "id": "exagente-encubierto-logra-acercarse-al-objetivo-pero-sin-querer-se-enamora-de-su",
+      "slug": "exagente-encubierto-logra-acercarse-al-objetivo-pero-sin-querer-se-enamora-de-su",
+      "title": "Exagente Encubierto logra acercarse al objetivo, pero sin querer se enamora de su Hija",
+      "image": "https://i.ytimg.com/vi/tj6odlUHo9E/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "#HuashiTVSeriesChinasEnEspañol #中国电视剧#中国电视剧电影版#Chinese Television Dramas #Full Movie #情感 #出色中國電視劇 #大陸情感劇 #中國電影 #好看中國電影 #出色中國電影 #總裁 #霸道總裁 #chinesedrama #甜寵愛情電影 #青春 #校園電影 #甜寵愛情劇",
+      "year": 2026,
+      "updatedAt": "2026-12-07T15:45:38Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=tj6odlUHo9E",
+      "channel": "@freshesp",
+      "originalTitle": "[Doblado Esp] Exagente Encubierto logra acercarse al objetivo, pero sin querer se enamora de su Hija",
+      "duration": 4476,
+      "genres": [
+        "Acción"
+      ],
+      "source": "youtube_yt"
+    },
+    {
+      "id": "organizacion-de-asesinos-acoge-a-chica-de-familia-asesinada-y-la-forma-como-ases",
+      "slug": "organizacion-de-asesinos-acoge-a-chica-de-familia-asesinada-y-la-forma-como-ases",
+      "title": "Organización de Asesinos acoge a chica de familia asesinada y la forma como Asesina",
+      "image": "https://i.ytimg.com/vi/1u-HRlaltK0/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "#HuashiTVSeriesChinasEnEspañol #中国电视剧#中国电视剧电影版#Chinese Television Dramas #Full Movie #情感 #出色中國電視劇 #大陸情感劇 #中國電影 #好看中國電影 #出色中國電影 #總裁 #霸道總裁 #chinesedrama #甜寵愛情電影 #青春 #校園電影 #甜寵愛情劇",
+      "year": 2026,
+      "updatedAt": "2026-12-07T15:30:37Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=1u-HRlaltK0",
+      "channel": "@freshesp",
+      "originalTitle": "[Doblado Esp] Organización de Asesinos acoge a chica de familia asesinada y la forma como Asesina",
+      "duration": 4415,
+      "genres": [
+        "Drama"
+      ],
+      "source": "youtube_yt"
+    },
+    {
+      "id": "audio-latino-ejercito-envia-a-todos-sus-soldados-al-rescate-pero-la-banda-ataca-",
+      "slug": "audio-latino-ejercito-envia-a-todos-sus-soldados-al-rescate-pero-la-banda-ataca-",
+      "title": "Audio Latino - Ejército envía a todos sus Soldados al rescate, pero la Banda ataca primero",
+      "image": "https://i.ytimg.com/vi/nU_u275-fTI/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "#MMAFighterKungFu #特種兵 Subscribe for more Chinese television dramas 订阅频道: / @body-if7hc1yk8u SYWCWX #特战行动#十月围城#中国电视剧#特種兵#抗戰#功夫#武侠#武术#玄幻#中国电视剧2023#Chinese Television Dramas #ChineseKungfu#kickboxing...",
+      "year": 2026,
+      "updatedAt": "2026-12-07T14:30:00Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=nU_u275-fTI",
+      "channel": "@cine-esp",
+      "originalTitle": "Audio Latino - Ejército envía a todos sus Soldados al rescate, pero la Banda ataca primero.",
+      "duration": 4413,
+      "genres": [
+        "Acción"
+      ],
+      "source": "youtube_yt"
+    },
     {
       "id": "boxeador-acepta-a-su-primera-alumna-sin-saber-que-un-mes-despues-eso-lo-salvara",
       "slug": "boxeador-acepta-a-su-primera-alumna-sin-saber-que-un-mes-despues-eso-lo-salvara",
@@ -35903,6 +35983,30 @@
   ],
   "seasons": [
     {
+      "id": "full-the-billionaire-plays-dumb-to-expose-his-greedy-family-s1",
+      "seriesId": "full-the-billionaire-plays-dumb-to-expose-his-greedy-family",
+      "number": 1,
+      "title": "Película"
+    },
+    {
+      "id": "exagente-encubierto-logra-acercarse-al-objetivo-pero-sin-querer-se-enamora-de-su-s1",
+      "seriesId": "exagente-encubierto-logra-acercarse-al-objetivo-pero-sin-querer-se-enamora-de-su",
+      "number": 1,
+      "title": "Película"
+    },
+    {
+      "id": "organizacion-de-asesinos-acoge-a-chica-de-familia-asesinada-y-la-forma-como-ases-s1",
+      "seriesId": "organizacion-de-asesinos-acoge-a-chica-de-familia-asesinada-y-la-forma-como-ases",
+      "number": 1,
+      "title": "Película"
+    },
+    {
+      "id": "audio-latino-ejercito-envia-a-todos-sus-soldados-al-rescate-pero-la-banda-ataca--s1",
+      "seriesId": "audio-latino-ejercito-envia-a-todos-sus-soldados-al-rescate-pero-la-banda-ataca-",
+      "number": 1,
+      "title": "Película"
+    },
+    {
       "id": "boxeador-acepta-a-su-primera-alumna-sin-saber-que-un-mes-despues-eso-lo-salvara-s1",
       "seriesId": "boxeador-acepta-a-su-primera-alumna-sin-saber-que-un-mes-despues-eso-lo-salvara",
       "number": 1,
@@ -46488,6 +46592,66 @@
     }
   ],
   "episodes": [
+    {
+      "id": "full-the-billionaire-plays-dumb-to-expose-his-greedy-family-ep-1",
+      "slug": "full-the-billionaire-plays-dumb-to-expose-his-greedy-family-ep-1",
+      "seriesId": "full-the-billionaire-plays-dumb-to-expose-his-greedy-family",
+      "seasonId": "full-the-billionaire-plays-dumb-to-expose-his-greedy-family-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/i9irz5rT9Hw"
+        }
+      ],
+      "updatedAt": "2026-12-07T17:00:22Z"
+    },
+    {
+      "id": "exagente-encubierto-logra-acercarse-al-objetivo-pero-sin-querer-se-enamora-de-su-ep-1",
+      "slug": "exagente-encubierto-logra-acercarse-al-objetivo-pero-sin-querer-se-enamora-de-su-ep-1",
+      "seriesId": "exagente-encubierto-logra-acercarse-al-objetivo-pero-sin-querer-se-enamora-de-su",
+      "seasonId": "exagente-encubierto-logra-acercarse-al-objetivo-pero-sin-querer-se-enamora-de-su-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/tj6odlUHo9E"
+        }
+      ],
+      "updatedAt": "2026-12-07T15:45:38Z"
+    },
+    {
+      "id": "organizacion-de-asesinos-acoge-a-chica-de-familia-asesinada-y-la-forma-como-ases-ep-1",
+      "slug": "organizacion-de-asesinos-acoge-a-chica-de-familia-asesinada-y-la-forma-como-ases-ep-1",
+      "seriesId": "organizacion-de-asesinos-acoge-a-chica-de-familia-asesinada-y-la-forma-como-ases",
+      "seasonId": "organizacion-de-asesinos-acoge-a-chica-de-familia-asesinada-y-la-forma-como-ases-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/1u-HRlaltK0"
+        }
+      ],
+      "updatedAt": "2026-12-07T15:30:37Z"
+    },
+    {
+      "id": "audio-latino-ejercito-envia-a-todos-sus-soldados-al-rescate-pero-la-banda-ataca--ep-1",
+      "slug": "audio-latino-ejercito-envia-a-todos-sus-soldados-al-rescate-pero-la-banda-ataca--ep-1",
+      "seriesId": "audio-latino-ejercito-envia-a-todos-sus-soldados-al-rescate-pero-la-banda-ataca-",
+      "seasonId": "audio-latino-ejercito-envia-a-todos-sus-soldados-al-rescate-pero-la-banda-ataca--s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/nU_u275-fTI"
+        }
+      ],
+      "updatedAt": "2026-12-07T14:30:00Z"
+    },
     {
       "id": "boxeador-acepta-a-su-primera-alumna-sin-saber-que-un-mes-despues-eso-lo-salvara-ep-1",
       "slug": "boxeador-acepta-a-su-primera-alumna-sin-saber-que-un-mes-despues-eso-lo-salvara-ep-1",
