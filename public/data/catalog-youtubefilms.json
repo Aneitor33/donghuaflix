@@ -3,13 +3,13 @@
     "source": "youtubefilms-youtube",
     "version": 2,
     "lite": false,
-    "syncedAt": "2026-12-08T18:42:39.349Z",
+    "syncedAt": "2026-12-09T11:38:24.763Z",
     "minDurationSeconds": 3600,
     "counts": {
-      "movies": 1774,
-      "newInThisSync": 6,
-      "scanned": 322,
-      "ignoredByDuration": 316,
+      "movies": 1775,
+      "newInThisSync": 1,
+      "scanned": 321,
+      "ignoredByDuration": 320,
       "errors": 0
     },
     "incremental": true,
@@ -32,6 +32,26 @@
     "Drama"
   ],
   "series": [
+    {
+      "id": "full-my-sister-named-me-her-child-s-mother-at-her-engagement-party-my-recordings",
+      "slug": "full-my-sister-named-me-her-child-s-mother-at-her-engagement-party-my-recordings",
+      "title": "【FULL】My Sister Named Me Her Child's Mother at Her Engagement Party. My Recordings Exposed Her",
+      "image": "https://i.ytimg.com/vi/waJkJ_lO13c/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "",
+      "year": 2026,
+      "updatedAt": "2026-12-09T11:00:21Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=waJkJ_lO13c",
+      "channel": "@anime_multiverso",
+      "originalTitle": "【FULL】My Sister Named Me Her Child's Mother at Her Engagement Party. My Recordings Exposed Her",
+      "duration": 4712,
+      "genres": [
+        "Acción"
+      ],
+      "source": "youtube_yt"
+    },
     {
       "id": "tras-anos-el-hombre-se-enamora-del-primer-amor-de-su-hermano-hija-del-enemigo",
       "slug": "tras-anos-el-hombre-se-enamora-del-primer-amor-de-su-hermano-hija-del-enemigo",
@@ -36105,6 +36125,12 @@
   ],
   "seasons": [
     {
+      "id": "full-my-sister-named-me-her-child-s-mother-at-her-engagement-party-my-recordings-s1",
+      "seriesId": "full-my-sister-named-me-her-child-s-mother-at-her-engagement-party-my-recordings",
+      "number": 1,
+      "title": "Película"
+    },
+    {
       "id": "tras-anos-el-hombre-se-enamora-del-primer-amor-de-su-hermano-hija-del-enemigo-s1",
       "seriesId": "tras-anos-el-hombre-se-enamora-del-primer-amor-de-su-hermano-hija-del-enemigo",
       "number": 1,
@@ -46750,6 +46776,21 @@
     }
   ],
   "episodes": [
+    {
+      "id": "full-my-sister-named-me-her-child-s-mother-at-her-engagement-party-my-recordings-ep-1",
+      "slug": "full-my-sister-named-me-her-child-s-mother-at-her-engagement-party-my-recordings-ep-1",
+      "seriesId": "full-my-sister-named-me-her-child-s-mother-at-her-engagement-party-my-recordings",
+      "seasonId": "full-my-sister-named-me-her-child-s-mother-at-her-engagement-party-my-recordings-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/waJkJ_lO13c"
+        }
+      ],
+      "updatedAt": "2026-12-09T11:00:21Z"
+    },
     {
       "id": "tras-anos-el-hombre-se-enamora-del-primer-amor-de-su-hermano-hija-del-enemigo-ep-1",
       "slug": "tras-anos-el-hombre-se-enamora-del-primer-amor-de-su-hermano-hija-del-enemigo-ep-1",
