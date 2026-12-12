@@ -3,13 +3,13 @@
     "source": "youtubefilms-youtube",
     "version": 2,
     "lite": false,
-    "syncedAt": "2026-12-11T15:19:55.714Z",
+    "syncedAt": "2026-12-12T09:43:40.598Z",
     "minDurationSeconds": 3600,
     "counts": {
-      "movies": 1786,
-      "newInThisSync": 3,
-      "scanned": 335,
-      "ignoredByDuration": 332,
+      "movies": 1790,
+      "newInThisSync": 4,
+      "scanned": 342,
+      "ignoredByDuration": 338,
       "errors": 0
     },
     "incremental": true,
@@ -32,6 +32,66 @@
     "Drama"
   ],
   "series": [
+    {
+      "id": "full-a-billionaire-fakes-going-broke-one-clerk-risks-500-000-for-him-and-refuses",
+      "slug": "full-a-billionaire-fakes-going-broke-one-clerk-risks-500-000-for-him-and-refuses",
+      "title": "【FULL】A Billionaire Fakes Going Broke—One Clerk Risks $500,000 for Him and Refuses His $5M Reward",
+      "image": "https://i.ytimg.com/vi/JzbWOrDIpUU/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "The Billionaire's Test Bride All stories are fictional and dramatized for entertainment purposes. All short dramas are officially authorized. Unauthorized copying or re-uploading is prohibited. #Sh...",
+      "year": 2026,
+      "updatedAt": "2026-12-12T04:10:06Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=JzbWOrDIpUU",
+      "channel": "@anime_multiverso",
+      "originalTitle": "【FULL】A Billionaire Fakes Going Broke—One Clerk Risks $500,000 for Him and Refuses His $5M Reward",
+      "duration": 4456,
+      "genres": [
+        "Acción"
+      ],
+      "source": "youtube_yt"
+    },
+    {
+      "id": "full-dumped-in-a-black-friday-snowstorm-she-cancels-the-black-card-funding-her-e",
+      "slug": "full-dumped-in-a-black-friday-snowstorm-she-cancels-the-black-card-funding-her-e",
+      "title": "【FULL】Dumped in a Black Friday Snowstorm, She Cancels the Black Card Funding Her Ex's Entire Family",
+      "image": "https://i.ytimg.com/vi/8mPRB4rJbRc/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "Black Friday Divorce: My Ex's Family Begs for Mercy All stories are fictional and dramatized for entertainment purposes. All short dramas are officially authorized. Unauthorized copying or re-uploa...",
+      "year": 2026,
+      "updatedAt": "2026-12-12T02:15:03Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=8mPRB4rJbRc",
+      "channel": "@anime_multiverso",
+      "originalTitle": "【FULL】Dumped in a Black Friday Snowstorm, She Cancels the Black Card Funding Her Ex's Entire Family",
+      "duration": 3866,
+      "genres": [
+        "Acción"
+      ],
+      "source": "youtube_yt"
+    },
+    {
+      "id": "mafia-va-a-vender-a-la-chica-pero-su-novio-comando-esta-por-rodear-su-campamento",
+      "slug": "mafia-va-a-vender-a-la-chica-pero-su-novio-comando-esta-por-rodear-su-campamento",
+      "title": "Mafia va a vender a la chica, pero su Novio Comando está por Rodear su Campamento",
+      "image": "https://i.ytimg.com/vi/COL30SZw_j8/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "#HuashiTVSeriesChinasEnEspañol #中国电视剧#中国电视剧电影版#Chinese Television Dramas #Full Movie #情感 #出色中國電視劇 #大陸情感劇 #中國電影 #好看中國電影 #出色中國電影 #總裁 #霸道總裁 #chinesedrama #甜寵愛情電影 #青春 #校園電影 #甜寵愛情劇",
+      "year": 2026,
+      "updatedAt": "2026-12-11T15:30:10Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=COL30SZw_j8",
+      "channel": "@freshesp",
+      "originalTitle": "[Doblado Esp] Mafia va a vender a la chica, pero su Novio Comando está por Rodear su Campamento",
+      "duration": 4882,
+      "genres": [
+        "Acción"
+      ],
+      "source": "youtube_yt"
+    },
     {
       "id": "chica-con-violencia-conquisto-al-arrogante-cargador-y-corazon-del-chico-que-le-g",
       "slug": "chica-con-violencia-conquisto-al-arrogante-cargador-y-corazon-del-chico-que-le-g",
@@ -89,6 +149,28 @@
       "duration": 5080,
       "genres": [
         "Acción"
+      ],
+      "source": "youtube_yt"
+    },
+    {
+      "id": "full-cruza-a-mundo-demoniaco-doma-a-cuatro-esposas-bestia-y-vuelve-con-amor",
+      "slug": "full-cruza-a-mundo-demoniaco-doma-a-cuatro-esposas-bestia-y-vuelve-con-amor",
+      "title": "【FULL】Cruza a mundo demoníaco, doma a cuatro esposas bestia y vuelve con amor.🔥",
+      "image": "https://i.ytimg.com/vi/3AgN6EQrLP4/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "｜Te invito a suscribirte al canal y a estar atento al próximo video.｜ La chica moderna Shen Yao transmigra en un instante y se convierte en el Tirano de Lingxiao, despreciado por todos los demonios...",
+      "year": 2026,
+      "updatedAt": "2026-12-11T14:00:07Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=3AgN6EQrLP4",
+      "channel": "@kb025-p4s",
+      "originalTitle": "【FULL】Cruza a mundo demoníaco, doma a cuatro esposas bestia y vuelve con amor.🔥",
+      "duration": 8518,
+      "genres": [
+        "Romance",
+        "Fantasía/Cultivación",
+        "Comedia"
       ],
       "source": "youtube_yt"
     },
@@ -36347,6 +36429,24 @@
   ],
   "seasons": [
     {
+      "id": "full-a-billionaire-fakes-going-broke-one-clerk-risks-500-000-for-him-and-refuses-s1",
+      "seriesId": "full-a-billionaire-fakes-going-broke-one-clerk-risks-500-000-for-him-and-refuses",
+      "number": 1,
+      "title": "Película"
+    },
+    {
+      "id": "full-dumped-in-a-black-friday-snowstorm-she-cancels-the-black-card-funding-her-e-s1",
+      "seriesId": "full-dumped-in-a-black-friday-snowstorm-she-cancels-the-black-card-funding-her-e",
+      "number": 1,
+      "title": "Película"
+    },
+    {
+      "id": "mafia-va-a-vender-a-la-chica-pero-su-novio-comando-esta-por-rodear-su-campamento-s1",
+      "seriesId": "mafia-va-a-vender-a-la-chica-pero-su-novio-comando-esta-por-rodear-su-campamento",
+      "number": 1,
+      "title": "Película"
+    },
+    {
       "id": "chica-con-violencia-conquisto-al-arrogante-cargador-y-corazon-del-chico-que-le-g-s1",
       "seriesId": "chica-con-violencia-conquisto-al-arrogante-cargador-y-corazon-del-chico-que-le-g",
       "number": 1,
@@ -36361,6 +36461,12 @@
     {
       "id": "audio-latino-policia-encubierto-se-une-a-banda-pero-no-espera-que-una-guerra-est-s1",
       "seriesId": "audio-latino-policia-encubierto-se-une-a-banda-pero-no-espera-que-una-guerra-est",
+      "number": 1,
+      "title": "Película"
+    },
+    {
+      "id": "full-cruza-a-mundo-demoniaco-doma-a-cuatro-esposas-bestia-y-vuelve-con-amor-s1",
+      "seriesId": "full-cruza-a-mundo-demoniaco-doma-a-cuatro-esposas-bestia-y-vuelve-con-amor",
       "number": 1,
       "title": "Película"
     },
@@ -47065,6 +47171,51 @@
   ],
   "episodes": [
     {
+      "id": "full-a-billionaire-fakes-going-broke-one-clerk-risks-500-000-for-him-and-refuses-ep-1",
+      "slug": "full-a-billionaire-fakes-going-broke-one-clerk-risks-500-000-for-him-and-refuses-ep-1",
+      "seriesId": "full-a-billionaire-fakes-going-broke-one-clerk-risks-500-000-for-him-and-refuses",
+      "seasonId": "full-a-billionaire-fakes-going-broke-one-clerk-risks-500-000-for-him-and-refuses-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/JzbWOrDIpUU"
+        }
+      ],
+      "updatedAt": "2026-12-12T04:10:06Z"
+    },
+    {
+      "id": "full-dumped-in-a-black-friday-snowstorm-she-cancels-the-black-card-funding-her-e-ep-1",
+      "slug": "full-dumped-in-a-black-friday-snowstorm-she-cancels-the-black-card-funding-her-e-ep-1",
+      "seriesId": "full-dumped-in-a-black-friday-snowstorm-she-cancels-the-black-card-funding-her-e",
+      "seasonId": "full-dumped-in-a-black-friday-snowstorm-she-cancels-the-black-card-funding-her-e-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/8mPRB4rJbRc"
+        }
+      ],
+      "updatedAt": "2026-12-12T02:15:03Z"
+    },
+    {
+      "id": "mafia-va-a-vender-a-la-chica-pero-su-novio-comando-esta-por-rodear-su-campamento-ep-1",
+      "slug": "mafia-va-a-vender-a-la-chica-pero-su-novio-comando-esta-por-rodear-su-campamento-ep-1",
+      "seriesId": "mafia-va-a-vender-a-la-chica-pero-su-novio-comando-esta-por-rodear-su-campamento",
+      "seasonId": "mafia-va-a-vender-a-la-chica-pero-su-novio-comando-esta-por-rodear-su-campamento-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/COL30SZw_j8"
+        }
+      ],
+      "updatedAt": "2026-12-11T15:30:10Z"
+    },
+    {
       "id": "chica-con-violencia-conquisto-al-arrogante-cargador-y-corazon-del-chico-que-le-g-ep-1",
       "slug": "chica-con-violencia-conquisto-al-arrogante-cargador-y-corazon-del-chico-que-le-g-ep-1",
       "seriesId": "chica-con-violencia-conquisto-al-arrogante-cargador-y-corazon-del-chico-que-le-g",
@@ -47108,6 +47259,21 @@
         }
       ],
       "updatedAt": "2026-12-11T14:30:00Z"
+    },
+    {
+      "id": "full-cruza-a-mundo-demoniaco-doma-a-cuatro-esposas-bestia-y-vuelve-con-amor-ep-1",
+      "slug": "full-cruza-a-mundo-demoniaco-doma-a-cuatro-esposas-bestia-y-vuelve-con-amor-ep-1",
+      "seriesId": "full-cruza-a-mundo-demoniaco-doma-a-cuatro-esposas-bestia-y-vuelve-con-amor",
+      "seasonId": "full-cruza-a-mundo-demoniaco-doma-a-cuatro-esposas-bestia-y-vuelve-con-amor-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/3AgN6EQrLP4"
+        }
+      ],
+      "updatedAt": "2026-12-11T14:00:07Z"
     },
     {
       "id": "ingeniero-desempleado-forzado-a-repartidor-para-proteger-su-familia-del-enemigo-ep-1",
