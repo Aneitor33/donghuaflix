@@ -3,13 +3,13 @@
     "source": "youtubefilms-youtube",
     "version": 2,
     "lite": false,
-    "syncedAt": "2026-12-18T05:33:44.279Z",
+    "syncedAt": "2026-12-18T12:57:29.634Z",
     "minDurationSeconds": 3600,
     "counts": {
-      "movies": 1832,
+      "movies": 1833,
       "newInThisSync": 1,
-      "scanned": 412,
-      "ignoredByDuration": 411,
+      "scanned": 418,
+      "ignoredByDuration": 417,
       "errors": 0
     },
     "incremental": true,
@@ -32,6 +32,26 @@
     "Drama"
   ],
   "series": [
+    {
+      "id": "full-dumped-by-her-boyfriend-a-cleaner-found-a-magic-ring-that-changed-everythin",
+      "slug": "full-dumped-by-her-boyfriend-a-cleaner-found-a-magic-ring-that-changed-everythin",
+      "title": "【FULL】Dumped by Her Boyfriend, a Cleaner Found a Magic Ring That Changed Everything",
+      "image": "https://i.ytimg.com/vi/nSuob65XN_I/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "The Slimming Ring | English Audio. Shared edited compilation.",
+      "year": 2026,
+      "updatedAt": "2026-12-18T06:00:10Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=nSuob65XN_I",
+      "channel": "@anime_multiverso",
+      "originalTitle": "【FULL】Dumped by Her Boyfriend, a Cleaner Found a Magic Ring That Changed Everything",
+      "duration": 3748,
+      "genres": [
+        "Acción"
+      ],
+      "source": "youtube_yt"
+    },
     {
       "id": "full-a-human-nanny-hears-the-vampire-heirs-thoughts-and-wins-their-father-s-hear",
       "slug": "full-a-human-nanny-hears-the-vampire-heirs-thoughts-and-wins-their-father-s-hear",
@@ -37276,6 +37296,12 @@
   ],
   "seasons": [
     {
+      "id": "full-dumped-by-her-boyfriend-a-cleaner-found-a-magic-ring-that-changed-everythin-s1",
+      "seriesId": "full-dumped-by-her-boyfriend-a-cleaner-found-a-magic-ring-that-changed-everythin",
+      "number": 1,
+      "title": "Película"
+    },
+    {
       "id": "full-a-human-nanny-hears-the-vampire-heirs-thoughts-and-wins-their-father-s-hear-s1",
       "seriesId": "full-a-human-nanny-hears-the-vampire-heirs-thoughts-and-wins-their-father-s-hear",
       "number": 1,
@@ -48269,6 +48295,21 @@
     }
   ],
   "episodes": [
+    {
+      "id": "full-dumped-by-her-boyfriend-a-cleaner-found-a-magic-ring-that-changed-everythin-ep-1",
+      "slug": "full-dumped-by-her-boyfriend-a-cleaner-found-a-magic-ring-that-changed-everythin-ep-1",
+      "seriesId": "full-dumped-by-her-boyfriend-a-cleaner-found-a-magic-ring-that-changed-everythin",
+      "seasonId": "full-dumped-by-her-boyfriend-a-cleaner-found-a-magic-ring-that-changed-everythin-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/nSuob65XN_I"
+        }
+      ],
+      "updatedAt": "2026-12-18T06:00:10Z"
+    },
     {
       "id": "full-a-human-nanny-hears-the-vampire-heirs-thoughts-and-wins-their-father-s-hear-ep-1",
       "slug": "full-a-human-nanny-hears-the-vampire-heirs-thoughts-and-wins-their-father-s-hear-ep-1",
