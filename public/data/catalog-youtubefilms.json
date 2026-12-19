@@ -3,13 +3,13 @@
     "source": "youtubefilms-youtube",
     "version": 2,
     "lite": false,
-    "syncedAt": "2026-12-19T12:27:03.485Z",
+    "syncedAt": "2026-12-19T21:27:38.478Z",
     "minDurationSeconds": 3600,
     "counts": {
-      "movies": 1838,
-      "newInThisSync": 0,
-      "scanned": 425,
-      "ignoredByDuration": 425,
+      "movies": 1842,
+      "newInThisSync": 4,
+      "scanned": 430,
+      "ignoredByDuration": 426,
       "errors": 0
     },
     "incremental": true,
@@ -32,6 +32,88 @@
     "Drama"
   ],
   "series": [
+    {
+      "id": "el-principe-enmascarado-pelicula-de-accion-de-guerra-historica",
+      "slug": "el-principe-enmascarado-pelicula-de-accion-de-guerra-historica",
+      "title": "El Príncipe Enmascarado Película de Acción de Guerra Histórica",
+      "image": "https://i.ytimg.com/vi/7GAG3EBJW3c/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "Sinopsis: La película de acción de guerra histórica \"El Príncipe Enmascarado\" trata sobre la legendaria historia del Príncipe Langling, Gao Changgong, quien lideró el ejército del Reino de Qi del N...",
+      "year": 2026,
+      "updatedAt": "2026-12-19T16:00:01Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=7GAG3EBJW3c",
+      "channel": "@moxispanish",
+      "originalTitle": "El Príncipe Enmascarado | Película de Acción de Guerra Histórica | Completa en Español HD",
+      "duration": 4752,
+      "genres": [
+        "Acción",
+        "Histórico",
+        "Fantasía/Cultivación"
+      ],
+      "source": "youtube_yt"
+    },
+    {
+      "id": "matones-insultan-a-bailarina-sin-saber-que-quien-mira-el-baile-es-generala-retir",
+      "slug": "matones-insultan-a-bailarina-sin-saber-que-quien-mira-el-baile-es-generala-retir",
+      "title": "Matones insultan a Bailarina, sin saber que quien mira el baile es Generala Retirada!",
+      "image": "https://i.ytimg.com/vi/GRZIwjtAO78/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "#HuashiTVSeriesChinasEnEspañol #中国电视剧#中国电视剧电影版#Chinese Television Dramas #Full Movie #情感 #出色中國電視劇 #大陸情感劇 #中國電影 #好看中國電影 #出色中國電影 #總裁 #霸道總裁 #chinesedrama #甜寵愛情電影 #青春 #校園電影 #甜寵愛情劇",
+      "year": 2026,
+      "updatedAt": "2026-12-19T15:45:10Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=GRZIwjtAO78",
+      "channel": "@freshesp",
+      "originalTitle": "[Doblado Esp] Matones insultan a Bailarina, sin saber que quien mira el baile es Generala Retirada!",
+      "duration": 5074,
+      "genres": [
+        "Acción"
+      ],
+      "source": "youtube_yt"
+    },
+    {
+      "id": "contrabandistas-huyen-al-monte-comandos-sellan-toda-ruta-y-cierran-el-cerco",
+      "slug": "contrabandistas-huyen-al-monte-comandos-sellan-toda-ruta-y-cierran-el-cerco",
+      "title": "Contrabandistas huyen al monte_ ¡Comandos sellan toda ruta y cierran el cerco!",
+      "image": "https://i.ytimg.com/vi/ShV0ErKA3Xc/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "#HuashiTVSeriesChinasEnEspañol #中国电视剧#中国电视剧电影版#Chinese Television Dramas #Full Movie #情感 #出色中國電視劇 #大陸情感劇 #中國電影 #好看中國電影 #出色中國電影 #總裁 #霸道總裁 #chinesedrama #甜寵愛情電影 #青春 #校園電影 #甜寵愛情劇",
+      "year": 2026,
+      "updatedAt": "2026-12-19T15:30:28Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=ShV0ErKA3Xc",
+      "channel": "@freshesp",
+      "originalTitle": "[Doblado Esp] Contrabandistas huyen al monte_ ¡Comandos sellan toda ruta y cierran el cerco!",
+      "duration": 5005,
+      "genres": [
+        "Acción"
+      ],
+      "source": "youtube_yt"
+    },
+    {
+      "id": "audio-latino-generala-es-humillada-por-matones-asi-que-hace-que-todos-mueran-por",
+      "slug": "audio-latino-generala-es-humillada-por-matones-asi-que-hace-que-todos-mueran-por",
+      "title": "Audio Latino - Generala es humillada por Matones, así que hace que Todos Mueran por sus padres",
+      "image": "https://i.ytimg.com/vi/SsrqV6UXpiM/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "#MMAFighterKungFu #特種兵 Subscribe for more Chinese television dramas 订阅频道: / @body-if7hc1yk8u SYWCWX #特战行动#十月围城#中国电视剧#特種兵#抗戰#功夫#武侠#武术#玄幻#中国电视剧2023#Chinese Television Dramas #ChineseKungfu#kickboxing...",
+      "year": 2026,
+      "updatedAt": "2026-12-19T14:30:27Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=SsrqV6UXpiM",
+      "channel": "@cine-esp",
+      "originalTitle": "Audio Latino - Generala es humillada por Matones, así que hace que Todos Mueran por sus padres",
+      "duration": 4179,
+      "genres": [
+        "Acción"
+      ],
+      "source": "youtube_yt"
+    },
     {
       "id": "full-she-left-her-husband-in-a-snowstorm-he-was-the-tycoon-funding-her-family",
       "slug": "full-she-left-her-husband-in-a-snowstorm-he-was-the-tycoon-funding-her-family",
@@ -37397,6 +37479,30 @@
   ],
   "seasons": [
     {
+      "id": "el-principe-enmascarado-pelicula-de-accion-de-guerra-historica-s1",
+      "seriesId": "el-principe-enmascarado-pelicula-de-accion-de-guerra-historica",
+      "number": 1,
+      "title": "Película"
+    },
+    {
+      "id": "matones-insultan-a-bailarina-sin-saber-que-quien-mira-el-baile-es-generala-retir-s1",
+      "seriesId": "matones-insultan-a-bailarina-sin-saber-que-quien-mira-el-baile-es-generala-retir",
+      "number": 1,
+      "title": "Película"
+    },
+    {
+      "id": "contrabandistas-huyen-al-monte-comandos-sellan-toda-ruta-y-cierran-el-cerco-s1",
+      "seriesId": "contrabandistas-huyen-al-monte-comandos-sellan-toda-ruta-y-cierran-el-cerco",
+      "number": 1,
+      "title": "Película"
+    },
+    {
+      "id": "audio-latino-generala-es-humillada-por-matones-asi-que-hace-que-todos-mueran-por-s1",
+      "seriesId": "audio-latino-generala-es-humillada-por-matones-asi-que-hace-que-todos-mueran-por",
+      "number": 1,
+      "title": "Película"
+    },
+    {
       "id": "full-she-left-her-husband-in-a-snowstorm-he-was-the-tycoon-funding-her-family-s1",
       "seriesId": "full-she-left-her-husband-in-a-snowstorm-he-was-the-tycoon-funding-her-family",
       "number": 1,
@@ -48426,6 +48532,66 @@
     }
   ],
   "episodes": [
+    {
+      "id": "el-principe-enmascarado-pelicula-de-accion-de-guerra-historica-ep-1",
+      "slug": "el-principe-enmascarado-pelicula-de-accion-de-guerra-historica-ep-1",
+      "seriesId": "el-principe-enmascarado-pelicula-de-accion-de-guerra-historica",
+      "seasonId": "el-principe-enmascarado-pelicula-de-accion-de-guerra-historica-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/7GAG3EBJW3c"
+        }
+      ],
+      "updatedAt": "2026-12-19T16:00:01Z"
+    },
+    {
+      "id": "matones-insultan-a-bailarina-sin-saber-que-quien-mira-el-baile-es-generala-retir-ep-1",
+      "slug": "matones-insultan-a-bailarina-sin-saber-que-quien-mira-el-baile-es-generala-retir-ep-1",
+      "seriesId": "matones-insultan-a-bailarina-sin-saber-que-quien-mira-el-baile-es-generala-retir",
+      "seasonId": "matones-insultan-a-bailarina-sin-saber-que-quien-mira-el-baile-es-generala-retir-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/GRZIwjtAO78"
+        }
+      ],
+      "updatedAt": "2026-12-19T15:45:10Z"
+    },
+    {
+      "id": "contrabandistas-huyen-al-monte-comandos-sellan-toda-ruta-y-cierran-el-cerco-ep-1",
+      "slug": "contrabandistas-huyen-al-monte-comandos-sellan-toda-ruta-y-cierran-el-cerco-ep-1",
+      "seriesId": "contrabandistas-huyen-al-monte-comandos-sellan-toda-ruta-y-cierran-el-cerco",
+      "seasonId": "contrabandistas-huyen-al-monte-comandos-sellan-toda-ruta-y-cierran-el-cerco-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/ShV0ErKA3Xc"
+        }
+      ],
+      "updatedAt": "2026-12-19T15:30:28Z"
+    },
+    {
+      "id": "audio-latino-generala-es-humillada-por-matones-asi-que-hace-que-todos-mueran-por-ep-1",
+      "slug": "audio-latino-generala-es-humillada-por-matones-asi-que-hace-que-todos-mueran-por-ep-1",
+      "seriesId": "audio-latino-generala-es-humillada-por-matones-asi-que-hace-que-todos-mueran-por",
+      "seasonId": "audio-latino-generala-es-humillada-por-matones-asi-que-hace-que-todos-mueran-por-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/SsrqV6UXpiM"
+        }
+      ],
+      "updatedAt": "2026-12-19T14:30:27Z"
+    },
     {
       "id": "full-she-left-her-husband-in-a-snowstorm-he-was-the-tycoon-funding-her-family-ep-1",
       "slug": "full-she-left-her-husband-in-a-snowstorm-he-was-the-tycoon-funding-her-family-ep-1",
