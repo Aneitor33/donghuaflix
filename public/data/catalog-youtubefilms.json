@@ -3,12 +3,12 @@
     "source": "youtubefilms-youtube",
     "version": 2,
     "lite": false,
-    "syncedAt": "2026-12-20T21:44:12.290Z",
+    "syncedAt": "2026-12-21T05:51:17.286Z",
     "minDurationSeconds": 3600,
     "counts": {
       "movies": 1846,
-      "newInThisSync": 4,
-      "scanned": 429,
+      "newInThisSync": 0,
+      "scanned": 425,
       "ignoredByDuration": 425,
       "errors": 0
     },
