@@ -3,13 +3,13 @@
     "source": "youtubefilms-youtube",
     "version": 2,
     "lite": false,
-    "syncedAt": "2026-12-21T05:51:17.286Z",
+    "syncedAt": "2026-12-21T15:41:38.745Z",
     "minDurationSeconds": 3600,
     "counts": {
-      "movies": 1846,
-      "newInThisSync": 0,
-      "scanned": 425,
-      "ignoredByDuration": 425,
+      "movies": 1851,
+      "newInThisSync": 5,
+      "scanned": 434,
+      "ignoredByDuration": 429,
       "errors": 0
     },
     "incremental": true,
@@ -32,6 +32,106 @@
     "Drama"
   ],
   "series": [
+    {
+      "id": "audio-latino-general-hace-discipulo-al-huerfano-por-redencion-sin-saber-que-sera",
+      "slug": "audio-latino-general-hace-discipulo-al-huerfano-por-redencion-sin-saber-que-sera",
+      "title": "Audio Latino - General hace discípulo al huérfano por redención, sin saber que será Vengador Letal",
+      "image": "https://i.ytimg.com/vi/VOKjGPZGT24/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "#MMAFighterKungFu #特種兵 Subscribe for more Chinese television dramas 订阅频道: / @body-if7hc1yk8u SYWCWX #特战行动#十月围城#中国电视剧#特種兵#抗戰#功夫#武侠#武术#玄幻#中国电视剧2023#Chinese Television Dramas #ChineseKungfu#kickboxing...",
+      "year": 2026,
+      "updatedAt": "2026-12-21T15:30:30Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=VOKjGPZGT24",
+      "channel": "@cine-esp",
+      "originalTitle": "Audio Latino - General hace discípulo al huérfano por redención, sin saber que será Vengador Letal",
+      "duration": 7166,
+      "genres": [
+        "Histórico"
+      ],
+      "source": "youtube_yt"
+    },
+    {
+      "id": "joven-de-familia-caida-se-une-a-mendigos-para-vengar-a-su-padre-asesinado",
+      "slug": "joven-de-familia-caida-se-une-a-mendigos-para-vengar-a-su-padre-asesinado",
+      "title": "Joven de familia caída se une a Mendigos para Vengar a su padre asesinado",
+      "image": "https://i.ytimg.com/vi/nKIwIWKnCxk/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "#HuashiTVSeriesChinasEnEspañol #中国电视剧#中国电视剧电影版#Chinese Television Dramas #Full Movie #情感 #出色中國電視劇 #大陸情感劇 #中國電影 #好看中國電影 #出色中國電影 #總裁 #霸道總裁 #chinesedrama #甜寵愛情電影 #青春 #校園電影 #甜寵愛情劇",
+      "year": 2026,
+      "updatedAt": "2026-12-21T15:30:17Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=nKIwIWKnCxk",
+      "channel": "@freshesp",
+      "originalTitle": "[Doblado Esp] Joven de familia caída se une a Mendigos para Vengar a su padre asesinado",
+      "duration": 4231,
+      "genres": [
+        "Drama"
+      ],
+      "source": "youtube_yt"
+    },
+    {
+      "id": "gran-transaccion-de-banda-fracasa-por-una-sicaria-en-la-ciudad-empieza-la-masacr",
+      "slug": "gran-transaccion-de-banda-fracasa-por-una-sicaria-en-la-ciudad-empieza-la-masacr",
+      "title": "Gran Transacción de Banda fracasa por una Sicaria, en la ciudad empieza la Masacre",
+      "image": "https://i.ytimg.com/vi/mW1qzm1yRiY/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "#HuashiTVSeriesChinasEnEspañol #中国电视剧#中国电视剧电影版#Chinese Television Dramas #Full Movie #情感 #出色中國電視劇 #大陸情感劇 #中國電影 #好看中國電影 #出色中國電影 #總裁 #霸道總裁 #chinesedrama #甜寵愛情電影 #青春 #校園電影 #甜寵愛情劇",
+      "year": 2026,
+      "updatedAt": "2026-12-21T15:00:38Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=mW1qzm1yRiY",
+      "channel": "@freshesp",
+      "originalTitle": "[Doblado Esp] Gran Transacción de Banda fracasa por una Sicaria, en la ciudad empieza la Masacre",
+      "duration": 6166,
+      "genres": [
+        "Acción"
+      ],
+      "source": "youtube_yt"
+    },
+    {
+      "id": "audio-latino-solo-tras-infiltrarse-los-agentes-descubren-que-esta-informacion-le",
+      "slug": "audio-latino-solo-tras-infiltrarse-los-agentes-descubren-que-esta-informacion-le",
+      "title": "Audio Latino - Solo tras infiltrarse los Agentes descubren que esta información Les Costará la Vida",
+      "image": "https://i.ytimg.com/vi/7ZHflaVY6ig/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "#MMAFighterKungFu #特種兵 Subscribe for more Chinese television dramas 订阅频道: / @body-if7hc1yk8u SYWCWX #特战行动#十月围城#中国电视剧#特種兵#抗戰#功夫#武侠#武术#玄幻#中国电视剧2023#Chinese Television Dramas #ChineseKungfu#kickboxing...",
+      "year": 2026,
+      "updatedAt": "2026-12-21T14:30:07Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=7ZHflaVY6ig",
+      "channel": "@cine-esp",
+      "originalTitle": "Audio Latino - Solo tras infiltrarse los Agentes descubren que esta información Les Costará la Vida.",
+      "duration": 8931,
+      "genres": [
+        "Acción"
+      ],
+      "source": "youtube_yt"
+    },
+    {
+      "id": "full-at-58-the-new-hire-is-the-billionaire-behind-her-boss-s-dream-deal",
+      "slug": "full-at-58-the-new-hire-is-the-billionaire-behind-her-boss-s-dream-deal",
+      "title": "【FULL】 At 58, the New Hire Is the Billionaire Behind Her Boss’s Dream Deal",
+      "image": "https://i.ytimg.com/vi/DzTwzxUz9wA/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "The Billionaire on Probation | English Audio. Shared edited compilation.",
+      "year": 2026,
+      "updatedAt": "2026-12-21T07:00:05Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=DzTwzxUz9wA",
+      "channel": "@anime_multiverso",
+      "originalTitle": "【FULL】 At 58, the New Hire Is the Billionaire Behind Her Boss’s Dream Deal",
+      "duration": 4998,
+      "genres": [
+        "Acción"
+      ],
+      "source": "youtube_yt"
+    },
     {
       "id": "huerfana-no-imagino-que-este-raro-desconocido-fuera-el-padre-que-la-abandono",
       "slug": "huerfana-no-imagino-que-este-raro-desconocido-fuera-el-padre-que-la-abandono",
@@ -37559,6 +37659,36 @@
   ],
   "seasons": [
     {
+      "id": "audio-latino-general-hace-discipulo-al-huerfano-por-redencion-sin-saber-que-sera-s1",
+      "seriesId": "audio-latino-general-hace-discipulo-al-huerfano-por-redencion-sin-saber-que-sera",
+      "number": 1,
+      "title": "Película"
+    },
+    {
+      "id": "joven-de-familia-caida-se-une-a-mendigos-para-vengar-a-su-padre-asesinado-s1",
+      "seriesId": "joven-de-familia-caida-se-une-a-mendigos-para-vengar-a-su-padre-asesinado",
+      "number": 1,
+      "title": "Película"
+    },
+    {
+      "id": "gran-transaccion-de-banda-fracasa-por-una-sicaria-en-la-ciudad-empieza-la-masacr-s1",
+      "seriesId": "gran-transaccion-de-banda-fracasa-por-una-sicaria-en-la-ciudad-empieza-la-masacr",
+      "number": 1,
+      "title": "Película"
+    },
+    {
+      "id": "audio-latino-solo-tras-infiltrarse-los-agentes-descubren-que-esta-informacion-le-s1",
+      "seriesId": "audio-latino-solo-tras-infiltrarse-los-agentes-descubren-que-esta-informacion-le",
+      "number": 1,
+      "title": "Película"
+    },
+    {
+      "id": "full-at-58-the-new-hire-is-the-billionaire-behind-her-boss-s-dream-deal-s1",
+      "seriesId": "full-at-58-the-new-hire-is-the-billionaire-behind-her-boss-s-dream-deal",
+      "number": 1,
+      "title": "Película"
+    },
+    {
       "id": "huerfana-no-imagino-que-este-raro-desconocido-fuera-el-padre-que-la-abandono-s1",
       "seriesId": "huerfana-no-imagino-que-este-raro-desconocido-fuera-el-padre-que-la-abandono",
       "number": 1,
@@ -48636,6 +48766,81 @@
     }
   ],
   "episodes": [
+    {
+      "id": "audio-latino-general-hace-discipulo-al-huerfano-por-redencion-sin-saber-que-sera-ep-1",
+      "slug": "audio-latino-general-hace-discipulo-al-huerfano-por-redencion-sin-saber-que-sera-ep-1",
+      "seriesId": "audio-latino-general-hace-discipulo-al-huerfano-por-redencion-sin-saber-que-sera",
+      "seasonId": "audio-latino-general-hace-discipulo-al-huerfano-por-redencion-sin-saber-que-sera-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/VOKjGPZGT24"
+        }
+      ],
+      "updatedAt": "2026-12-21T15:30:30Z"
+    },
+    {
+      "id": "joven-de-familia-caida-se-une-a-mendigos-para-vengar-a-su-padre-asesinado-ep-1",
+      "slug": "joven-de-familia-caida-se-une-a-mendigos-para-vengar-a-su-padre-asesinado-ep-1",
+      "seriesId": "joven-de-familia-caida-se-une-a-mendigos-para-vengar-a-su-padre-asesinado",
+      "seasonId": "joven-de-familia-caida-se-une-a-mendigos-para-vengar-a-su-padre-asesinado-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/nKIwIWKnCxk"
+        }
+      ],
+      "updatedAt": "2026-12-21T15:30:17Z"
+    },
+    {
+      "id": "gran-transaccion-de-banda-fracasa-por-una-sicaria-en-la-ciudad-empieza-la-masacr-ep-1",
+      "slug": "gran-transaccion-de-banda-fracasa-por-una-sicaria-en-la-ciudad-empieza-la-masacr-ep-1",
+      "seriesId": "gran-transaccion-de-banda-fracasa-por-una-sicaria-en-la-ciudad-empieza-la-masacr",
+      "seasonId": "gran-transaccion-de-banda-fracasa-por-una-sicaria-en-la-ciudad-empieza-la-masacr-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/mW1qzm1yRiY"
+        }
+      ],
+      "updatedAt": "2026-12-21T15:00:38Z"
+    },
+    {
+      "id": "audio-latino-solo-tras-infiltrarse-los-agentes-descubren-que-esta-informacion-le-ep-1",
+      "slug": "audio-latino-solo-tras-infiltrarse-los-agentes-descubren-que-esta-informacion-le-ep-1",
+      "seriesId": "audio-latino-solo-tras-infiltrarse-los-agentes-descubren-que-esta-informacion-le",
+      "seasonId": "audio-latino-solo-tras-infiltrarse-los-agentes-descubren-que-esta-informacion-le-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/7ZHflaVY6ig"
+        }
+      ],
+      "updatedAt": "2026-12-21T14:30:07Z"
+    },
+    {
+      "id": "full-at-58-the-new-hire-is-the-billionaire-behind-her-boss-s-dream-deal-ep-1",
+      "slug": "full-at-58-the-new-hire-is-the-billionaire-behind-her-boss-s-dream-deal-ep-1",
+      "seriesId": "full-at-58-the-new-hire-is-the-billionaire-behind-her-boss-s-dream-deal",
+      "seasonId": "full-at-58-the-new-hire-is-the-billionaire-behind-her-boss-s-dream-deal-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/DzTwzxUz9wA"
+        }
+      ],
+      "updatedAt": "2026-12-21T07:00:05Z"
+    },
     {
       "id": "huerfana-no-imagino-que-este-raro-desconocido-fuera-el-padre-que-la-abandono-ep-1",
       "slug": "huerfana-no-imagino-que-este-raro-desconocido-fuera-el-padre-que-la-abandono-ep-1",
