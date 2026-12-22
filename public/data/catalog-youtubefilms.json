@@ -3,13 +3,13 @@
     "source": "youtubefilms-youtube",
     "version": 2,
     "lite": false,
-    "syncedAt": "2026-12-22T14:17:28.826Z",
+    "syncedAt": "2026-12-22T23:15:23.856Z",
     "minDurationSeconds": 3600,
     "counts": {
-      "movies": 1854,
-      "newInThisSync": 0,
-      "scanned": 429,
-      "ignoredByDuration": 429,
+      "movies": 1860,
+      "newInThisSync": 6,
+      "scanned": 433,
+      "ignoredByDuration": 427,
       "errors": 0
     },
     "incremental": true,
@@ -32,6 +32,130 @@
     "Drama"
   ],
   "series": [
+    {
+      "id": "full-un-novato-de-pueblo-llego-a-la-ciudad-y-encontro-su-propio-camino",
+      "slug": "full-un-novato-de-pueblo-llego-a-la-ciudad-y-encontro-su-propio-camino",
+      "title": "【FULL】Un novato de pueblo llegó a la ciudad — y encontró su propio camino 🔥",
+      "image": "https://i.ytimg.com/vi/ljwLL1sIhRc/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "｜Te invito a suscribirte al canal y a estar atento al próximo video.｜ Jia Erhu, un estudiante de primer año de origen rural cuyos padres habían fallecido, se alojaba en casa de su primo Jia Dahu y...",
+      "year": 2026,
+      "updatedAt": "2026-12-22T16:00:09Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=ljwLL1sIhRc",
+      "channel": "@kb025-p4s",
+      "originalTitle": "【FULL】Un novato de pueblo llegó a la ciudad — y encontró su propio camino 🔥",
+      "duration": 8717,
+      "genres": [
+        "Romance",
+        "Comedia",
+        "Histórico"
+      ],
+      "source": "youtube_yt"
+    },
+    {
+      "id": "huerfana-abandonada-por-su-padre-al-nacer-18-anos-despues-todos-se-arrepienten",
+      "slug": "huerfana-abandonada-por-su-padre-al-nacer-18-anos-despues-todos-se-arrepienten",
+      "title": "Huérfana abandonada por su padre al nacer… ¡18 años después, todos se arrepienten!",
+      "image": "https://i.ytimg.com/vi/-86mx1hTDec/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "#HuashiTVSeriesChinasEnEspañol #中国电视剧#中国电视剧电影版#Chinese Television Dramas #Full Movie #情感 #出色中國電視劇 #大陸情感劇 #中國電影 #好看中國電影 #出色中國電影 #總裁 #霸道總裁 #chinesedrama #甜寵愛情電影 #青春 #校園電影 #甜寵愛情劇",
+      "year": 2026,
+      "updatedAt": "2026-12-22T15:45:26Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=-86mx1hTDec",
+      "channel": "@freshesp",
+      "originalTitle": "[Doblado Esp] Huérfana abandonada por su padre al nacer… ¡18 años después, todos se arrepienten!",
+      "duration": 6701,
+      "genres": [
+        "Acción"
+      ],
+      "source": "youtube_yt"
+    },
+    {
+      "id": "el-capo-esta-por-ejecutar-al-traidor-sin-saber-que-el-es-quien-morira",
+      "slug": "el-capo-esta-por-ejecutar-al-traidor-sin-saber-que-el-es-quien-morira",
+      "title": "El Capo está por ejecutar al Traidor, sin saber que Él es quien Morirá",
+      "image": "https://i.ytimg.com/vi/uw1jjcWJshw/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "#HuashiTVSeriesChinasEnEspañol #中国电视剧#中国电视剧电影版#Chinese Television Dramas #Full Movie #情感 #出色中國電視劇 #大陸情感劇 #中國電影 #好看中國電影 #出色中國電影 #總裁 #霸道總裁 #chinesedrama #甜寵愛情電影 #青春 #校園電影 #甜寵愛情劇",
+      "year": 2026,
+      "updatedAt": "2026-12-22T15:30:24Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=uw1jjcWJshw",
+      "channel": "@freshesp",
+      "originalTitle": "[Doblado Esp] El Capo está por ejecutar al Traidor, sin saber que Él es quien Morirá",
+      "duration": 4052,
+      "genres": [
+        "Acción"
+      ],
+      "source": "youtube_yt"
+    },
+    {
+      "id": "ladron-recien-libre-vuelve-a-robar-pero-topa-con-policia-de-vacaciones",
+      "slug": "ladron-recien-libre-vuelve-a-robar-pero-topa-con-policia-de-vacaciones",
+      "title": "Ladrón recién libre vuelve a robar, pero topa con Policía de Vacaciones",
+      "image": "https://i.ytimg.com/vi/HkWTioZ7BBc/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "#HuashiTVSeriesChinasEnEspañol #中国电视剧#中国电视剧电影版#Chinese Television Dramas #Full Movie #情感 #出色中國電視劇 #大陸情感劇 #中國電影 #好看中國電影 #出色中國電影 #總裁 #霸道總裁 #chinesedrama #甜寵愛情電影 #青春 #校園電影 #甜寵愛情劇",
+      "year": 2026,
+      "updatedAt": "2026-12-22T15:00:38Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=HkWTioZ7BBc",
+      "channel": "@freshesp",
+      "originalTitle": "[Doblado Esp] Ladrón recién libre vuelve a robar, pero topa con Policía de Vacaciones.",
+      "duration": 4071,
+      "genres": [
+        "Acción"
+      ],
+      "source": "youtube_yt"
+    },
+    {
+      "id": "audio-latino-preso-escapa-bajo-vigilancia-swat-toda-la-ciudad-sera-del-crimen",
+      "slug": "audio-latino-preso-escapa-bajo-vigilancia-swat-toda-la-ciudad-sera-del-crimen",
+      "title": "Audio Latino - ¡Preso Escapa bajo vigilancia SWAT, toda la ciudad será del Crimen!",
+      "image": "https://i.ytimg.com/vi/gzyWfTIrll4/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "#MMAFighterKungFu #特種兵 Subscribe for more Chinese television dramas 订阅频道: / @body-if7hc1yk8u SYWCWX #特战行动#十月围城#中国电视剧#特種兵#抗戰#功夫#武侠#武术#玄幻#中国电视剧2023#Chinese Television Dramas #ChineseKungfu#kickboxing...",
+      "year": 2026,
+      "updatedAt": "2026-12-22T14:30:34Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=gzyWfTIrll4",
+      "channel": "@cine-esp",
+      "originalTitle": "Audio Latino - ¡Preso Escapa bajo vigilancia SWAT, toda la ciudad será del Crimen!",
+      "duration": 5189,
+      "genres": [
+        "Acción"
+      ],
+      "source": "youtube_yt"
+    },
+    {
+      "id": "full-sali-temprano-de-ese-hotel-y-volvi-siendo-otra-persona",
+      "slug": "full-sali-temprano-de-ese-hotel-y-volvi-siendo-otra-persona",
+      "title": "【FULL】Salí temprano de ese hotel — y volví siendo otra persona 🔥",
+      "image": "https://i.ytimg.com/vi/mA2EDtwvtsE/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "｜Te invito a suscribirte al canal y a estar atento al próximo video.｜ Song Xinya, de 24 años, pesaba 180 jin. Una vez, fue engañada por la hija de su madrastra y accidentalmente se cruzó con una él...",
+      "year": 2026,
+      "updatedAt": "2026-12-22T14:00:10Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=mA2EDtwvtsE",
+      "channel": "@kb025-p4s",
+      "originalTitle": "【FULL】Salí temprano de ese hotel — y volví siendo otra persona 🔥",
+      "duration": 6818,
+      "genres": [
+        "Comedia",
+        "Histórico",
+        "Drama"
+      ],
+      "source": "youtube_yt"
+    },
     {
       "id": "full-volvi-del-extranjero-y-encontre-mi-villa-ocupada-hora-de-recuperar-el-contr",
       "slug": "full-volvi-del-extranjero-y-encontre-mi-villa-ocupada-hora-de-recuperar-el-contr",
@@ -37722,6 +37846,42 @@
   ],
   "seasons": [
     {
+      "id": "full-un-novato-de-pueblo-llego-a-la-ciudad-y-encontro-su-propio-camino-s1",
+      "seriesId": "full-un-novato-de-pueblo-llego-a-la-ciudad-y-encontro-su-propio-camino",
+      "number": 1,
+      "title": "Película"
+    },
+    {
+      "id": "huerfana-abandonada-por-su-padre-al-nacer-18-anos-despues-todos-se-arrepienten-s1",
+      "seriesId": "huerfana-abandonada-por-su-padre-al-nacer-18-anos-despues-todos-se-arrepienten",
+      "number": 1,
+      "title": "Película"
+    },
+    {
+      "id": "el-capo-esta-por-ejecutar-al-traidor-sin-saber-que-el-es-quien-morira-s1",
+      "seriesId": "el-capo-esta-por-ejecutar-al-traidor-sin-saber-que-el-es-quien-morira",
+      "number": 1,
+      "title": "Película"
+    },
+    {
+      "id": "ladron-recien-libre-vuelve-a-robar-pero-topa-con-policia-de-vacaciones-s1",
+      "seriesId": "ladron-recien-libre-vuelve-a-robar-pero-topa-con-policia-de-vacaciones",
+      "number": 1,
+      "title": "Película"
+    },
+    {
+      "id": "audio-latino-preso-escapa-bajo-vigilancia-swat-toda-la-ciudad-sera-del-crimen-s1",
+      "seriesId": "audio-latino-preso-escapa-bajo-vigilancia-swat-toda-la-ciudad-sera-del-crimen",
+      "number": 1,
+      "title": "Película"
+    },
+    {
+      "id": "full-sali-temprano-de-ese-hotel-y-volvi-siendo-otra-persona-s1",
+      "seriesId": "full-sali-temprano-de-ese-hotel-y-volvi-siendo-otra-persona",
+      "number": 1,
+      "title": "Película"
+    },
+    {
       "id": "full-volvi-del-extranjero-y-encontre-mi-villa-ocupada-hora-de-recuperar-el-contr-s1",
       "seriesId": "full-volvi-del-extranjero-y-encontre-mi-villa-ocupada-hora-de-recuperar-el-contr",
       "number": 1,
@@ -48847,6 +49007,96 @@
     }
   ],
   "episodes": [
+    {
+      "id": "full-un-novato-de-pueblo-llego-a-la-ciudad-y-encontro-su-propio-camino-ep-1",
+      "slug": "full-un-novato-de-pueblo-llego-a-la-ciudad-y-encontro-su-propio-camino-ep-1",
+      "seriesId": "full-un-novato-de-pueblo-llego-a-la-ciudad-y-encontro-su-propio-camino",
+      "seasonId": "full-un-novato-de-pueblo-llego-a-la-ciudad-y-encontro-su-propio-camino-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/ljwLL1sIhRc"
+        }
+      ],
+      "updatedAt": "2026-12-22T16:00:09Z"
+    },
+    {
+      "id": "huerfana-abandonada-por-su-padre-al-nacer-18-anos-despues-todos-se-arrepienten-ep-1",
+      "slug": "huerfana-abandonada-por-su-padre-al-nacer-18-anos-despues-todos-se-arrepienten-ep-1",
+      "seriesId": "huerfana-abandonada-por-su-padre-al-nacer-18-anos-despues-todos-se-arrepienten",
+      "seasonId": "huerfana-abandonada-por-su-padre-al-nacer-18-anos-despues-todos-se-arrepienten-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/-86mx1hTDec"
+        }
+      ],
+      "updatedAt": "2026-12-22T15:45:26Z"
+    },
+    {
+      "id": "el-capo-esta-por-ejecutar-al-traidor-sin-saber-que-el-es-quien-morira-ep-1",
+      "slug": "el-capo-esta-por-ejecutar-al-traidor-sin-saber-que-el-es-quien-morira-ep-1",
+      "seriesId": "el-capo-esta-por-ejecutar-al-traidor-sin-saber-que-el-es-quien-morira",
+      "seasonId": "el-capo-esta-por-ejecutar-al-traidor-sin-saber-que-el-es-quien-morira-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/uw1jjcWJshw"
+        }
+      ],
+      "updatedAt": "2026-12-22T15:30:24Z"
+    },
+    {
+      "id": "ladron-recien-libre-vuelve-a-robar-pero-topa-con-policia-de-vacaciones-ep-1",
+      "slug": "ladron-recien-libre-vuelve-a-robar-pero-topa-con-policia-de-vacaciones-ep-1",
+      "seriesId": "ladron-recien-libre-vuelve-a-robar-pero-topa-con-policia-de-vacaciones",
+      "seasonId": "ladron-recien-libre-vuelve-a-robar-pero-topa-con-policia-de-vacaciones-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/HkWTioZ7BBc"
+        }
+      ],
+      "updatedAt": "2026-12-22T15:00:38Z"
+    },
+    {
+      "id": "audio-latino-preso-escapa-bajo-vigilancia-swat-toda-la-ciudad-sera-del-crimen-ep-1",
+      "slug": "audio-latino-preso-escapa-bajo-vigilancia-swat-toda-la-ciudad-sera-del-crimen-ep-1",
+      "seriesId": "audio-latino-preso-escapa-bajo-vigilancia-swat-toda-la-ciudad-sera-del-crimen",
+      "seasonId": "audio-latino-preso-escapa-bajo-vigilancia-swat-toda-la-ciudad-sera-del-crimen-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/gzyWfTIrll4"
+        }
+      ],
+      "updatedAt": "2026-12-22T14:30:34Z"
+    },
+    {
+      "id": "full-sali-temprano-de-ese-hotel-y-volvi-siendo-otra-persona-ep-1",
+      "slug": "full-sali-temprano-de-ese-hotel-y-volvi-siendo-otra-persona-ep-1",
+      "seriesId": "full-sali-temprano-de-ese-hotel-y-volvi-siendo-otra-persona",
+      "seasonId": "full-sali-temprano-de-ese-hotel-y-volvi-siendo-otra-persona-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/mA2EDtwvtsE"
+        }
+      ],
+      "updatedAt": "2026-12-22T14:00:10Z"
+    },
     {
       "id": "full-volvi-del-extranjero-y-encontre-mi-villa-ocupada-hora-de-recuperar-el-contr-ep-1",
       "slug": "full-volvi-del-extranjero-y-encontre-mi-villa-ocupada-hora-de-recuperar-el-contr-ep-1",

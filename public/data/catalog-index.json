@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-22T14:17:28.918Z",
+  "generatedAt": "2026-12-22T23:15:23.970Z",
   "imageBase": "https://image.tmdb.org/t/p/w300",
   "catalogs": [
     {
       "id": "dramasyt",
       "label": "Dramas & Series YouTube",
       "index": "catalog-dramasyt-index.json",
-      "series": 512
+      "series": 516
     },
     {
       "id": "doramas",
@@ -19,7 +19,7 @@
       "id": "youtubefilms",
       "label": "YouTube Films",
       "index": "catalog-youtubefilms-index.json",
-      "series": 1854
+      "series": 1860
     },
     {
       "id": "donghualife",
