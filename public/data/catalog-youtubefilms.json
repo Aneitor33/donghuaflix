@@ -3,13 +3,13 @@
     "source": "youtubefilms-youtube",
     "version": 2,
     "lite": false,
-    "syncedAt": "2026-12-22T23:15:23.856Z",
+    "syncedAt": "2026-12-23T06:12:35.442Z",
     "minDurationSeconds": 3600,
     "counts": {
-      "movies": 1860,
-      "newInThisSync": 6,
-      "scanned": 433,
-      "ignoredByDuration": 427,
+      "movies": 1862,
+      "newInThisSync": 2,
+      "scanned": 430,
+      "ignoredByDuration": 428,
       "errors": 0
     },
     "incremental": true,
@@ -32,6 +32,46 @@
     "Drama"
   ],
   "series": [
+    {
+      "id": "full-he-cut-her-allowance-to-600-a-billionaire-would-give-her-everything",
+      "slug": "full-he-cut-her-allowance-to-600-a-billionaire-would-give-her-everything",
+      "title": "【FULL】 He Cut Her Allowance to $600. A Billionaire Would Give Her Everything",
+      "image": "https://i.ytimg.com/vi/ei-2sVL-CoA/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "From $600 to $3.7 Billion This video is a fictional dramatization, not a real-life scenario, and is intended for artistic and entertainment purposes in accordance with EDSA guidelines.",
+      "year": 2026,
+      "updatedAt": "2026-12-23T06:00:35Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=ei-2sVL-CoA",
+      "channel": "@anime_multiverso",
+      "originalTitle": "【FULL】 He Cut Her Allowance to $600. A Billionaire Would Give Her Everything",
+      "duration": 4111,
+      "genres": [
+        "Acción"
+      ],
+      "source": "youtube_yt"
+    },
+    {
+      "id": "full-he-saved-her-from-a-fire-years-later-she-went-after-his-restaurant",
+      "slug": "full-he-saved-her-from-a-fire-years-later-she-went-after-his-restaurant",
+      "title": "【FULL】 He Saved Her From a Fire. Years Later, She Went After His Restaurant",
+      "image": "https://i.ytimg.com/vi/47KYqfMOebU/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "Bite the Hand This video is a fictional dramatization, not a real-life scenario, and is intended for artistic and entertainment purposes in accordance with EDSA guidelines.",
+      "year": 2026,
+      "updatedAt": "2026-12-23T05:00:15Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=47KYqfMOebU",
+      "channel": "@anime_multiverso",
+      "originalTitle": "【FULL】 He Saved Her From a Fire. Years Later, She Went After His Restaurant",
+      "duration": 5914,
+      "genres": [
+        "Acción"
+      ],
+      "source": "youtube_yt"
+    },
     {
       "id": "full-un-novato-de-pueblo-llego-a-la-ciudad-y-encontro-su-propio-camino",
       "slug": "full-un-novato-de-pueblo-llego-a-la-ciudad-y-encontro-su-propio-camino",
@@ -37846,6 +37886,18 @@
   ],
   "seasons": [
     {
+      "id": "full-he-cut-her-allowance-to-600-a-billionaire-would-give-her-everything-s1",
+      "seriesId": "full-he-cut-her-allowance-to-600-a-billionaire-would-give-her-everything",
+      "number": 1,
+      "title": "Película"
+    },
+    {
+      "id": "full-he-saved-her-from-a-fire-years-later-she-went-after-his-restaurant-s1",
+      "seriesId": "full-he-saved-her-from-a-fire-years-later-she-went-after-his-restaurant",
+      "number": 1,
+      "title": "Película"
+    },
+    {
       "id": "full-un-novato-de-pueblo-llego-a-la-ciudad-y-encontro-su-propio-camino-s1",
       "seriesId": "full-un-novato-de-pueblo-llego-a-la-ciudad-y-encontro-su-propio-camino",
       "number": 1,
@@ -49007,6 +49059,36 @@
     }
   ],
   "episodes": [
+    {
+      "id": "full-he-cut-her-allowance-to-600-a-billionaire-would-give-her-everything-ep-1",
+      "slug": "full-he-cut-her-allowance-to-600-a-billionaire-would-give-her-everything-ep-1",
+      "seriesId": "full-he-cut-her-allowance-to-600-a-billionaire-would-give-her-everything",
+      "seasonId": "full-he-cut-her-allowance-to-600-a-billionaire-would-give-her-everything-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/ei-2sVL-CoA"
+        }
+      ],
+      "updatedAt": "2026-12-23T06:00:35Z"
+    },
+    {
+      "id": "full-he-saved-her-from-a-fire-years-later-she-went-after-his-restaurant-ep-1",
+      "slug": "full-he-saved-her-from-a-fire-years-later-she-went-after-his-restaurant-ep-1",
+      "seriesId": "full-he-saved-her-from-a-fire-years-later-she-went-after-his-restaurant",
+      "seasonId": "full-he-saved-her-from-a-fire-years-later-she-went-after-his-restaurant-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/47KYqfMOebU"
+        }
+      ],
+      "updatedAt": "2026-12-23T05:00:15Z"
+    },
     {
       "id": "full-un-novato-de-pueblo-llego-a-la-ciudad-y-encontro-su-propio-camino-ep-1",
       "slug": "full-un-novato-de-pueblo-llego-a-la-ciudad-y-encontro-su-propio-camino-ep-1",
