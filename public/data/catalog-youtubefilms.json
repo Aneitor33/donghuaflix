@@ -3,13 +3,13 @@
     "source": "youtubefilms-youtube",
     "version": 2,
     "lite": false,
-    "syncedAt": "2026-12-23T06:12:35.442Z",
+    "syncedAt": "2026-12-23T13:59:13.315Z",
     "minDurationSeconds": 3600,
     "counts": {
-      "movies": 1862,
-      "newInThisSync": 2,
-      "scanned": 430,
-      "ignoredByDuration": 428,
+      "movies": 1866,
+      "newInThisSync": 4,
+      "scanned": 436,
+      "ignoredByDuration": 432,
       "errors": 0
     },
     "incremental": true,
@@ -32,6 +32,86 @@
     "Drama"
   ],
   "series": [
+    {
+      "id": "full-her-husband-stole-her-sister-s-treatment-money-she-hired-an-actress-to-trap",
+      "slug": "full-her-husband-stole-her-sister-s-treatment-money-she-hired-an-actress-to-trap",
+      "title": "【FULL】 Her Husband Stole Her Sister’s Treatment Money. She Hired an Actress to Trap Him",
+      "image": "https://i.ytimg.com/vi/FjZMa1V2c9g/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "I Hired My Husband’s Mistress This video is a fictional dramatization, not a real-life scenario, and is intended for artistic and entertainment purposes in accordance with EDSA guidelines.",
+      "year": 2026,
+      "updatedAt": "2026-12-23T13:00:15Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=FjZMa1V2c9g",
+      "channel": "@anime_multiverso",
+      "originalTitle": "【FULL】 Her Husband Stole Her Sister’s Treatment Money. She Hired an Actress to Trap Him",
+      "duration": 3943,
+      "genres": [
+        "Acción"
+      ],
+      "source": "youtube_yt"
+    },
+    {
+      "id": "full-seven-years-after-losing-his-mate-an-alpha-finds-her-alive-through-a-dna-te",
+      "slug": "full-seven-years-after-losing-his-mate-an-alpha-finds-her-alive-through-a-dna-te",
+      "title": "【FULL】 Seven Years After Losing His Mate, an Alpha Finds Her Alive Through a DNA Test",
+      "image": "https://i.ytimg.com/vi/MkPHng9iuRU/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "Stolen Wolf Vow This video is a fictional dramatization, not a real-life scenario, and is intended for artistic and entertainment purposes in accordance with EDSA guidelines.",
+      "year": 2026,
+      "updatedAt": "2026-12-23T09:00:35Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=MkPHng9iuRU",
+      "channel": "@anime_multiverso",
+      "originalTitle": "【FULL】 Seven Years After Losing His Mate, an Alpha Finds Her Alive Through a DNA Test",
+      "duration": 3974,
+      "genres": [
+        "Acción"
+      ],
+      "source": "youtube_yt"
+    },
+    {
+      "id": "full-her-dad-tried-to-sell-her-a-mob-boss-took-her-in-and-miracles-began",
+      "slug": "full-her-dad-tried-to-sell-her-a-mob-boss-took-her-in-and-miracles-began",
+      "title": "【FULL】 Her Dad Tried to Sell Her. A Mob Boss Took Her In and Miracles Began",
+      "image": "https://i.ytimg.com/vi/BlVxrAnFmVY/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "The Localization Mapping This video is a fictional dramatization, not a real-life scenario, and is intended for artistic and entertainment purposes in accordance with EDSA guidelines.",
+      "year": 2026,
+      "updatedAt": "2026-12-23T08:00:21Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=BlVxrAnFmVY",
+      "channel": "@anime_multiverso",
+      "originalTitle": "【FULL】 Her Dad Tried to Sell Her. A Mob Boss Took Her In and Miracles Began",
+      "duration": 6416,
+      "genres": [
+        "Acción"
+      ],
+      "source": "youtube_yt"
+    },
+    {
+      "id": "full-a-prince-tried-to-sacrifice-his-daughter-the-bookseller-unleashed-the-drago",
+      "slug": "full-a-prince-tried-to-sacrifice-his-daughter-the-bookseller-unleashed-the-drago",
+      "title": "【FULL】 A Prince Tried to Sacrifice His Daughter. The Bookseller Unleashed the Dragon King",
+      "image": "https://i.ytimg.com/vi/5WTIg4cyVmg/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "They Forgot My Daddy Was the Dragon Lord This video is a fictional dramatization, not a real-life scenario, and is intended for artistic and entertainment purposes in accordance with EDSA guideline...",
+      "year": 2026,
+      "updatedAt": "2026-12-23T07:00:39Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=5WTIg4cyVmg",
+      "channel": "@anime_multiverso",
+      "originalTitle": "【FULL】 A Prince Tried to Sacrifice His Daughter. The Bookseller Unleashed the Dragon King",
+      "duration": 3724,
+      "genres": [
+        "Fantasía/Cultivación"
+      ],
+      "source": "youtube_yt"
+    },
     {
       "id": "full-he-cut-her-allowance-to-600-a-billionaire-would-give-her-everything",
       "slug": "full-he-cut-her-allowance-to-600-a-billionaire-would-give-her-everything",
@@ -37886,6 +37966,30 @@
   ],
   "seasons": [
     {
+      "id": "full-her-husband-stole-her-sister-s-treatment-money-she-hired-an-actress-to-trap-s1",
+      "seriesId": "full-her-husband-stole-her-sister-s-treatment-money-she-hired-an-actress-to-trap",
+      "number": 1,
+      "title": "Película"
+    },
+    {
+      "id": "full-seven-years-after-losing-his-mate-an-alpha-finds-her-alive-through-a-dna-te-s1",
+      "seriesId": "full-seven-years-after-losing-his-mate-an-alpha-finds-her-alive-through-a-dna-te",
+      "number": 1,
+      "title": "Película"
+    },
+    {
+      "id": "full-her-dad-tried-to-sell-her-a-mob-boss-took-her-in-and-miracles-began-s1",
+      "seriesId": "full-her-dad-tried-to-sell-her-a-mob-boss-took-her-in-and-miracles-began",
+      "number": 1,
+      "title": "Película"
+    },
+    {
+      "id": "full-a-prince-tried-to-sacrifice-his-daughter-the-bookseller-unleashed-the-drago-s1",
+      "seriesId": "full-a-prince-tried-to-sacrifice-his-daughter-the-bookseller-unleashed-the-drago",
+      "number": 1,
+      "title": "Película"
+    },
+    {
       "id": "full-he-cut-her-allowance-to-600-a-billionaire-would-give-her-everything-s1",
       "seriesId": "full-he-cut-her-allowance-to-600-a-billionaire-would-give-her-everything",
       "number": 1,
@@ -49059,6 +49163,66 @@
     }
   ],
   "episodes": [
+    {
+      "id": "full-her-husband-stole-her-sister-s-treatment-money-she-hired-an-actress-to-trap-ep-1",
+      "slug": "full-her-husband-stole-her-sister-s-treatment-money-she-hired-an-actress-to-trap-ep-1",
+      "seriesId": "full-her-husband-stole-her-sister-s-treatment-money-she-hired-an-actress-to-trap",
+      "seasonId": "full-her-husband-stole-her-sister-s-treatment-money-she-hired-an-actress-to-trap-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/FjZMa1V2c9g"
+        }
+      ],
+      "updatedAt": "2026-12-23T13:00:15Z"
+    },
+    {
+      "id": "full-seven-years-after-losing-his-mate-an-alpha-finds-her-alive-through-a-dna-te-ep-1",
+      "slug": "full-seven-years-after-losing-his-mate-an-alpha-finds-her-alive-through-a-dna-te-ep-1",
+      "seriesId": "full-seven-years-after-losing-his-mate-an-alpha-finds-her-alive-through-a-dna-te",
+      "seasonId": "full-seven-years-after-losing-his-mate-an-alpha-finds-her-alive-through-a-dna-te-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/MkPHng9iuRU"
+        }
+      ],
+      "updatedAt": "2026-12-23T09:00:35Z"
+    },
+    {
+      "id": "full-her-dad-tried-to-sell-her-a-mob-boss-took-her-in-and-miracles-began-ep-1",
+      "slug": "full-her-dad-tried-to-sell-her-a-mob-boss-took-her-in-and-miracles-began-ep-1",
+      "seriesId": "full-her-dad-tried-to-sell-her-a-mob-boss-took-her-in-and-miracles-began",
+      "seasonId": "full-her-dad-tried-to-sell-her-a-mob-boss-took-her-in-and-miracles-began-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/BlVxrAnFmVY"
+        }
+      ],
+      "updatedAt": "2026-12-23T08:00:21Z"
+    },
+    {
+      "id": "full-a-prince-tried-to-sacrifice-his-daughter-the-bookseller-unleashed-the-drago-ep-1",
+      "slug": "full-a-prince-tried-to-sacrifice-his-daughter-the-bookseller-unleashed-the-drago-ep-1",
+      "seriesId": "full-a-prince-tried-to-sacrifice-his-daughter-the-bookseller-unleashed-the-drago",
+      "seasonId": "full-a-prince-tried-to-sacrifice-his-daughter-the-bookseller-unleashed-the-drago-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/5WTIg4cyVmg"
+        }
+      ],
+      "updatedAt": "2026-12-23T07:00:39Z"
+    },
     {
       "id": "full-he-cut-her-allowance-to-600-a-billionaire-would-give-her-everything-ep-1",
       "slug": "full-he-cut-her-allowance-to-600-a-billionaire-would-give-her-everything-ep-1",
