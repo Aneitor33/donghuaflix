@@ -3,13 +3,13 @@
     "source": "youtubefilms-youtube",
     "version": 2,
     "lite": false,
-    "syncedAt": "2026-12-24T06:19:39.065Z",
+    "syncedAt": "2026-12-24T18:53:58.822Z",
     "minDurationSeconds": 3600,
     "counts": {
-      "movies": 1877,
-      "newInThisSync": 0,
-      "scanned": 435,
-      "ignoredByDuration": 435,
+      "movies": 1882,
+      "newInThisSync": 5,
+      "scanned": 445,
+      "ignoredByDuration": 440,
       "errors": 0
     },
     "incremental": true,
@@ -32,6 +32,107 @@
     "Drama"
   ],
   "series": [
+    {
+      "id": "audio-latino-monstruo-maldito-da-todo-por-ser-discipulo-del-maestro-ano-despues-",
+      "slug": "audio-latino-monstruo-maldito-da-todo-por-ser-discipulo-del-maestro-ano-despues-",
+      "title": "Audio Latino - Monstruo maldito da todo por ser Discípulo del Maestro. Año después recibe Recompensa",
+      "image": "https://i.ytimg.com/vi/hCSVIfy58rk/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "#MMAFighterKungFu #特種兵 Subscribe for more Chinese television dramas 订阅频道: / @body-if7hc1yk8u SYWCWX #特战行动#十月围城#中国电视剧#特種兵#抗戰#功夫#武侠#武术#玄幻#中国电视剧2023#Chinese Television Dramas #ChineseKungfu#kickboxing...",
+      "year": 2026,
+      "updatedAt": "2026-12-24T15:30:37Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=hCSVIfy58rk",
+      "channel": "@cine-esp",
+      "originalTitle": "Audio Latino - Monstruo maldito da todo por ser Discípulo del Maestro. Año después recibe Recompensa",
+      "duration": 5707,
+      "genres": [
+        "Acción"
+      ],
+      "source": "youtube_yt"
+    },
+    {
+      "id": "comando-vence-al-guerrero-mas-fuerte-de-la-tribu-y-se-convierte-en-su-general",
+      "slug": "comando-vence-al-guerrero-mas-fuerte-de-la-tribu-y-se-convierte-en-su-general",
+      "title": "Comando vence al Guerrero más fuerte de la tribu y se convierte en su General",
+      "image": "https://i.ytimg.com/vi/qCClYZpJODs/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "#HuashiTVSeriesChinasEnEspañol #中国电视剧#中国电视剧电影版#Chinese Television Dramas #Full Movie #情感 #出色中國電視劇 #大陸情感劇 #中國電影 #好看中國電影 #出色中國電影 #總裁 #霸道總裁 #chinesedrama #甜寵愛情電影 #青春 #校園電影 #甜寵愛情劇",
+      "year": 2026,
+      "updatedAt": "2026-12-24T15:30:02Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=qCClYZpJODs",
+      "channel": "@freshesp",
+      "originalTitle": "[Doblado Esp] Comando vence al Guerrero más fuerte de la tribu y se convierte en su General",
+      "duration": 7373,
+      "genres": [
+        "Acción"
+      ],
+      "source": "youtube_yt"
+    },
+    {
+      "id": "audio-latino-capo-arrogante-insulta-al-sicario-sin-saber-que-el-mismo-sera-ejecu",
+      "slug": "audio-latino-capo-arrogante-insulta-al-sicario-sin-saber-que-el-mismo-sera-ejecu",
+      "title": "Audio Latino - Capo arrogante insulta al sicario, sin saber que él mismo será ejecutado",
+      "image": "https://i.ytimg.com/vi/zMD0IMXDJCA/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "#MMAFighterKungFu #特種兵 Subscribe for more Chinese television dramas 订阅频道: / @body-if7hc1yk8u SYWCWX #特战行动#十月围城#中国电视剧#特種兵#抗戰#功夫#武侠#武术#玄幻#中国电视剧2023#Chinese Television Dramas #ChineseKungfu#kickboxing...",
+      "year": 2026,
+      "updatedAt": "2026-12-24T15:00:23Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=zMD0IMXDJCA",
+      "channel": "@cine-esp",
+      "originalTitle": "Audio Latino - Capo arrogante insulta al sicario, sin saber que él mismo será ejecutado.",
+      "duration": 4867,
+      "genres": [
+        "Acción"
+      ],
+      "source": "youtube_yt"
+    },
+    {
+      "id": "full-cinco-millones-al-ano-veinte-mil-para-mi-el-chef-que-abrio-su-propia-puerta",
+      "slug": "full-cinco-millones-al-ano-veinte-mil-para-mi-el-chef-que-abrio-su-propia-puerta",
+      "title": "【FULL】Cinco millones al año, veinte mil para mí: el chef que abrió su propia puerta 🔥",
+      "image": "https://i.ytimg.com/vi/0v-p8ZggqtY/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "｜Te invito a suscribirte al canal y a estar atento al próximo video.｜ El chef Zhang Ming volcó todo su talento culinario para ayudar a su primo a convertir el restaurante en el mejor valorado de la...",
+      "year": 2026,
+      "updatedAt": "2026-12-24T14:00:06Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=0v-p8ZggqtY",
+      "channel": "@kb025-p4s",
+      "originalTitle": "【FULL】Cinco millones al año, veinte mil para mí: el chef que abrió su propia puerta 🔥",
+      "duration": 3622,
+      "genres": [
+        "Comedia",
+        "Histórico"
+      ],
+      "source": "youtube_yt"
+    },
+    {
+      "id": "full-on-coronation-day-she-divorced-her-useless-husband-he-was-the-demon-emperor",
+      "slug": "full-on-coronation-day-she-divorced-her-useless-husband-he-was-the-demon-emperor",
+      "title": "【FULL】On Coronation Day, She Divorced Her “Useless” Husband. He Was the Demon Emperor",
+      "image": "https://i.ytimg.com/vi/npMVXJ3xW-4/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "",
+      "year": 2026,
+      "updatedAt": "2026-12-24T12:00:24Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=npMVXJ3xW-4",
+      "channel": "@anime_multiverso",
+      "originalTitle": "【FULL】On Coronation Day, She Divorced Her “Useless” Husband. He Was the Demon Emperor",
+      "duration": 4688,
+      "genres": [
+        "Acción"
+      ],
+      "source": "youtube_yt"
+    },
     {
       "id": "full-she-shot-her-fiance-never-knowing-he-was-the-masked-hero-she-loved",
       "slug": "full-she-shot-her-fiance-never-knowing-he-was-the-masked-hero-she-loved",
@@ -38188,6 +38289,36 @@
   ],
   "seasons": [
     {
+      "id": "audio-latino-monstruo-maldito-da-todo-por-ser-discipulo-del-maestro-ano-despues--s1",
+      "seriesId": "audio-latino-monstruo-maldito-da-todo-por-ser-discipulo-del-maestro-ano-despues-",
+      "number": 1,
+      "title": "Película"
+    },
+    {
+      "id": "comando-vence-al-guerrero-mas-fuerte-de-la-tribu-y-se-convierte-en-su-general-s1",
+      "seriesId": "comando-vence-al-guerrero-mas-fuerte-de-la-tribu-y-se-convierte-en-su-general",
+      "number": 1,
+      "title": "Película"
+    },
+    {
+      "id": "audio-latino-capo-arrogante-insulta-al-sicario-sin-saber-que-el-mismo-sera-ejecu-s1",
+      "seriesId": "audio-latino-capo-arrogante-insulta-al-sicario-sin-saber-que-el-mismo-sera-ejecu",
+      "number": 1,
+      "title": "Película"
+    },
+    {
+      "id": "full-cinco-millones-al-ano-veinte-mil-para-mi-el-chef-que-abrio-su-propia-puerta-s1",
+      "seriesId": "full-cinco-millones-al-ano-veinte-mil-para-mi-el-chef-que-abrio-su-propia-puerta",
+      "number": 1,
+      "title": "Película"
+    },
+    {
+      "id": "full-on-coronation-day-she-divorced-her-useless-husband-he-was-the-demon-emperor-s1",
+      "seriesId": "full-on-coronation-day-she-divorced-her-useless-husband-he-was-the-demon-emperor",
+      "number": 1,
+      "title": "Película"
+    },
+    {
       "id": "full-she-shot-her-fiance-never-knowing-he-was-the-masked-hero-she-loved-s1",
       "seriesId": "full-she-shot-her-fiance-never-knowing-he-was-the-masked-hero-she-loved",
       "number": 1,
@@ -49451,6 +49582,81 @@
     }
   ],
   "episodes": [
+    {
+      "id": "audio-latino-monstruo-maldito-da-todo-por-ser-discipulo-del-maestro-ano-despues--ep-1",
+      "slug": "audio-latino-monstruo-maldito-da-todo-por-ser-discipulo-del-maestro-ano-despues--ep-1",
+      "seriesId": "audio-latino-monstruo-maldito-da-todo-por-ser-discipulo-del-maestro-ano-despues-",
+      "seasonId": "audio-latino-monstruo-maldito-da-todo-por-ser-discipulo-del-maestro-ano-despues--s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/hCSVIfy58rk"
+        }
+      ],
+      "updatedAt": "2026-12-24T15:30:37Z"
+    },
+    {
+      "id": "comando-vence-al-guerrero-mas-fuerte-de-la-tribu-y-se-convierte-en-su-general-ep-1",
+      "slug": "comando-vence-al-guerrero-mas-fuerte-de-la-tribu-y-se-convierte-en-su-general-ep-1",
+      "seriesId": "comando-vence-al-guerrero-mas-fuerte-de-la-tribu-y-se-convierte-en-su-general",
+      "seasonId": "comando-vence-al-guerrero-mas-fuerte-de-la-tribu-y-se-convierte-en-su-general-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/qCClYZpJODs"
+        }
+      ],
+      "updatedAt": "2026-12-24T15:30:02Z"
+    },
+    {
+      "id": "audio-latino-capo-arrogante-insulta-al-sicario-sin-saber-que-el-mismo-sera-ejecu-ep-1",
+      "slug": "audio-latino-capo-arrogante-insulta-al-sicario-sin-saber-que-el-mismo-sera-ejecu-ep-1",
+      "seriesId": "audio-latino-capo-arrogante-insulta-al-sicario-sin-saber-que-el-mismo-sera-ejecu",
+      "seasonId": "audio-latino-capo-arrogante-insulta-al-sicario-sin-saber-que-el-mismo-sera-ejecu-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/zMD0IMXDJCA"
+        }
+      ],
+      "updatedAt": "2026-12-24T15:00:23Z"
+    },
+    {
+      "id": "full-cinco-millones-al-ano-veinte-mil-para-mi-el-chef-que-abrio-su-propia-puerta-ep-1",
+      "slug": "full-cinco-millones-al-ano-veinte-mil-para-mi-el-chef-que-abrio-su-propia-puerta-ep-1",
+      "seriesId": "full-cinco-millones-al-ano-veinte-mil-para-mi-el-chef-que-abrio-su-propia-puerta",
+      "seasonId": "full-cinco-millones-al-ano-veinte-mil-para-mi-el-chef-que-abrio-su-propia-puerta-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/0v-p8ZggqtY"
+        }
+      ],
+      "updatedAt": "2026-12-24T14:00:06Z"
+    },
+    {
+      "id": "full-on-coronation-day-she-divorced-her-useless-husband-he-was-the-demon-emperor-ep-1",
+      "slug": "full-on-coronation-day-she-divorced-her-useless-husband-he-was-the-demon-emperor-ep-1",
+      "seriesId": "full-on-coronation-day-she-divorced-her-useless-husband-he-was-the-demon-emperor",
+      "seasonId": "full-on-coronation-day-she-divorced-her-useless-husband-he-was-the-demon-emperor-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/npMVXJ3xW-4"
+        }
+      ],
+      "updatedAt": "2026-12-24T12:00:24Z"
+    },
     {
       "id": "full-she-shot-her-fiance-never-knowing-he-was-the-masked-hero-she-loved-ep-1",
       "slug": "full-she-shot-her-fiance-never-knowing-he-was-the-masked-hero-she-loved-ep-1",
