@@ -3,13 +3,13 @@
     "source": "youtubefilms-youtube",
     "version": 2,
     "lite": false,
-    "syncedAt": "2026-12-25T06:21:25.598Z",
+    "syncedAt": "2026-12-25T18:48:05.512Z",
     "minDurationSeconds": 3600,
     "counts": {
-      "movies": 1882,
-      "newInThisSync": 0,
-      "scanned": 440,
-      "ignoredByDuration": 440,
+      "movies": 1888,
+      "newInThisSync": 6,
+      "scanned": 451,
+      "ignoredByDuration": 445,
       "errors": 0
     },
     "incremental": true,
@@ -32,6 +32,128 @@
     "Drama"
   ],
   "series": [
+    {
+      "id": "mujer-lo-dio-todo-por-su-familia-pero-tras-su-diagnostico-terminal-eligio-callar",
+      "slug": "mujer-lo-dio-todo-por-su-familia-pero-tras-su-diagnostico-terminal-eligio-callar",
+      "title": "Mujer lo dio Todo por su Familia, pero tras su diagnóstico terminal eligió Callar…",
+      "image": "https://i.ytimg.com/vi/jp7bvbVU3b4/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "#HuashiTVSeriesChinasEnEspañol #中国电视剧#中国电视剧电影版#Chinese Television Dramas #Full Movie #情感 #出色中國電視劇 #大陸情感劇 #中國電影 #好看中國電影 #出色中國電影 #總裁 #霸道總裁 #chinesedrama #甜寵愛情電影 #青春 #校園電影 #甜寵愛情劇",
+      "year": 2026,
+      "updatedAt": "2026-12-25T15:45:07Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=jp7bvbVU3b4",
+      "channel": "@freshesp",
+      "originalTitle": "[Doblado Esp] Mujer lo dio Todo por su Familia, pero tras su diagnóstico terminal eligió Callar…",
+      "duration": 8581,
+      "genres": [
+        "Acción"
+      ],
+      "source": "youtube_yt"
+    },
+    {
+      "id": "audio-latino-la-banda-acosa-a-una-turista-sin-saber-que-es-policia-de-elite-de-v",
+      "slug": "audio-latino-la-banda-acosa-a-una-turista-sin-saber-que-es-policia-de-elite-de-v",
+      "title": "Audio Latino - La Banda acosa a una turista, sin saber que es Policía de élite de Vacaciones",
+      "image": "https://i.ytimg.com/vi/LT08ckM2yyc/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "#MMAFighterKungFu #特種兵 Subscribe for more Chinese television dramas 订阅频道: / @body-if7hc1yk8u SYWCWX #特战行动#十月围城#中国电视剧#特種兵#抗戰#功夫#武侠#武术#玄幻#中国电视剧2023#Chinese Television Dramas #ChineseKungfu#kickboxing...",
+      "year": 2026,
+      "updatedAt": "2026-12-25T15:30:34Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=LT08ckM2yyc",
+      "channel": "@cine-esp",
+      "originalTitle": "Audio Latino - La Banda acosa a una turista, sin saber que es Policía de élite de Vacaciones.",
+      "duration": 8032,
+      "genres": [
+        "Acción"
+      ],
+      "source": "youtube_yt"
+    },
+    {
+      "id": "guerrero-perseguido-llega-a-pueblo-apartado-y-descubre-que-es-salvador-de-la-med",
+      "slug": "guerrero-perseguido-llega-a-pueblo-apartado-y-descubre-que-es-salvador-de-la-med",
+      "title": "Guerrero Perseguido llega a pueblo apartado y descubre que es Salvador de la Médica",
+      "image": "https://i.ytimg.com/vi/Ryfqxof-EVY/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "#HuashiTVSeriesChinasEnEspañol #中国电视剧#中国电视剧电影版#Chinese Television Dramas #Full Movie #情感 #出色中國電視劇 #大陸情感劇 #中國電影 #好看中國電影 #出色中國電影 #總裁 #霸道總裁 #chinesedrama #甜寵愛情電影 #青春 #校園電影 #甜寵愛情劇",
+      "year": 2026,
+      "updatedAt": "2026-12-25T15:30:20Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=Ryfqxof-EVY",
+      "channel": "@freshesp",
+      "originalTitle": "[Doblado Esp] Guerrero Perseguido llega a pueblo apartado y descubre que es Salvador de la Médica.",
+      "duration": 4546,
+      "genres": [
+        "Acción"
+      ],
+      "source": "youtube_yt"
+    },
+    {
+      "id": "la-expedicion-invade-la-tribu-pero-las-guerreras-ya-los-esperan",
+      "slug": "la-expedicion-invade-la-tribu-pero-las-guerreras-ya-los-esperan",
+      "title": "La expedición invade la tribu, pero las Guerreras ya los esperan",
+      "image": "https://i.ytimg.com/vi/vTGMRRnQ0mo/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "#HuashiTVSeriesChinasEnEspañol #中国电视剧#中国电视剧电影版#Chinese Television Dramas #Full Movie #情感 #出色中國電視劇 #大陸情感劇 #中國電影 #好看中國電影 #出色中國電影 #總裁 #霸道總裁 #chinesedrama #甜寵愛情電影 #青春 #校園電影 #甜寵愛情劇",
+      "year": 2026,
+      "updatedAt": "2026-12-25T15:00:17Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=vTGMRRnQ0mo",
+      "channel": "@freshesp",
+      "originalTitle": "[Doblado Esp] La expedición invade la tribu, pero las Guerreras ya los esperan...",
+      "duration": 4549,
+      "genres": [
+        "Acción"
+      ],
+      "source": "youtube_yt"
+    },
+    {
+      "id": "audio-latino-asesina-se-disfraza-de-camarera-e-intenta-asesinar-a-su-propio-jefe",
+      "slug": "audio-latino-asesina-se-disfraza-de-camarera-e-intenta-asesinar-a-su-propio-jefe",
+      "title": "Audio Latino - Asesina se disfraza de camarera e intenta asesinar a su propio jefe!",
+      "image": "https://i.ytimg.com/vi/kHl9yUJaz70/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "#MMAFighterKungFu #特種兵 Subscribe for more Chinese television dramas 订阅频道: / @body-if7hc1yk8u SYWCWX #特战行动#十月围城#中国电视剧#特種兵#抗戰#功夫#武侠#武术#玄幻#中国电视剧2023#Chinese Television Dramas #ChineseKungfu#kickboxing...",
+      "year": 2026,
+      "updatedAt": "2026-12-25T14:30:35Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=kHl9yUJaz70",
+      "channel": "@cine-esp",
+      "originalTitle": "Audio Latino - Asesina se disfraza de camarera e intenta asesinar a su propio jefe!",
+      "duration": 4676,
+      "genres": [
+        "Acción"
+      ],
+      "source": "youtube_yt"
+    },
+    {
+      "id": "full-de-un-pequeno-pueblo-a-un-gran-regreso-un-hijo-una-madre-y-un-amor-de-infan",
+      "slug": "full-de-un-pequeno-pueblo-a-un-gran-regreso-un-hijo-una-madre-y-un-amor-de-infan",
+      "title": "【FULL】De un pequeño pueblo a un gran regreso: un hijo, una madre y un amor de infancia 🔥",
+      "image": "https://i.ytimg.com/vi/PqHGJlB_kpI/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "｜Te invito a suscribirte al canal y a estar atento al próximo video.｜ La mujer muda Lin Xiaocao adoptó a un bebé abandonado, Lin Yu, y lo crió superando muchas dificultades. Después de alcanzar la...",
+      "year": 2026,
+      "updatedAt": "2026-12-25T14:00:06Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=PqHGJlB_kpI",
+      "channel": "@kb025-p4s",
+      "originalTitle": "【FULL】De un pequeño pueblo a un gran regreso: un hijo, una madre y un amor de infancia 🔥",
+      "duration": 4250,
+      "genres": [
+        "Comedia",
+        "Histórico",
+        "Romance"
+      ],
+      "source": "youtube_yt"
+    },
     {
       "id": "audio-latino-monstruo-maldito-da-todo-por-ser-discipulo-del-maestro-ano-despues-",
       "slug": "audio-latino-monstruo-maldito-da-todo-por-ser-discipulo-del-maestro-ano-despues-",
@@ -38289,6 +38411,42 @@
   ],
   "seasons": [
     {
+      "id": "mujer-lo-dio-todo-por-su-familia-pero-tras-su-diagnostico-terminal-eligio-callar-s1",
+      "seriesId": "mujer-lo-dio-todo-por-su-familia-pero-tras-su-diagnostico-terminal-eligio-callar",
+      "number": 1,
+      "title": "Película"
+    },
+    {
+      "id": "audio-latino-la-banda-acosa-a-una-turista-sin-saber-que-es-policia-de-elite-de-v-s1",
+      "seriesId": "audio-latino-la-banda-acosa-a-una-turista-sin-saber-que-es-policia-de-elite-de-v",
+      "number": 1,
+      "title": "Película"
+    },
+    {
+      "id": "guerrero-perseguido-llega-a-pueblo-apartado-y-descubre-que-es-salvador-de-la-med-s1",
+      "seriesId": "guerrero-perseguido-llega-a-pueblo-apartado-y-descubre-que-es-salvador-de-la-med",
+      "number": 1,
+      "title": "Película"
+    },
+    {
+      "id": "la-expedicion-invade-la-tribu-pero-las-guerreras-ya-los-esperan-s1",
+      "seriesId": "la-expedicion-invade-la-tribu-pero-las-guerreras-ya-los-esperan",
+      "number": 1,
+      "title": "Película"
+    },
+    {
+      "id": "audio-latino-asesina-se-disfraza-de-camarera-e-intenta-asesinar-a-su-propio-jefe-s1",
+      "seriesId": "audio-latino-asesina-se-disfraza-de-camarera-e-intenta-asesinar-a-su-propio-jefe",
+      "number": 1,
+      "title": "Película"
+    },
+    {
+      "id": "full-de-un-pequeno-pueblo-a-un-gran-regreso-un-hijo-una-madre-y-un-amor-de-infan-s1",
+      "seriesId": "full-de-un-pequeno-pueblo-a-un-gran-regreso-un-hijo-una-madre-y-un-amor-de-infan",
+      "number": 1,
+      "title": "Película"
+    },
+    {
       "id": "audio-latino-monstruo-maldito-da-todo-por-ser-discipulo-del-maestro-ano-despues--s1",
       "seriesId": "audio-latino-monstruo-maldito-da-todo-por-ser-discipulo-del-maestro-ano-despues-",
       "number": 1,
@@ -49582,6 +49740,96 @@
     }
   ],
   "episodes": [
+    {
+      "id": "mujer-lo-dio-todo-por-su-familia-pero-tras-su-diagnostico-terminal-eligio-callar-ep-1",
+      "slug": "mujer-lo-dio-todo-por-su-familia-pero-tras-su-diagnostico-terminal-eligio-callar-ep-1",
+      "seriesId": "mujer-lo-dio-todo-por-su-familia-pero-tras-su-diagnostico-terminal-eligio-callar",
+      "seasonId": "mujer-lo-dio-todo-por-su-familia-pero-tras-su-diagnostico-terminal-eligio-callar-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/jp7bvbVU3b4"
+        }
+      ],
+      "updatedAt": "2026-12-25T15:45:07Z"
+    },
+    {
+      "id": "audio-latino-la-banda-acosa-a-una-turista-sin-saber-que-es-policia-de-elite-de-v-ep-1",
+      "slug": "audio-latino-la-banda-acosa-a-una-turista-sin-saber-que-es-policia-de-elite-de-v-ep-1",
+      "seriesId": "audio-latino-la-banda-acosa-a-una-turista-sin-saber-que-es-policia-de-elite-de-v",
+      "seasonId": "audio-latino-la-banda-acosa-a-una-turista-sin-saber-que-es-policia-de-elite-de-v-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/LT08ckM2yyc"
+        }
+      ],
+      "updatedAt": "2026-12-25T15:30:34Z"
+    },
+    {
+      "id": "guerrero-perseguido-llega-a-pueblo-apartado-y-descubre-que-es-salvador-de-la-med-ep-1",
+      "slug": "guerrero-perseguido-llega-a-pueblo-apartado-y-descubre-que-es-salvador-de-la-med-ep-1",
+      "seriesId": "guerrero-perseguido-llega-a-pueblo-apartado-y-descubre-que-es-salvador-de-la-med",
+      "seasonId": "guerrero-perseguido-llega-a-pueblo-apartado-y-descubre-que-es-salvador-de-la-med-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/Ryfqxof-EVY"
+        }
+      ],
+      "updatedAt": "2026-12-25T15:30:20Z"
+    },
+    {
+      "id": "la-expedicion-invade-la-tribu-pero-las-guerreras-ya-los-esperan-ep-1",
+      "slug": "la-expedicion-invade-la-tribu-pero-las-guerreras-ya-los-esperan-ep-1",
+      "seriesId": "la-expedicion-invade-la-tribu-pero-las-guerreras-ya-los-esperan",
+      "seasonId": "la-expedicion-invade-la-tribu-pero-las-guerreras-ya-los-esperan-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/vTGMRRnQ0mo"
+        }
+      ],
+      "updatedAt": "2026-12-25T15:00:17Z"
+    },
+    {
+      "id": "audio-latino-asesina-se-disfraza-de-camarera-e-intenta-asesinar-a-su-propio-jefe-ep-1",
+      "slug": "audio-latino-asesina-se-disfraza-de-camarera-e-intenta-asesinar-a-su-propio-jefe-ep-1",
+      "seriesId": "audio-latino-asesina-se-disfraza-de-camarera-e-intenta-asesinar-a-su-propio-jefe",
+      "seasonId": "audio-latino-asesina-se-disfraza-de-camarera-e-intenta-asesinar-a-su-propio-jefe-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/kHl9yUJaz70"
+        }
+      ],
+      "updatedAt": "2026-12-25T14:30:35Z"
+    },
+    {
+      "id": "full-de-un-pequeno-pueblo-a-un-gran-regreso-un-hijo-una-madre-y-un-amor-de-infan-ep-1",
+      "slug": "full-de-un-pequeno-pueblo-a-un-gran-regreso-un-hijo-una-madre-y-un-amor-de-infan-ep-1",
+      "seriesId": "full-de-un-pequeno-pueblo-a-un-gran-regreso-un-hijo-una-madre-y-un-amor-de-infan",
+      "seasonId": "full-de-un-pequeno-pueblo-a-un-gran-regreso-un-hijo-una-madre-y-un-amor-de-infan-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/PqHGJlB_kpI"
+        }
+      ],
+      "updatedAt": "2026-12-25T14:00:06Z"
+    },
     {
       "id": "audio-latino-monstruo-maldito-da-todo-por-ser-discipulo-del-maestro-ano-despues--ep-1",
       "slug": "audio-latino-monstruo-maldito-da-todo-por-ser-discipulo-del-maestro-ano-despues--ep-1",
