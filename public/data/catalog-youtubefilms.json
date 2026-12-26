@@ -3,13 +3,13 @@
     "source": "youtubefilms-youtube",
     "version": 2,
     "lite": false,
-    "syncedAt": "2026-12-25T18:48:05.512Z",
+    "syncedAt": "2026-12-26T06:08:28.971Z",
     "minDurationSeconds": 3600,
     "counts": {
-      "movies": 1888,
-      "newInThisSync": 6,
+      "movies": 1889,
+      "newInThisSync": 1,
       "scanned": 451,
-      "ignoredByDuration": 445,
+      "ignoredByDuration": 450,
       "errors": 0
     },
     "incremental": true,
@@ -32,6 +32,26 @@
     "Drama"
   ],
   "series": [
+    {
+      "id": "full-his-mom-faked-paralysis-for-7-years-i-found-32-worn-shoes-and-filed-for-div",
+      "slug": "full-his-mom-faked-paralysis-for-7-years-i-found-32-worn-shoes-and-filed-for-div",
+      "title": "【FULL】His Mom Faked Paralysis for 7 Years. I Found 32 Worn Shoes and Filed for Divorce",
+      "image": "https://i.ytimg.com/vi/6WQNt4LdDDM/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "Seven Years of Fake Paralysis Ended in My Grand Divorce All stories are fictional and dramatized for entertainment purposes. All short dramas are officially authorized. Unauthorized copying or re-u...",
+      "year": 2026,
+      "updatedAt": "2026-12-26T00:00:00Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=6WQNt4LdDDM",
+      "channel": "@anime_multiverso",
+      "originalTitle": "【FULL】His Mom Faked Paralysis for 7 Years. I Found 32 Worn Shoes and Filed for Divorce",
+      "duration": 5080,
+      "genres": [
+        "Acción"
+      ],
+      "source": "youtube_yt"
+    },
     {
       "id": "mujer-lo-dio-todo-por-su-familia-pero-tras-su-diagnostico-terminal-eligio-callar",
       "slug": "mujer-lo-dio-todo-por-su-familia-pero-tras-su-diagnostico-terminal-eligio-callar",
@@ -38411,6 +38431,12 @@
   ],
   "seasons": [
     {
+      "id": "full-his-mom-faked-paralysis-for-7-years-i-found-32-worn-shoes-and-filed-for-div-s1",
+      "seriesId": "full-his-mom-faked-paralysis-for-7-years-i-found-32-worn-shoes-and-filed-for-div",
+      "number": 1,
+      "title": "Película"
+    },
+    {
       "id": "mujer-lo-dio-todo-por-su-familia-pero-tras-su-diagnostico-terminal-eligio-callar-s1",
       "seriesId": "mujer-lo-dio-todo-por-su-familia-pero-tras-su-diagnostico-terminal-eligio-callar",
       "number": 1,
@@ -49740,6 +49766,21 @@
     }
   ],
   "episodes": [
+    {
+      "id": "full-his-mom-faked-paralysis-for-7-years-i-found-32-worn-shoes-and-filed-for-div-ep-1",
+      "slug": "full-his-mom-faked-paralysis-for-7-years-i-found-32-worn-shoes-and-filed-for-div-ep-1",
+      "seriesId": "full-his-mom-faked-paralysis-for-7-years-i-found-32-worn-shoes-and-filed-for-div",
+      "seasonId": "full-his-mom-faked-paralysis-for-7-years-i-found-32-worn-shoes-and-filed-for-div-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/6WQNt4LdDDM"
+        }
+      ],
+      "updatedAt": "2026-12-26T00:00:00Z"
+    },
     {
       "id": "mujer-lo-dio-todo-por-su-familia-pero-tras-su-diagnostico-terminal-eligio-callar-ep-1",
       "slug": "mujer-lo-dio-todo-por-su-familia-pero-tras-su-diagnostico-terminal-eligio-callar-ep-1",
