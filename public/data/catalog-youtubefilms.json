@@ -3,13 +3,13 @@
     "source": "youtubefilms-youtube",
     "version": 2,
     "lite": false,
-    "syncedAt": "2026-12-27T05:57:15.245Z",
+    "syncedAt": "2026-12-27T13:33:31.839Z",
     "minDurationSeconds": 3600,
     "counts": {
-      "movies": 1903,
-      "newInThisSync": 4,
-      "scanned": 470,
-      "ignoredByDuration": 466,
+      "movies": 1905,
+      "newInThisSync": 2,
+      "scanned": 474,
+      "ignoredByDuration": 472,
       "errors": 0
     },
     "incremental": true,
@@ -32,6 +32,46 @@
     "Drama"
   ],
   "series": [
+    {
+      "id": "full-the-wolf-king-refused-to-divorce-her-she-hired-a-human-lawyer",
+      "slug": "full-the-wolf-king-refused-to-divorce-her-she-hired-a-human-lawyer",
+      "title": "【FULL】The Wolf King Refused to Divorce Her. She Hired a Human Lawyer",
+      "image": "https://i.ytimg.com/vi/rkT1KSw2ur0/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "My Wolf King Refused to Divorce Me, So I Hired a Lawyer All stories are fictional and dramatized for entertainment purposes. All short dramas are officially authorized. Unauthorized copying or re-u...",
+      "year": 2026,
+      "updatedAt": "2026-12-27T11:00:13Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=rkT1KSw2ur0",
+      "channel": "@anime_multiverso",
+      "originalTitle": "【FULL】The Wolf King Refused to Divorce Her. She Hired a Human Lawyer",
+      "duration": 5006,
+      "genres": [
+        "Acción"
+      ],
+      "source": "youtube_yt"
+    },
+    {
+      "id": "full-her-healing-gift-revealed-she-was-the-family-s-long-lost-heiress",
+      "slug": "full-her-healing-gift-revealed-she-was-the-family-s-long-lost-heiress",
+      "title": "【FULL】Her Healing Gift Revealed She Was the Family’s Long-Lost Heiress",
+      "image": "https://i.ytimg.com/vi/mGe0KCeO4Z0/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "Lucky Girl Heals the Whole World All stories are fictional and dramatized for entertainment purposes. All short dramas are officially authorized. Unauthorized copying or re-uploading is prohibited....",
+      "year": 2026,
+      "updatedAt": "2026-12-27T07:00:31Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=mGe0KCeO4Z0",
+      "channel": "@anime_multiverso",
+      "originalTitle": "【FULL】Her Healing Gift Revealed She Was the Family’s Long-Lost Heiress",
+      "duration": 3862,
+      "genres": [
+        "Acción"
+      ],
+      "source": "youtube_yt"
+    },
     {
       "id": "full-she-paid-a-mechanic-100k-a-month-to-play-her-husband-he-was-a-billionaire",
       "slug": "full-she-paid-a-mechanic-100k-a-month-to-play-her-husband-he-was-a-billionaire",
@@ -38713,6 +38753,18 @@
   ],
   "seasons": [
     {
+      "id": "full-the-wolf-king-refused-to-divorce-her-she-hired-a-human-lawyer-s1",
+      "seriesId": "full-the-wolf-king-refused-to-divorce-her-she-hired-a-human-lawyer",
+      "number": 1,
+      "title": "Película"
+    },
+    {
+      "id": "full-her-healing-gift-revealed-she-was-the-family-s-long-lost-heiress-s1",
+      "seriesId": "full-her-healing-gift-revealed-she-was-the-family-s-long-lost-heiress",
+      "number": 1,
+      "title": "Película"
+    },
+    {
       "id": "full-she-paid-a-mechanic-100k-a-month-to-play-her-husband-he-was-a-billionaire-s1",
       "seriesId": "full-she-paid-a-mechanic-100k-a-month-to-play-her-husband-he-was-a-billionaire",
       "number": 1,
@@ -50132,6 +50184,36 @@
     }
   ],
   "episodes": [
+    {
+      "id": "full-the-wolf-king-refused-to-divorce-her-she-hired-a-human-lawyer-ep-1",
+      "slug": "full-the-wolf-king-refused-to-divorce-her-she-hired-a-human-lawyer-ep-1",
+      "seriesId": "full-the-wolf-king-refused-to-divorce-her-she-hired-a-human-lawyer",
+      "seasonId": "full-the-wolf-king-refused-to-divorce-her-she-hired-a-human-lawyer-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/rkT1KSw2ur0"
+        }
+      ],
+      "updatedAt": "2026-12-27T11:00:13Z"
+    },
+    {
+      "id": "full-her-healing-gift-revealed-she-was-the-family-s-long-lost-heiress-ep-1",
+      "slug": "full-her-healing-gift-revealed-she-was-the-family-s-long-lost-heiress-ep-1",
+      "seriesId": "full-her-healing-gift-revealed-she-was-the-family-s-long-lost-heiress",
+      "seasonId": "full-her-healing-gift-revealed-she-was-the-family-s-long-lost-heiress-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/mGe0KCeO4Z0"
+        }
+      ],
+      "updatedAt": "2026-12-27T07:00:31Z"
+    },
     {
       "id": "full-she-paid-a-mechanic-100k-a-month-to-play-her-husband-he-was-a-billionaire-ep-1",
       "slug": "full-she-paid-a-mechanic-100k-a-month-to-play-her-husband-he-was-a-billionaire-ep-1",
