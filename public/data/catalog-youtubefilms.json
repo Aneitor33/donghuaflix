@@ -3,13 +3,13 @@
     "source": "youtubefilms-youtube",
     "version": 2,
     "lite": false,
-    "syncedAt": "2026-12-27T13:33:31.839Z",
+    "syncedAt": "2026-12-27T22:25:35.392Z",
     "minDurationSeconds": 3600,
     "counts": {
-      "movies": 1905,
-      "newInThisSync": 2,
-      "scanned": 474,
-      "ignoredByDuration": 472,
+      "movies": 1910,
+      "newInThisSync": 5,
+      "scanned": 484,
+      "ignoredByDuration": 479,
       "errors": 0
     },
     "incremental": true,
@@ -32,6 +32,106 @@
     "Drama"
   ],
   "series": [
+    {
+      "id": "full-a-dna-test-exposed-the-secret-her-surgeon-husband-hid-for-19-years",
+      "slug": "full-a-dna-test-exposed-the-secret-her-surgeon-husband-hid-for-19-years",
+      "title": "【FULL】A DNA Test Exposed the Secret Her Surgeon Husband Hid for 19 Years",
+      "image": "https://i.ytimg.com/vi/ePUjAnIU_vA/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "Return of the Tide - The Stolen Nineteen Years All stories are fictional and dramatized for entertainment purposes. All short dramas are officially authorized. Unauthorized copying or re-uploading...",
+      "year": 2026,
+      "updatedAt": "2026-12-27T19:00:03Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=ePUjAnIU_vA",
+      "channel": "@anime_multiverso",
+      "originalTitle": "【FULL】A DNA Test Exposed the Secret Her Surgeon Husband Hid for 19 Years",
+      "duration": 3844,
+      "genres": [
+        "Acción"
+      ],
+      "source": "youtube_yt"
+    },
+    {
+      "id": "tras-ser-comprada-la-bella-asesina-mata-a-su-antiguo-amo-diez-minutos-despues",
+      "slug": "tras-ser-comprada-la-bella-asesina-mata-a-su-antiguo-amo-diez-minutos-despues",
+      "title": "Tras ser comprada, la Bella Asesina mata a su Antiguo Amo diez minutos después",
+      "image": "https://i.ytimg.com/vi/4nPImBfga1k/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "#HuashiTVSeriesChinasEnEspañol #中国电视剧#中国电视剧电影版#Chinese Television Dramas #Full Movie #情感 #出色中國電視劇 #大陸情感劇 #中國電影 #好看中國電影 #出色中國電影 #總裁 #霸道總裁 #chinesedrama #甜寵愛情電影 #青春 #校園電影 #甜寵愛情劇",
+      "year": 2026,
+      "updatedAt": "2026-12-27T15:30:23Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=4nPImBfga1k",
+      "channel": "@freshesp",
+      "originalTitle": "[Doblado Esp] Tras ser comprada, la Bella Asesina mata a su Antiguo Amo diez minutos después",
+      "duration": 9098,
+      "genres": [
+        "Histórico"
+      ],
+      "source": "youtube_yt"
+    },
+    {
+      "id": "18-anos-despues-el-huerfano-maltratado-se-hace-mago-y-se-venga-en-su-actuacion",
+      "slug": "18-anos-despues-el-huerfano-maltratado-se-hace-mago-y-se-venga-en-su-actuacion",
+      "title": "18 años después, el Huérfano maltratado se hace Mago y Se Venga en su actuación",
+      "image": "https://i.ytimg.com/vi/3wx625-5NKM/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "#HuashiTVSeriesChinasEnEspañol #中国电视剧#中国电视剧电影版#Chinese Television Dramas #Full Movie #情感 #出色中國電視劇 #大陸情感劇 #中國電影 #好看中國電影 #出色中國電影 #總裁 #霸道總裁 #chinesedrama #甜寵愛情電影 #青春 #校園電影 #甜寵愛情劇",
+      "year": 2026,
+      "updatedAt": "2026-12-27T15:00:19Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=3wx625-5NKM",
+      "channel": "@freshesp",
+      "originalTitle": "[Doblado Esp] 18 años después, el Huérfano maltratado se hace Mago y Se Venga en su actuación",
+      "duration": 5601,
+      "genres": [
+        "Acción"
+      ],
+      "source": "youtube_yt"
+    },
+    {
+      "id": "audio-latino-huerfano-se-hace-discipulo-de-monje-retirado-anos-despues-vence-al-",
+      "slug": "audio-latino-huerfano-se-hace-discipulo-de-monje-retirado-anos-despues-vence-al-",
+      "title": "Audio Latino - Huérfano se hace discípulo de Monje retirado, años después vence al mejor Boxeador",
+      "image": "https://i.ytimg.com/vi/L2Cs9BTlOqM/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "#MMAFighterKungFu #特種兵 Subscribe for more Chinese television dramas 订阅频道: / @body-if7hc1yk8u SYWCWX #特战行动#十月围城#中国电视剧#特種兵#抗戰#功夫#武侠#武术#玄幻#中国电视剧2023#Chinese Television Dramas #ChineseKungfu#kickboxing...",
+      "year": 2026,
+      "updatedAt": "2026-12-27T14:30:35Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=L2Cs9BTlOqM",
+      "channel": "@cine-esp",
+      "originalTitle": "Audio Latino - Huérfano se hace discípulo de Monje retirado, años después vence al mejor Boxeador.",
+      "duration": 4026,
+      "genres": [
+        "Acción"
+      ],
+      "source": "youtube_yt"
+    },
+    {
+      "id": "full-for-18-years-the-god-of-magic-hid-in-plain-sight-as-a-librarian",
+      "slug": "full-for-18-years-the-god-of-magic-hid-in-plain-sight-as-a-librarian",
+      "title": "【FULL】For 18 Years, the God of Magic Hid in Plain Sight as a Librarian",
+      "image": "https://i.ytimg.com/vi/mor2o1OdyT8/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "The Lowly Librarian Is Secretly a God All stories are fictional and dramatized for entertainment purposes. All short dramas are officially authorized. Unauthorized copying or re-uploading is prohib...",
+      "year": 2026,
+      "updatedAt": "2026-12-27T14:00:14Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=mor2o1OdyT8",
+      "channel": "@anime_multiverso",
+      "originalTitle": "【FULL】For 18 Years, the God of Magic Hid in Plain Sight as a Librarian",
+      "duration": 4302,
+      "genres": [
+        "Acción"
+      ],
+      "source": "youtube_yt"
+    },
     {
       "id": "full-the-wolf-king-refused-to-divorce-her-she-hired-a-human-lawyer",
       "slug": "full-the-wolf-king-refused-to-divorce-her-she-hired-a-human-lawyer",
@@ -38753,6 +38853,36 @@
   ],
   "seasons": [
     {
+      "id": "full-a-dna-test-exposed-the-secret-her-surgeon-husband-hid-for-19-years-s1",
+      "seriesId": "full-a-dna-test-exposed-the-secret-her-surgeon-husband-hid-for-19-years",
+      "number": 1,
+      "title": "Película"
+    },
+    {
+      "id": "tras-ser-comprada-la-bella-asesina-mata-a-su-antiguo-amo-diez-minutos-despues-s1",
+      "seriesId": "tras-ser-comprada-la-bella-asesina-mata-a-su-antiguo-amo-diez-minutos-despues",
+      "number": 1,
+      "title": "Película"
+    },
+    {
+      "id": "18-anos-despues-el-huerfano-maltratado-se-hace-mago-y-se-venga-en-su-actuacion-s1",
+      "seriesId": "18-anos-despues-el-huerfano-maltratado-se-hace-mago-y-se-venga-en-su-actuacion",
+      "number": 1,
+      "title": "Película"
+    },
+    {
+      "id": "audio-latino-huerfano-se-hace-discipulo-de-monje-retirado-anos-despues-vence-al--s1",
+      "seriesId": "audio-latino-huerfano-se-hace-discipulo-de-monje-retirado-anos-despues-vence-al-",
+      "number": 1,
+      "title": "Película"
+    },
+    {
+      "id": "full-for-18-years-the-god-of-magic-hid-in-plain-sight-as-a-librarian-s1",
+      "seriesId": "full-for-18-years-the-god-of-magic-hid-in-plain-sight-as-a-librarian",
+      "number": 1,
+      "title": "Película"
+    },
+    {
       "id": "full-the-wolf-king-refused-to-divorce-her-she-hired-a-human-lawyer-s1",
       "seriesId": "full-the-wolf-king-refused-to-divorce-her-she-hired-a-human-lawyer",
       "number": 1,
@@ -50184,6 +50314,81 @@
     }
   ],
   "episodes": [
+    {
+      "id": "full-a-dna-test-exposed-the-secret-her-surgeon-husband-hid-for-19-years-ep-1",
+      "slug": "full-a-dna-test-exposed-the-secret-her-surgeon-husband-hid-for-19-years-ep-1",
+      "seriesId": "full-a-dna-test-exposed-the-secret-her-surgeon-husband-hid-for-19-years",
+      "seasonId": "full-a-dna-test-exposed-the-secret-her-surgeon-husband-hid-for-19-years-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/ePUjAnIU_vA"
+        }
+      ],
+      "updatedAt": "2026-12-27T19:00:03Z"
+    },
+    {
+      "id": "tras-ser-comprada-la-bella-asesina-mata-a-su-antiguo-amo-diez-minutos-despues-ep-1",
+      "slug": "tras-ser-comprada-la-bella-asesina-mata-a-su-antiguo-amo-diez-minutos-despues-ep-1",
+      "seriesId": "tras-ser-comprada-la-bella-asesina-mata-a-su-antiguo-amo-diez-minutos-despues",
+      "seasonId": "tras-ser-comprada-la-bella-asesina-mata-a-su-antiguo-amo-diez-minutos-despues-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/4nPImBfga1k"
+        }
+      ],
+      "updatedAt": "2026-12-27T15:30:23Z"
+    },
+    {
+      "id": "18-anos-despues-el-huerfano-maltratado-se-hace-mago-y-se-venga-en-su-actuacion-ep-1",
+      "slug": "18-anos-despues-el-huerfano-maltratado-se-hace-mago-y-se-venga-en-su-actuacion-ep-1",
+      "seriesId": "18-anos-despues-el-huerfano-maltratado-se-hace-mago-y-se-venga-en-su-actuacion",
+      "seasonId": "18-anos-despues-el-huerfano-maltratado-se-hace-mago-y-se-venga-en-su-actuacion-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/3wx625-5NKM"
+        }
+      ],
+      "updatedAt": "2026-12-27T15:00:19Z"
+    },
+    {
+      "id": "audio-latino-huerfano-se-hace-discipulo-de-monje-retirado-anos-despues-vence-al--ep-1",
+      "slug": "audio-latino-huerfano-se-hace-discipulo-de-monje-retirado-anos-despues-vence-al--ep-1",
+      "seriesId": "audio-latino-huerfano-se-hace-discipulo-de-monje-retirado-anos-despues-vence-al-",
+      "seasonId": "audio-latino-huerfano-se-hace-discipulo-de-monje-retirado-anos-despues-vence-al--s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/L2Cs9BTlOqM"
+        }
+      ],
+      "updatedAt": "2026-12-27T14:30:35Z"
+    },
+    {
+      "id": "full-for-18-years-the-god-of-magic-hid-in-plain-sight-as-a-librarian-ep-1",
+      "slug": "full-for-18-years-the-god-of-magic-hid-in-plain-sight-as-a-librarian-ep-1",
+      "seriesId": "full-for-18-years-the-god-of-magic-hid-in-plain-sight-as-a-librarian",
+      "seasonId": "full-for-18-years-the-god-of-magic-hid-in-plain-sight-as-a-librarian-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/mor2o1OdyT8"
+        }
+      ],
+      "updatedAt": "2026-12-27T14:00:14Z"
+    },
     {
       "id": "full-the-wolf-king-refused-to-divorce-her-she-hired-a-human-lawyer-ep-1",
       "slug": "full-the-wolf-king-refused-to-divorce-her-she-hired-a-human-lawyer-ep-1",
