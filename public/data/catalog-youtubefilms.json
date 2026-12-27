@@ -3,13 +3,13 @@
     "source": "youtubefilms-youtube",
     "version": 2,
     "lite": false,
-    "syncedAt": "2026-12-26T21:59:46.941Z",
+    "syncedAt": "2026-12-27T05:57:15.245Z",
     "minDurationSeconds": 3600,
     "counts": {
-      "movies": 1899,
-      "newInThisSync": 8,
-      "scanned": 471,
-      "ignoredByDuration": 463,
+      "movies": 1903,
+      "newInThisSync": 4,
+      "scanned": 470,
+      "ignoredByDuration": 466,
       "errors": 0
     },
     "incremental": true,
@@ -32,6 +32,86 @@
     "Drama"
   ],
   "series": [
+    {
+      "id": "full-she-paid-a-mechanic-100k-a-month-to-play-her-husband-he-was-a-billionaire",
+      "slug": "full-she-paid-a-mechanic-100k-a-month-to-play-her-husband-he-was-a-billionaire",
+      "title": "【FULL】She Paid a Mechanic $100K a Month to Play Her Husband. He Was a Billionaire",
+      "image": "https://i.ytimg.com/vi/anQsSiQGRBY/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "My $100K Mechanic Is a Secret Billionaire All stories are fictional and dramatized for entertainment purposes. All short dramas are officially authorized. Unauthorized copying or re-uploading is pr...",
+      "year": 2026,
+      "updatedAt": "2026-12-27T04:00:37Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=anQsSiQGRBY",
+      "channel": "@anime_multiverso",
+      "originalTitle": "【FULL】She Paid a Mechanic $100K a Month to Play Her Husband. He Was a Billionaire",
+      "duration": 4947,
+      "genres": [
+        "Acción"
+      ],
+      "source": "youtube_yt"
+    },
+    {
+      "id": "full-he-hired-a-nanny-now-his-family-won-t-let-her-go",
+      "slug": "full-he-hired-a-nanny-now-his-family-won-t-let-her-go",
+      "title": "【FULL】He Hired a Nanny. Now His Family Won’t Let Her Go",
+      "image": "https://i.ytimg.com/vi/AwcH3zePGL8/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "Dad, Can We Keep the Nanny All stories are fictional and dramatized for entertainment purposes. All short dramas are officially authorized. Unauthorized copying or re-uploading is prohibited. #Shor...",
+      "year": 2026,
+      "updatedAt": "2026-12-27T02:00:34Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=AwcH3zePGL8",
+      "channel": "@anime_multiverso",
+      "originalTitle": "【FULL】He Hired a Nanny. Now His Family Won’t Let Her Go",
+      "duration": 4384,
+      "genres": [
+        "Acción"
+      ],
+      "source": "youtube_yt"
+    },
+    {
+      "id": "full-monsters-put-earth-in-a-death-game-only-one-man-can-raise-the-dead",
+      "slug": "full-monsters-put-earth-in-a-death-game-only-one-man-can-raise-the-dead",
+      "title": "【FULL】Monsters Put Earth in a Death Game. Only One Man Can Raise the Dead",
+      "image": "https://i.ytimg.com/vi/ziWe-pxYMho/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "Monsters Descend on Earth. I'm the Only Necromancer. All stories are fictional and dramatized for entertainment purposes. All short dramas are officially authorized. Unauthorized copying or re-uplo...",
+      "year": 2026,
+      "updatedAt": "2026-12-27T01:00:12Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=ziWe-pxYMho",
+      "channel": "@anime_multiverso",
+      "originalTitle": "【FULL】Monsters Put Earth in a Death Game. Only One Man Can Raise the Dead",
+      "duration": 4155,
+      "genres": [
+        "Acción"
+      ],
+      "source": "youtube_yt"
+    },
+    {
+      "id": "full-he-pretended-to-be-broke-the-bride-they-rejected-married-a-billionaire",
+      "slug": "full-he-pretended-to-be-broke-the-bride-they-rejected-married-a-billionaire",
+      "title": "【FULL】He Pretended to Be Broke. The Bride They Rejected Married a Billionaire",
+      "image": "https://i.ytimg.com/vi/rnT4uaxNgTU/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "I Played Broke at Christmas—and Married Their Reject All stories are fictional and dramatized for entertainment purposes. All short dramas are officially authorized. Unauthorized copying or re-uplo...",
+      "year": 2026,
+      "updatedAt": "2026-12-27T00:00:20Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=rnT4uaxNgTU",
+      "channel": "@anime_multiverso",
+      "originalTitle": "【FULL】He Pretended to Be Broke. The Bride They Rejected Married a Billionaire",
+      "duration": 5327,
+      "genres": [
+        "Acción"
+      ],
+      "source": "youtube_yt"
+    },
     {
       "id": "full-they-stole-her-golden-egg-the-fly-she-chose-was-the-demon-king",
       "slug": "full-they-stole-her-golden-egg-the-fly-she-chose-was-the-demon-king",
@@ -38633,6 +38713,30 @@
   ],
   "seasons": [
     {
+      "id": "full-she-paid-a-mechanic-100k-a-month-to-play-her-husband-he-was-a-billionaire-s1",
+      "seriesId": "full-she-paid-a-mechanic-100k-a-month-to-play-her-husband-he-was-a-billionaire",
+      "number": 1,
+      "title": "Película"
+    },
+    {
+      "id": "full-he-hired-a-nanny-now-his-family-won-t-let-her-go-s1",
+      "seriesId": "full-he-hired-a-nanny-now-his-family-won-t-let-her-go",
+      "number": 1,
+      "title": "Película"
+    },
+    {
+      "id": "full-monsters-put-earth-in-a-death-game-only-one-man-can-raise-the-dead-s1",
+      "seriesId": "full-monsters-put-earth-in-a-death-game-only-one-man-can-raise-the-dead",
+      "number": 1,
+      "title": "Película"
+    },
+    {
+      "id": "full-he-pretended-to-be-broke-the-bride-they-rejected-married-a-billionaire-s1",
+      "seriesId": "full-he-pretended-to-be-broke-the-bride-they-rejected-married-a-billionaire",
+      "number": 1,
+      "title": "Película"
+    },
+    {
       "id": "full-they-stole-her-golden-egg-the-fly-she-chose-was-the-demon-king-s1",
       "seriesId": "full-they-stole-her-golden-egg-the-fly-she-chose-was-the-demon-king",
       "number": 1,
@@ -50028,6 +50132,66 @@
     }
   ],
   "episodes": [
+    {
+      "id": "full-she-paid-a-mechanic-100k-a-month-to-play-her-husband-he-was-a-billionaire-ep-1",
+      "slug": "full-she-paid-a-mechanic-100k-a-month-to-play-her-husband-he-was-a-billionaire-ep-1",
+      "seriesId": "full-she-paid-a-mechanic-100k-a-month-to-play-her-husband-he-was-a-billionaire",
+      "seasonId": "full-she-paid-a-mechanic-100k-a-month-to-play-her-husband-he-was-a-billionaire-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/anQsSiQGRBY"
+        }
+      ],
+      "updatedAt": "2026-12-27T04:00:37Z"
+    },
+    {
+      "id": "full-he-hired-a-nanny-now-his-family-won-t-let-her-go-ep-1",
+      "slug": "full-he-hired-a-nanny-now-his-family-won-t-let-her-go-ep-1",
+      "seriesId": "full-he-hired-a-nanny-now-his-family-won-t-let-her-go",
+      "seasonId": "full-he-hired-a-nanny-now-his-family-won-t-let-her-go-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/AwcH3zePGL8"
+        }
+      ],
+      "updatedAt": "2026-12-27T02:00:34Z"
+    },
+    {
+      "id": "full-monsters-put-earth-in-a-death-game-only-one-man-can-raise-the-dead-ep-1",
+      "slug": "full-monsters-put-earth-in-a-death-game-only-one-man-can-raise-the-dead-ep-1",
+      "seriesId": "full-monsters-put-earth-in-a-death-game-only-one-man-can-raise-the-dead",
+      "seasonId": "full-monsters-put-earth-in-a-death-game-only-one-man-can-raise-the-dead-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/ziWe-pxYMho"
+        }
+      ],
+      "updatedAt": "2026-12-27T01:00:12Z"
+    },
+    {
+      "id": "full-he-pretended-to-be-broke-the-bride-they-rejected-married-a-billionaire-ep-1",
+      "slug": "full-he-pretended-to-be-broke-the-bride-they-rejected-married-a-billionaire-ep-1",
+      "seriesId": "full-he-pretended-to-be-broke-the-bride-they-rejected-married-a-billionaire",
+      "seasonId": "full-he-pretended-to-be-broke-the-bride-they-rejected-married-a-billionaire-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/rnT4uaxNgTU"
+        }
+      ],
+      "updatedAt": "2026-12-27T00:00:20Z"
+    },
     {
       "id": "full-they-stole-her-golden-egg-the-fly-she-chose-was-the-demon-king-ep-1",
       "slug": "full-they-stole-her-golden-egg-the-fly-she-chose-was-the-demon-king-ep-1",
