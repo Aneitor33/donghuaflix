@@ -3,13 +3,13 @@
     "source": "youtubefilms-youtube",
     "version": 2,
     "lite": false,
-    "syncedAt": "2026-12-27T22:25:35.392Z",
+    "syncedAt": "2026-12-28T06:52:36.376Z",
     "minDurationSeconds": 3600,
     "counts": {
-      "movies": 1910,
-      "newInThisSync": 5,
-      "scanned": 484,
-      "ignoredByDuration": 479,
+      "movies": 1914,
+      "newInThisSync": 4,
+      "scanned": 487,
+      "ignoredByDuration": 483,
       "errors": 0
     },
     "incremental": true,
@@ -32,6 +32,86 @@
     "Drama"
   ],
   "series": [
+    {
+      "id": "full-she-handcuffed-the-mafia-boss-she-loved-he-left-her-a-black-rose",
+      "slug": "full-she-handcuffed-the-mafia-boss-she-loved-he-left-her-a-black-rose",
+      "title": "【FULL】She Handcuffed the Mafia Boss She Loved. He Left Her a Black Rose",
+      "image": "https://i.ytimg.com/vi/od_73FavEaE/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "Arresting My Mafia King All stories are fictional and dramatized for entertainment purposes. All short dramas are officially authorized. Unauthorized copying or re-uploading is prohibited. #ShortDr...",
+      "year": 2026,
+      "updatedAt": "2026-12-28T03:00:19Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=od_73FavEaE",
+      "channel": "@anime_multiverso",
+      "originalTitle": "【FULL】She Handcuffed the Mafia Boss She Loved. He Left Her a Black Rose",
+      "duration": 4158,
+      "genres": [
+        "Acción"
+      ],
+      "source": "youtube_yt"
+    },
+    {
+      "id": "full-the-bellhop-they-humiliated-was-their-ceo-investigating-stolen-tips",
+      "slug": "full-the-bellhop-they-humiliated-was-their-ceo-investigating-stolen-tips",
+      "title": "【FULL】The Bellhop They Humiliated Was Their CEO Investigating Stolen Tips",
+      "image": "https://i.ytimg.com/vi/wP0fqGptrBU/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "The Bellboy Is Actually the Undercover CEO All stories are fictional and dramatized for entertainment purposes. All short dramas are officially authorized. Unauthorized copying or re-uploading is p...",
+      "year": 2026,
+      "updatedAt": "2026-12-28T01:00:44Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=wP0fqGptrBU",
+      "channel": "@anime_multiverso",
+      "originalTitle": "【FULL】The Bellhop They Humiliated Was Their CEO Investigating Stolen Tips",
+      "duration": 3693,
+      "genres": [
+        "Acción"
+      ],
+      "source": "youtube_yt"
+    },
+    {
+      "id": "full-they-stole-his-credit-when-the-factory-stopped-they-begged-him-to-come-back",
+      "slug": "full-they-stole-his-credit-when-the-factory-stopped-they-begged-him-to-come-back",
+      "title": "【FULL】They Stole His Credit. When the Factory Stopped, They Begged Him to Come Back",
+      "image": "https://i.ytimg.com/vi/aapwM4buEHM/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "After I Quit, My Boss Got on His Knees Begging Me to Come Back All stories are fictional and dramatized for entertainment purposes. All short dramas are officially authorized. Unauthorized copying...",
+      "year": 2026,
+      "updatedAt": "2026-12-28T00:00:02Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=aapwM4buEHM",
+      "channel": "@anime_multiverso",
+      "originalTitle": "【FULL】They Stole His Credit. When the Factory Stopped, They Begged Him to Come Back",
+      "duration": 4094,
+      "genres": [
+        "Acción"
+      ],
+      "source": "youtube_yt"
+    },
+    {
+      "id": "full-she-got-into-the-wrong-wedding-carriage-and-ended-up-with-the-dragon-king",
+      "slug": "full-she-got-into-the-wrong-wedding-carriage-and-ended-up-with-the-dragon-king",
+      "title": "【FULL】She Got Into the Wrong Wedding Carriage and Ended Up With the Dragon King",
+      "image": "https://i.ytimg.com/vi/_rOuc_Jsat8/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "My Fiancé's Dragon King Boss Claimed Me All stories are fictional and dramatized for entertainment purposes. All short dramas are officially authorized. Unauthorized copying or re-uploading is proh...",
+      "year": 2026,
+      "updatedAt": "2026-12-27T23:00:21Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=_rOuc_Jsat8",
+      "channel": "@anime_multiverso",
+      "originalTitle": "【FULL】She Got Into the Wrong Wedding Carriage and Ended Up With the Dragon King",
+      "duration": 3859,
+      "genres": [
+        "Fantasía/Cultivación"
+      ],
+      "source": "youtube_yt"
+    },
     {
       "id": "full-a-dna-test-exposed-the-secret-her-surgeon-husband-hid-for-19-years",
       "slug": "full-a-dna-test-exposed-the-secret-her-surgeon-husband-hid-for-19-years",
@@ -38853,6 +38933,30 @@
   ],
   "seasons": [
     {
+      "id": "full-she-handcuffed-the-mafia-boss-she-loved-he-left-her-a-black-rose-s1",
+      "seriesId": "full-she-handcuffed-the-mafia-boss-she-loved-he-left-her-a-black-rose",
+      "number": 1,
+      "title": "Película"
+    },
+    {
+      "id": "full-the-bellhop-they-humiliated-was-their-ceo-investigating-stolen-tips-s1",
+      "seriesId": "full-the-bellhop-they-humiliated-was-their-ceo-investigating-stolen-tips",
+      "number": 1,
+      "title": "Película"
+    },
+    {
+      "id": "full-they-stole-his-credit-when-the-factory-stopped-they-begged-him-to-come-back-s1",
+      "seriesId": "full-they-stole-his-credit-when-the-factory-stopped-they-begged-him-to-come-back",
+      "number": 1,
+      "title": "Película"
+    },
+    {
+      "id": "full-she-got-into-the-wrong-wedding-carriage-and-ended-up-with-the-dragon-king-s1",
+      "seriesId": "full-she-got-into-the-wrong-wedding-carriage-and-ended-up-with-the-dragon-king",
+      "number": 1,
+      "title": "Película"
+    },
+    {
       "id": "full-a-dna-test-exposed-the-secret-her-surgeon-husband-hid-for-19-years-s1",
       "seriesId": "full-a-dna-test-exposed-the-secret-her-surgeon-husband-hid-for-19-years",
       "number": 1,
@@ -50314,6 +50418,66 @@
     }
   ],
   "episodes": [
+    {
+      "id": "full-she-handcuffed-the-mafia-boss-she-loved-he-left-her-a-black-rose-ep-1",
+      "slug": "full-she-handcuffed-the-mafia-boss-she-loved-he-left-her-a-black-rose-ep-1",
+      "seriesId": "full-she-handcuffed-the-mafia-boss-she-loved-he-left-her-a-black-rose",
+      "seasonId": "full-she-handcuffed-the-mafia-boss-she-loved-he-left-her-a-black-rose-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/od_73FavEaE"
+        }
+      ],
+      "updatedAt": "2026-12-28T03:00:19Z"
+    },
+    {
+      "id": "full-the-bellhop-they-humiliated-was-their-ceo-investigating-stolen-tips-ep-1",
+      "slug": "full-the-bellhop-they-humiliated-was-their-ceo-investigating-stolen-tips-ep-1",
+      "seriesId": "full-the-bellhop-they-humiliated-was-their-ceo-investigating-stolen-tips",
+      "seasonId": "full-the-bellhop-they-humiliated-was-their-ceo-investigating-stolen-tips-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/wP0fqGptrBU"
+        }
+      ],
+      "updatedAt": "2026-12-28T01:00:44Z"
+    },
+    {
+      "id": "full-they-stole-his-credit-when-the-factory-stopped-they-begged-him-to-come-back-ep-1",
+      "slug": "full-they-stole-his-credit-when-the-factory-stopped-they-begged-him-to-come-back-ep-1",
+      "seriesId": "full-they-stole-his-credit-when-the-factory-stopped-they-begged-him-to-come-back",
+      "seasonId": "full-they-stole-his-credit-when-the-factory-stopped-they-begged-him-to-come-back-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/aapwM4buEHM"
+        }
+      ],
+      "updatedAt": "2026-12-28T00:00:02Z"
+    },
+    {
+      "id": "full-she-got-into-the-wrong-wedding-carriage-and-ended-up-with-the-dragon-king-ep-1",
+      "slug": "full-she-got-into-the-wrong-wedding-carriage-and-ended-up-with-the-dragon-king-ep-1",
+      "seriesId": "full-she-got-into-the-wrong-wedding-carriage-and-ended-up-with-the-dragon-king",
+      "seasonId": "full-she-got-into-the-wrong-wedding-carriage-and-ended-up-with-the-dragon-king-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/_rOuc_Jsat8"
+        }
+      ],
+      "updatedAt": "2026-12-27T23:00:21Z"
+    },
     {
       "id": "full-a-dna-test-exposed-the-secret-her-surgeon-husband-hid-for-19-years-ep-1",
       "slug": "full-a-dna-test-exposed-the-secret-her-surgeon-husband-hid-for-19-years-ep-1",
