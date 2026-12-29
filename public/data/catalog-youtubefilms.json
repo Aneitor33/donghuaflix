@@ -3,13 +3,13 @@
     "source": "youtubefilms-youtube",
     "version": 2,
     "lite": false,
-    "syncedAt": "2026-12-28T22:38:23.153Z",
+    "syncedAt": "2026-12-29T07:20:20.439Z",
     "minDurationSeconds": 3600,
     "counts": {
-      "movies": 1928,
-      "newInThisSync": 14,
-      "scanned": 505,
-      "ignoredByDuration": 491,
+      "movies": 1929,
+      "newInThisSync": 1,
+      "scanned": 500,
+      "ignoredByDuration": 499,
       "errors": 0
     },
     "incremental": true,
@@ -32,6 +32,26 @@
     "Drama"
   ],
   "series": [
+    {
+      "id": "full-they-called-him-a-deadbeat-for-seven-years-he-was-a-billionaire-ceo",
+      "slug": "full-they-called-him-a-deadbeat-for-seven-years-he-was-a-billionaire-ceo",
+      "title": "【FULL】They Called Him a Deadbeat for Seven Years. He Was a Billionaire CEO",
+      "image": "https://i.ytimg.com/vi/X69rt-qHM9A/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "My Wife's Seven-Day Trip Without Me All stories are fictional and dramatized for entertainment purposes. All short dramas are officially authorized. Unauthorized copying or re-uploading is prohibit...",
+      "year": 2026,
+      "updatedAt": "2026-12-29T00:00:19Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=X69rt-qHM9A",
+      "channel": "@anime_multiverso",
+      "originalTitle": "【FULL】They Called Him a Deadbeat for Seven Years. He Was a Billionaire CEO",
+      "duration": 4162,
+      "genres": [
+        "Acción"
+      ],
+      "source": "youtube_yt"
+    },
     {
       "id": "full-she-swapped-grooms-at-our-wedding-and-still-expected-me-to-pay-for-them",
       "slug": "full-she-swapped-grooms-at-our-wedding-and-still-expected-me-to-pay-for-them",
@@ -39215,6 +39235,12 @@
   ],
   "seasons": [
     {
+      "id": "full-they-called-him-a-deadbeat-for-seven-years-he-was-a-billionaire-ceo-s1",
+      "seriesId": "full-they-called-him-a-deadbeat-for-seven-years-he-was-a-billionaire-ceo",
+      "number": 1,
+      "title": "Película"
+    },
+    {
       "id": "full-she-swapped-grooms-at-our-wedding-and-still-expected-me-to-pay-for-them-s1",
       "seriesId": "full-she-swapped-grooms-at-our-wedding-and-still-expected-me-to-pay-for-them",
       "number": 1,
@@ -50784,6 +50810,21 @@
     }
   ],
   "episodes": [
+    {
+      "id": "full-they-called-him-a-deadbeat-for-seven-years-he-was-a-billionaire-ceo-ep-1",
+      "slug": "full-they-called-him-a-deadbeat-for-seven-years-he-was-a-billionaire-ceo-ep-1",
+      "seriesId": "full-they-called-him-a-deadbeat-for-seven-years-he-was-a-billionaire-ceo",
+      "seasonId": "full-they-called-him-a-deadbeat-for-seven-years-he-was-a-billionaire-ceo-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/X69rt-qHM9A"
+        }
+      ],
+      "updatedAt": "2026-12-29T00:00:19Z"
+    },
     {
       "id": "full-she-swapped-grooms-at-our-wedding-and-still-expected-me-to-pay-for-them-ep-1",
       "slug": "full-she-swapped-grooms-at-our-wedding-and-still-expected-me-to-pay-for-them-ep-1",
