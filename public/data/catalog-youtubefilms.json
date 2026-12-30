@@ -3,13 +3,13 @@
     "source": "youtubefilms-youtube",
     "version": 2,
     "lite": false,
-    "syncedAt": "2026-12-29T20:06:34.089Z",
+    "syncedAt": "2026-12-30T06:45:16.696Z",
     "minDurationSeconds": 3600,
     "counts": {
-      "movies": 1934,
+      "movies": 1939,
       "newInThisSync": 5,
-      "scanned": 516,
-      "ignoredByDuration": 511,
+      "scanned": 521,
+      "ignoredByDuration": 516,
       "errors": 0
     },
     "incremental": true,
@@ -32,6 +32,106 @@
     "Drama"
   ],
   "series": [
+    {
+      "id": "full-they-betrayed-me-so-i-sold-my-40-stake-and-said-yes-to-an-heiress",
+      "slug": "full-they-betrayed-me-so-i-sold-my-40-stake-and-said-yes-to-an-heiress",
+      "title": "【FULL】They Betrayed Me, So I Sold My 40% Stake and Said Yes to an Heiress",
+      "image": "https://i.ytimg.com/vi/o92BA5frxcI/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "Billionaire's Secret: Betray Me, Watch Me Rule All stories are fictional and dramatized for entertainment purposes. All short dramas are officially authorized. Unauthorized copying or re-uploading...",
+      "year": 2026,
+      "updatedAt": "2026-12-30T05:00:16Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=o92BA5frxcI",
+      "channel": "@anime_multiverso",
+      "originalTitle": "【FULL】They Betrayed Me, So I Sold My 40% Stake and Said Yes to an Heiress",
+      "duration": 4045,
+      "genres": [
+        "Acción"
+      ],
+      "source": "youtube_yt"
+    },
+    {
+      "id": "full-my-husband-gave-his-first-love-the-money-that-could-save-our-daughter",
+      "slug": "full-my-husband-gave-his-first-love-the-money-that-could-save-our-daughter",
+      "title": "【FULL】My Husband Gave His First Love the Money That Could Save Our Daughter",
+      "image": "https://i.ytimg.com/vi/0G8sD0AL0H4/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "My Husband Gave His First Love the Money Our Daughter Needed to Live All stories are fictional and dramatized for entertainment purposes. All short dramas are officially authorized. Unauthorized co...",
+      "year": 2026,
+      "updatedAt": "2026-12-30T04:00:02Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=0G8sD0AL0H4",
+      "channel": "@anime_multiverso",
+      "originalTitle": "【FULL】My Husband Gave His First Love the Money That Could Save Our Daughter",
+      "duration": 8630,
+      "genres": [
+        "Acción"
+      ],
+      "source": "youtube_yt"
+    },
+    {
+      "id": "full-intercambiamos-sensaciones-y-ahora-siento-todo-lo-que-tu-sientes",
+      "slug": "full-intercambiamos-sensaciones-y-ahora-siento-todo-lo-que-tu-sientes",
+      "title": "【FULL】Intercambiamos sensaciones y ahora siento todo lo que tú sientes",
+      "image": "https://i.ytimg.com/vi/ecPXHeNtfQI/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "Este video cumple con los estándares de EDSA y no representa un escenario real. No imite lo que ve en él. 🤖 Este contenido ha sido generado con asistencia de inteligencia artificial. El guion y lo...",
+      "year": 2026,
+      "updatedAt": "2026-12-30T03:00:03Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=ecPXHeNtfQI",
+      "channel": "@anime_multiverso",
+      "originalTitle": "【FULL】Intercambiamos sensaciones y ahora siento todo lo que tú sientes",
+      "duration": 5151,
+      "genres": [
+        "Acción"
+      ],
+      "source": "youtube_yt"
+    },
+    {
+      "id": "full-she-dreamed-of-hunting-vampires-her-father-was-their-emperor",
+      "slug": "full-she-dreamed-of-hunting-vampires-her-father-was-their-emperor",
+      "title": "【FULL】She Dreamed of Hunting Vampires. Her Father Was Their Emperor",
+      "image": "https://i.ytimg.com/vi/qAzb23pm9DQ/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "My Vampire Father Is Surprisingly Strong | English Audio. Shared edited compilation.",
+      "year": 2026,
+      "updatedAt": "2026-12-30T00:00:35Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=qAzb23pm9DQ",
+      "channel": "@anime_multiverso",
+      "originalTitle": "【FULL】She Dreamed of Hunting Vampires. Her Father Was Their Emperor",
+      "duration": 4753,
+      "genres": [
+        "Acción"
+      ],
+      "source": "youtube_yt"
+    },
+    {
+      "id": "full-he-took-a-job-protecting-the-ceo-who-signed-off-on-destroying-his-father-s-",
+      "slug": "full-he-took-a-job-protecting-the-ceo-who-signed-off-on-destroying-his-father-s-",
+      "title": "【FULL】He Took a Job Protecting the CEO Who Signed Off on Destroying His Father’s Home",
+      "image": "https://i.ytimg.com/vi/XwqKv18vbMA/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "THE BUTCHER'S SON All stories are fictional and dramatized for entertainment purposes. All short dramas are officially authorized. Unauthorized copying or re-uploading is prohibited. #ShortDrama #r...",
+      "year": 2026,
+      "updatedAt": "2026-12-29T21:00:02Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=XwqKv18vbMA",
+      "channel": "@anime_multiverso",
+      "originalTitle": "【FULL】He Took a Job Protecting the CEO Who Signed Off on Destroying His Father’s Home",
+      "duration": 4441,
+      "genres": [
+        "Acción"
+      ],
+      "source": "youtube_yt"
+    },
     {
       "id": "el-ceo-se-enamora-de-la-chica-rescatada-y-la-hace-madre-de-su-hijo-mudo",
       "slug": "el-ceo-se-enamora-de-la-chica-rescatada-y-la-hace-madre-de-su-hijo-mudo",
@@ -39337,6 +39437,36 @@
   ],
   "seasons": [
     {
+      "id": "full-they-betrayed-me-so-i-sold-my-40-stake-and-said-yes-to-an-heiress-s1",
+      "seriesId": "full-they-betrayed-me-so-i-sold-my-40-stake-and-said-yes-to-an-heiress",
+      "number": 1,
+      "title": "Película"
+    },
+    {
+      "id": "full-my-husband-gave-his-first-love-the-money-that-could-save-our-daughter-s1",
+      "seriesId": "full-my-husband-gave-his-first-love-the-money-that-could-save-our-daughter",
+      "number": 1,
+      "title": "Película"
+    },
+    {
+      "id": "full-intercambiamos-sensaciones-y-ahora-siento-todo-lo-que-tu-sientes-s1",
+      "seriesId": "full-intercambiamos-sensaciones-y-ahora-siento-todo-lo-que-tu-sientes",
+      "number": 1,
+      "title": "Película"
+    },
+    {
+      "id": "full-she-dreamed-of-hunting-vampires-her-father-was-their-emperor-s1",
+      "seriesId": "full-she-dreamed-of-hunting-vampires-her-father-was-their-emperor",
+      "number": 1,
+      "title": "Película"
+    },
+    {
+      "id": "full-he-took-a-job-protecting-the-ceo-who-signed-off-on-destroying-his-father-s--s1",
+      "seriesId": "full-he-took-a-job-protecting-the-ceo-who-signed-off-on-destroying-his-father-s-",
+      "number": 1,
+      "title": "Película"
+    },
+    {
       "id": "el-ceo-se-enamora-de-la-chica-rescatada-y-la-hace-madre-de-su-hijo-mudo-s1",
       "seriesId": "el-ceo-se-enamora-de-la-chica-rescatada-y-la-hace-madre-de-su-hijo-mudo",
       "number": 1,
@@ -50942,6 +51072,81 @@
     }
   ],
   "episodes": [
+    {
+      "id": "full-they-betrayed-me-so-i-sold-my-40-stake-and-said-yes-to-an-heiress-ep-1",
+      "slug": "full-they-betrayed-me-so-i-sold-my-40-stake-and-said-yes-to-an-heiress-ep-1",
+      "seriesId": "full-they-betrayed-me-so-i-sold-my-40-stake-and-said-yes-to-an-heiress",
+      "seasonId": "full-they-betrayed-me-so-i-sold-my-40-stake-and-said-yes-to-an-heiress-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/o92BA5frxcI"
+        }
+      ],
+      "updatedAt": "2026-12-30T05:00:16Z"
+    },
+    {
+      "id": "full-my-husband-gave-his-first-love-the-money-that-could-save-our-daughter-ep-1",
+      "slug": "full-my-husband-gave-his-first-love-the-money-that-could-save-our-daughter-ep-1",
+      "seriesId": "full-my-husband-gave-his-first-love-the-money-that-could-save-our-daughter",
+      "seasonId": "full-my-husband-gave-his-first-love-the-money-that-could-save-our-daughter-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/0G8sD0AL0H4"
+        }
+      ],
+      "updatedAt": "2026-12-30T04:00:02Z"
+    },
+    {
+      "id": "full-intercambiamos-sensaciones-y-ahora-siento-todo-lo-que-tu-sientes-ep-1",
+      "slug": "full-intercambiamos-sensaciones-y-ahora-siento-todo-lo-que-tu-sientes-ep-1",
+      "seriesId": "full-intercambiamos-sensaciones-y-ahora-siento-todo-lo-que-tu-sientes",
+      "seasonId": "full-intercambiamos-sensaciones-y-ahora-siento-todo-lo-que-tu-sientes-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/ecPXHeNtfQI"
+        }
+      ],
+      "updatedAt": "2026-12-30T03:00:03Z"
+    },
+    {
+      "id": "full-she-dreamed-of-hunting-vampires-her-father-was-their-emperor-ep-1",
+      "slug": "full-she-dreamed-of-hunting-vampires-her-father-was-their-emperor-ep-1",
+      "seriesId": "full-she-dreamed-of-hunting-vampires-her-father-was-their-emperor",
+      "seasonId": "full-she-dreamed-of-hunting-vampires-her-father-was-their-emperor-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/qAzb23pm9DQ"
+        }
+      ],
+      "updatedAt": "2026-12-30T00:00:35Z"
+    },
+    {
+      "id": "full-he-took-a-job-protecting-the-ceo-who-signed-off-on-destroying-his-father-s--ep-1",
+      "slug": "full-he-took-a-job-protecting-the-ceo-who-signed-off-on-destroying-his-father-s--ep-1",
+      "seriesId": "full-he-took-a-job-protecting-the-ceo-who-signed-off-on-destroying-his-father-s-",
+      "seasonId": "full-he-took-a-job-protecting-the-ceo-who-signed-off-on-destroying-his-father-s--s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/XwqKv18vbMA"
+        }
+      ],
+      "updatedAt": "2026-12-29T21:00:02Z"
+    },
     {
       "id": "el-ceo-se-enamora-de-la-chica-rescatada-y-la-hace-madre-de-su-hijo-mudo-ep-1",
       "slug": "el-ceo-se-enamora-de-la-chica-rescatada-y-la-hace-madre-de-su-hijo-mudo-ep-1",
