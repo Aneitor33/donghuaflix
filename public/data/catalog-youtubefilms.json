@@ -3,13 +3,13 @@
     "source": "youtubefilms-youtube",
     "version": 2,
     "lite": false,
-    "syncedAt": "2026-12-31T06:42:34.090Z",
+    "syncedAt": "2026-12-31T19:57:49.038Z",
     "minDurationSeconds": 3600,
     "counts": {
-      "movies": 1953,
-      "newInThisSync": 2,
-      "scanned": 530,
-      "ignoredByDuration": 528,
+      "movies": 1957,
+      "newInThisSync": 4,
+      "scanned": 540,
+      "ignoredByDuration": 536,
       "errors": 0
     },
     "incremental": true,
@@ -32,6 +32,87 @@
     "Drama"
   ],
   "series": [
+    {
+      "id": "emperador-del-boxeo-no-esperaba-que-el-ultimo-retador-en-pie-fuera-un-don-nadie",
+      "slug": "emperador-del-boxeo-no-esperaba-que-el-ultimo-retador-en-pie-fuera-un-don-nadie",
+      "title": "Emperador del Boxeo no esperaba que el Último Retador en pie fuera un Don Nadie",
+      "image": "https://i.ytimg.com/vi/ey-tE5b8cKs/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "#HuashiTVSeriesChinasEnEspañol #中国电视剧#中国电视剧电影版#Chinese Television Dramas #Full Movie #情感 #出色中國電視劇 #大陸情感劇 #中國電影 #好看中國電影 #出色中國電影 #總裁 #霸道總裁 #chinesedrama #甜寵愛情電影 #青春 #校園電影 #甜寵愛情劇",
+      "year": 2026,
+      "updatedAt": "2026-12-31T15:30:18Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=ey-tE5b8cKs",
+      "channel": "@freshesp",
+      "originalTitle": "[Doblado Esp] Emperador del Boxeo no esperaba que el Último Retador en pie fuera un Don Nadie",
+      "duration": 4835,
+      "genres": [
+        "Histórico"
+      ],
+      "source": "youtube_yt"
+    },
+    {
+      "id": "la-humillada-de-negro-llega-a-la-boda-de-su-ex-y-hace-que-todos-se-arrepientan",
+      "slug": "la-humillada-de-negro-llega-a-la-boda-de-su-ex-y-hace-que-todos-se-arrepientan",
+      "title": "La Humillada de Negro llega a la boda de su Ex, y hace que todos Se Arrepientan",
+      "image": "https://i.ytimg.com/vi/kk8zXedbl9g/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "#HuashiTVSeriesChinasEnEspañol #中国电视剧#中国电视剧电影版#Chinese Television Dramas #Full Movie #情感 #出色中國電視劇 #大陸情感劇 #中國電影 #好看中國電影 #出色中國電影 #總裁 #霸道總裁 #chinesedrama #甜寵愛情電影 #青春 #校園電影 #甜寵愛情劇",
+      "year": 2026,
+      "updatedAt": "2026-12-31T15:00:36Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=kk8zXedbl9g",
+      "channel": "@freshesp",
+      "originalTitle": "[Doblado Esp] La Humillada de Negro llega a la boda de su Ex, y hace que todos Se Arrepientan...",
+      "duration": 4641,
+      "genres": [
+        "Acción"
+      ],
+      "source": "youtube_yt"
+    },
+    {
+      "id": "audio-latino-lider-secuestrado-agente-de-elite-de-vacaciones-acaba-con-todos-cri",
+      "slug": "audio-latino-lider-secuestrado-agente-de-elite-de-vacaciones-acaba-con-todos-cri",
+      "title": "Audio Latino - Líder secuestrado, Agente de Élite de vacaciones acaba con todos crimen en una Semana",
+      "image": "https://i.ytimg.com/vi/7e1XjIeMuZA/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "#MMAFighterKungFu #特種兵 Subscribe for more Chinese television dramas 订阅频道: / @body-if7hc1yk8u SYWCWX #特战行动#十月围城#中国电视剧#特種兵#抗戰#功夫#武侠#武术#玄幻#中国电视剧2023#Chinese Television Dramas #ChineseKungfu#kickboxing...",
+      "year": 2026,
+      "updatedAt": "2026-12-31T14:30:32Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=7e1XjIeMuZA",
+      "channel": "@cine-esp",
+      "originalTitle": "Audio Latino - Líder secuestrado, Agente de Élite de vacaciones acaba con todos crimen en una Semana",
+      "duration": 6048,
+      "genres": [
+        "Acción"
+      ],
+      "source": "youtube_yt"
+    },
+    {
+      "id": "full-tres-anos-fuera-del-medio-y-todas-las-invitadas-del-dating-show-me-eligiero",
+      "slug": "full-tres-anos-fuera-del-medio-y-todas-las-invitadas-del-dating-show-me-eligiero",
+      "title": "【FULL】Tres años fuera del medio — y todas las invitadas del dating show me eligieron 🔥",
+      "image": "https://i.ytimg.com/vi/hUVA-XKo9us/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "｜Te invito a suscribirte al canal y a estar atento al próximo video.｜ Corto de dinero, Lu Xun se inscribió en un programa de citas solo con la intención de cobrar tranquilamente su tarifa de aparic...",
+      "year": 2026,
+      "updatedAt": "2026-12-31T14:00:07Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=hUVA-XKo9us",
+      "channel": "@kb025-p4s",
+      "originalTitle": "【FULL】Tres años fuera del medio — y todas las invitadas del dating show me eligieron 🔥",
+      "duration": 7163,
+      "genres": [
+        "Comedia",
+        "Histórico"
+      ],
+      "source": "youtube_yt"
+    },
     {
       "id": "full-atrapado-en-un-juego-mortal-arrase-atrapando-sobres-rojos",
       "slug": "full-atrapado-en-un-juego-mortal-arrase-atrapando-sobres-rojos",
@@ -39719,6 +39800,30 @@
   ],
   "seasons": [
     {
+      "id": "emperador-del-boxeo-no-esperaba-que-el-ultimo-retador-en-pie-fuera-un-don-nadie-s1",
+      "seriesId": "emperador-del-boxeo-no-esperaba-que-el-ultimo-retador-en-pie-fuera-un-don-nadie",
+      "number": 1,
+      "title": "Película"
+    },
+    {
+      "id": "la-humillada-de-negro-llega-a-la-boda-de-su-ex-y-hace-que-todos-se-arrepientan-s1",
+      "seriesId": "la-humillada-de-negro-llega-a-la-boda-de-su-ex-y-hace-que-todos-se-arrepientan",
+      "number": 1,
+      "title": "Película"
+    },
+    {
+      "id": "audio-latino-lider-secuestrado-agente-de-elite-de-vacaciones-acaba-con-todos-cri-s1",
+      "seriesId": "audio-latino-lider-secuestrado-agente-de-elite-de-vacaciones-acaba-con-todos-cri",
+      "number": 1,
+      "title": "Película"
+    },
+    {
+      "id": "full-tres-anos-fuera-del-medio-y-todas-las-invitadas-del-dating-show-me-eligiero-s1",
+      "seriesId": "full-tres-anos-fuera-del-medio-y-todas-las-invitadas-del-dating-show-me-eligiero",
+      "number": 1,
+      "title": "Película"
+    },
+    {
       "id": "full-atrapado-en-un-juego-mortal-arrase-atrapando-sobres-rojos-s1",
       "seriesId": "full-atrapado-en-un-juego-mortal-arrase-atrapando-sobres-rojos",
       "number": 1,
@@ -51438,6 +51543,66 @@
     }
   ],
   "episodes": [
+    {
+      "id": "emperador-del-boxeo-no-esperaba-que-el-ultimo-retador-en-pie-fuera-un-don-nadie-ep-1",
+      "slug": "emperador-del-boxeo-no-esperaba-que-el-ultimo-retador-en-pie-fuera-un-don-nadie-ep-1",
+      "seriesId": "emperador-del-boxeo-no-esperaba-que-el-ultimo-retador-en-pie-fuera-un-don-nadie",
+      "seasonId": "emperador-del-boxeo-no-esperaba-que-el-ultimo-retador-en-pie-fuera-un-don-nadie-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/ey-tE5b8cKs"
+        }
+      ],
+      "updatedAt": "2026-12-31T15:30:18Z"
+    },
+    {
+      "id": "la-humillada-de-negro-llega-a-la-boda-de-su-ex-y-hace-que-todos-se-arrepientan-ep-1",
+      "slug": "la-humillada-de-negro-llega-a-la-boda-de-su-ex-y-hace-que-todos-se-arrepientan-ep-1",
+      "seriesId": "la-humillada-de-negro-llega-a-la-boda-de-su-ex-y-hace-que-todos-se-arrepientan",
+      "seasonId": "la-humillada-de-negro-llega-a-la-boda-de-su-ex-y-hace-que-todos-se-arrepientan-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/kk8zXedbl9g"
+        }
+      ],
+      "updatedAt": "2026-12-31T15:00:36Z"
+    },
+    {
+      "id": "audio-latino-lider-secuestrado-agente-de-elite-de-vacaciones-acaba-con-todos-cri-ep-1",
+      "slug": "audio-latino-lider-secuestrado-agente-de-elite-de-vacaciones-acaba-con-todos-cri-ep-1",
+      "seriesId": "audio-latino-lider-secuestrado-agente-de-elite-de-vacaciones-acaba-con-todos-cri",
+      "seasonId": "audio-latino-lider-secuestrado-agente-de-elite-de-vacaciones-acaba-con-todos-cri-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/7e1XjIeMuZA"
+        }
+      ],
+      "updatedAt": "2026-12-31T14:30:32Z"
+    },
+    {
+      "id": "full-tres-anos-fuera-del-medio-y-todas-las-invitadas-del-dating-show-me-eligiero-ep-1",
+      "slug": "full-tres-anos-fuera-del-medio-y-todas-las-invitadas-del-dating-show-me-eligiero-ep-1",
+      "seriesId": "full-tres-anos-fuera-del-medio-y-todas-las-invitadas-del-dating-show-me-eligiero",
+      "seasonId": "full-tres-anos-fuera-del-medio-y-todas-las-invitadas-del-dating-show-me-eligiero-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/hUVA-XKo9us"
+        }
+      ],
+      "updatedAt": "2026-12-31T14:00:07Z"
+    },
     {
       "id": "full-atrapado-en-un-juego-mortal-arrase-atrapando-sobres-rojos-ep-1",
       "slug": "full-atrapado-en-un-juego-mortal-arrase-atrapando-sobres-rojos-ep-1",
