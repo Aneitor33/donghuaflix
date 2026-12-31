@@ -3,13 +3,13 @@
     "source": "youtubefilms-youtube",
     "version": 2,
     "lite": false,
-    "syncedAt": "2026-12-30T19:41:36.015Z",
+    "syncedAt": "2026-12-31T06:42:34.090Z",
     "minDurationSeconds": 3600,
     "counts": {
-      "movies": 1951,
-      "newInThisSync": 12,
-      "scanned": 535,
-      "ignoredByDuration": 523,
+      "movies": 1953,
+      "newInThisSync": 2,
+      "scanned": 530,
+      "ignoredByDuration": 528,
       "errors": 0
     },
     "incremental": true,
@@ -32,6 +32,46 @@
     "Drama"
   ],
   "series": [
+    {
+      "id": "full-atrapado-en-un-juego-mortal-arrase-atrapando-sobres-rojos",
+      "slug": "full-atrapado-en-un-juego-mortal-arrase-atrapando-sobres-rojos",
+      "title": "【FULL】Atrapado en un juego mortal, arrasé atrapando sobres rojos",
+      "image": "https://i.ytimg.com/vi/tNClZe_Uw0Q/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "Este video cumple con los estándares de EDSA y no representa un escenario real. No imite lo que ve en él. 🤖 Este contenido ha sido generado con asistencia de inteligencia artificial. El guion y lo...",
+      "year": 2026,
+      "updatedAt": "2026-12-30T21:00:06Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=tNClZe_Uw0Q",
+      "channel": "@anime_multiverso",
+      "originalTitle": "【FULL】Atrapado en un juego mortal, arrasé atrapando sobres rojos",
+      "duration": 5908,
+      "genres": [
+        "Histórico"
+      ],
+      "source": "youtube_yt"
+    },
+    {
+      "id": "full-on-my-55th-birthday-my-son-gave-me-papers-to-sign-away-my-house",
+      "slug": "full-on-my-55th-birthday-my-son-gave-me-papers-to-sign-away-my-house",
+      "title": "【FULL】On My 55th Birthday, My Son Gave Me Papers to Sign Away My House",
+      "image": "https://i.ytimg.com/vi/sWk2Z8Z1luY/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "My Ungrateful Son All stories are fictional and dramatized for entertainment purposes. All short dramas are officially authorized. Unauthorized copying or re-uploading is prohibited. #ShortDrama #r...",
+      "year": 2026,
+      "updatedAt": "2026-12-30T20:00:28Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=sWk2Z8Z1luY",
+      "channel": "@anime_multiverso",
+      "originalTitle": "【FULL】On My 55th Birthday, My Son Gave Me Papers to Sign Away My House",
+      "duration": 6502,
+      "genres": [
+        "Acción"
+      ],
+      "source": "youtube_yt"
+    },
     {
       "id": "full-i-saved-dad-s-restaurant-he-stole-my-recipes-and-my-000-share",
       "slug": "full-i-saved-dad-s-restaurant-he-stole-my-recipes-and-my-000-share",
@@ -39679,6 +39719,18 @@
   ],
   "seasons": [
     {
+      "id": "full-atrapado-en-un-juego-mortal-arrase-atrapando-sobres-rojos-s1",
+      "seriesId": "full-atrapado-en-un-juego-mortal-arrase-atrapando-sobres-rojos",
+      "number": 1,
+      "title": "Película"
+    },
+    {
+      "id": "full-on-my-55th-birthday-my-son-gave-me-papers-to-sign-away-my-house-s1",
+      "seriesId": "full-on-my-55th-birthday-my-son-gave-me-papers-to-sign-away-my-house",
+      "number": 1,
+      "title": "Película"
+    },
+    {
       "id": "full-i-saved-dad-s-restaurant-he-stole-my-recipes-and-my-000-share-s1",
       "seriesId": "full-i-saved-dad-s-restaurant-he-stole-my-recipes-and-my-000-share",
       "number": 1,
@@ -51386,6 +51438,36 @@
     }
   ],
   "episodes": [
+    {
+      "id": "full-atrapado-en-un-juego-mortal-arrase-atrapando-sobres-rojos-ep-1",
+      "slug": "full-atrapado-en-un-juego-mortal-arrase-atrapando-sobres-rojos-ep-1",
+      "seriesId": "full-atrapado-en-un-juego-mortal-arrase-atrapando-sobres-rojos",
+      "seasonId": "full-atrapado-en-un-juego-mortal-arrase-atrapando-sobres-rojos-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/tNClZe_Uw0Q"
+        }
+      ],
+      "updatedAt": "2026-12-30T21:00:06Z"
+    },
+    {
+      "id": "full-on-my-55th-birthday-my-son-gave-me-papers-to-sign-away-my-house-ep-1",
+      "slug": "full-on-my-55th-birthday-my-son-gave-me-papers-to-sign-away-my-house-ep-1",
+      "seriesId": "full-on-my-55th-birthday-my-son-gave-me-papers-to-sign-away-my-house",
+      "seasonId": "full-on-my-55th-birthday-my-son-gave-me-papers-to-sign-away-my-house-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/sWk2Z8Z1luY"
+        }
+      ],
+      "updatedAt": "2026-12-30T20:00:28Z"
+    },
     {
       "id": "full-i-saved-dad-s-restaurant-he-stole-my-recipes-and-my-000-share-ep-1",
       "slug": "full-i-saved-dad-s-restaurant-he-stole-my-recipes-and-my-000-share-ep-1",
