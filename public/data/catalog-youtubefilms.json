@@ -3,13 +3,13 @@
     "source": "youtubefilms-youtube",
     "version": 2,
     "lite": false,
-    "syncedAt": "2026-12-31T19:57:49.038Z",
+    "syncedAt": "2027-01-01T07:09:42.580Z",
     "minDurationSeconds": 3600,
     "counts": {
-      "movies": 1957,
-      "newInThisSync": 4,
-      "scanned": 540,
-      "ignoredByDuration": 536,
+      "movies": 1959,
+      "newInThisSync": 2,
+      "scanned": 543,
+      "ignoredByDuration": 541,
       "errors": 0
     },
     "incremental": true,
@@ -32,6 +32,46 @@
     "Drama"
   ],
   "series": [
+    {
+      "id": "full-a-divorce-lawyer-secretly-married-a-star-quarterback-his-family-tried-to-sp",
+      "slug": "full-a-divorce-lawyer-secretly-married-a-star-quarterback-his-family-tried-to-sp",
+      "title": "【FULL】A Divorce Lawyer Secretly Married a Star Quarterback. His Family Tried to Split Them Up",
+      "image": "https://i.ytimg.com/vi/V_1eAkQUe9Q/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "The Secret Wife Of The Quarterback This video is a fictional dramatization, not a real-life scenario, and is intended for artistic and entertainment purposes in accordance with EDSA guidelines.",
+      "year": 2027,
+      "updatedAt": "2027-01-01T06:00:31Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=V_1eAkQUe9Q",
+      "channel": "@anime_multiverso",
+      "originalTitle": "【FULL】A Divorce Lawyer Secretly Married a Star Quarterback. His Family Tried to Split Them Up",
+      "duration": 4104,
+      "genres": [
+        "Acción"
+      ],
+      "source": "youtube_yt"
+    },
+    {
+      "id": "full-she-fake-dated-a-hockey-star-to-win-his-twin-but-both-fell-for-her",
+      "slug": "full-she-fake-dated-a-hockey-star-to-win-his-twin-but-both-fell-for-her",
+      "title": "【FULL】She Fake-Dated a Hockey Star to Win His Twin, but Both Fell for Her",
+      "image": "https://i.ytimg.com/vi/ZTo-RqcmW7o/maxresdefault.jpg",
+      "status": "Finalizada",
+      "type": "movie",
+      "contentType": "movie",
+      "synopsis": "Crushing on the Wrong Twin This video is a fictional dramatization, not a real-life scenario, and is intended for artistic and entertainment purposes in accordance with EDSA guidelines.",
+      "year": 2027,
+      "updatedAt": "2027-01-01T00:00:36Z",
+      "sourceUrl": "https://www.youtube.com/watch?v=ZTo-RqcmW7o",
+      "channel": "@anime_multiverso",
+      "originalTitle": "【FULL】She Fake-Dated a Hockey Star to Win His Twin, but Both Fell for Her",
+      "duration": 4176,
+      "genres": [
+        "Acción"
+      ],
+      "source": "youtube_yt"
+    },
     {
       "id": "emperador-del-boxeo-no-esperaba-que-el-ultimo-retador-en-pie-fuera-un-don-nadie",
       "slug": "emperador-del-boxeo-no-esperaba-que-el-ultimo-retador-en-pie-fuera-un-don-nadie",
@@ -39800,6 +39840,18 @@
   ],
   "seasons": [
     {
+      "id": "full-a-divorce-lawyer-secretly-married-a-star-quarterback-his-family-tried-to-sp-s1",
+      "seriesId": "full-a-divorce-lawyer-secretly-married-a-star-quarterback-his-family-tried-to-sp",
+      "number": 1,
+      "title": "Película"
+    },
+    {
+      "id": "full-she-fake-dated-a-hockey-star-to-win-his-twin-but-both-fell-for-her-s1",
+      "seriesId": "full-she-fake-dated-a-hockey-star-to-win-his-twin-but-both-fell-for-her",
+      "number": 1,
+      "title": "Película"
+    },
+    {
       "id": "emperador-del-boxeo-no-esperaba-que-el-ultimo-retador-en-pie-fuera-un-don-nadie-s1",
       "seriesId": "emperador-del-boxeo-no-esperaba-que-el-ultimo-retador-en-pie-fuera-un-don-nadie",
       "number": 1,
@@ -51543,6 +51595,36 @@
     }
   ],
   "episodes": [
+    {
+      "id": "full-a-divorce-lawyer-secretly-married-a-star-quarterback-his-family-tried-to-sp-ep-1",
+      "slug": "full-a-divorce-lawyer-secretly-married-a-star-quarterback-his-family-tried-to-sp-ep-1",
+      "seriesId": "full-a-divorce-lawyer-secretly-married-a-star-quarterback-his-family-tried-to-sp",
+      "seasonId": "full-a-divorce-lawyer-secretly-married-a-star-quarterback-his-family-tried-to-sp-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/V_1eAkQUe9Q"
+        }
+      ],
+      "updatedAt": "2027-01-01T06:00:31Z"
+    },
+    {
+      "id": "full-she-fake-dated-a-hockey-star-to-win-his-twin-but-both-fell-for-her-ep-1",
+      "slug": "full-she-fake-dated-a-hockey-star-to-win-his-twin-but-both-fell-for-her-ep-1",
+      "seriesId": "full-she-fake-dated-a-hockey-star-to-win-his-twin-but-both-fell-for-her",
+      "seasonId": "full-she-fake-dated-a-hockey-star-to-win-his-twin-but-both-fell-for-her-s1",
+      "number": 1,
+      "title": "Ver película",
+      "servers": [
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube-nocookie.com/embed/ZTo-RqcmW7o"
+        }
+      ],
+      "updatedAt": "2027-01-01T00:00:36Z"
+    },
     {
       "id": "emperador-del-boxeo-no-esperaba-que-el-ultimo-retador-en-pie-fuera-un-don-nadie-ep-1",
       "slug": "emperador-del-boxeo-no-esperaba-que-el-ultimo-retador-en-pie-fuera-un-don-nadie-ep-1",
